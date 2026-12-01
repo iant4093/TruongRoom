@@ -1,0 +1,1 @@
+{"match":"any","rules":[{"field":"text","op":"startsWith","value":{"scope":["lens"],"text":"Ünï \"q\" \\ 写真"}}],"v":1}

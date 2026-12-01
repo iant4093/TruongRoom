@@ -1,0 +1,4 @@
+# Allow GitHub-hosted Xcode preview runner labels in actionlint.
+self-hosted-runner:
+  labels:
+    - xcode-27

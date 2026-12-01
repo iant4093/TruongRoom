@@ -1,0 +1,37 @@
+<?xpacket begin="﻿" id="W5M0MpCehiHzreSzNTczkc9d"?>
+<x:xmpmeta xmlns:x="adobe:ns:meta/" x:xmptk="TruongRoom synthetic test vector">
+ <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+  <rdf:Description rdf:about=""
+    xmlns:crs="http://ns.adobe.com/camera-raw-settings/1.0/"
+    crs:PresetType="Normal"
+    crs:Cluster=""
+    crs:UUID="0000000000000000000000000000A005"
+    crs:SupportsAmount="False"
+    crs:SupportsColor="True"
+    crs:SupportsMonochrome="True"
+    crs:SupportsHighDynamicRange="True"
+    crs:SupportsNormalDynamicRange="True"
+    crs:SupportsSceneReferred="True"
+    crs:SupportsOutputReferred="True"
+    crs:RequiresRGBTables="False"
+    crs:CameraModelRestriction=""
+    crs:Copyright="TruongRoom project (MIT). Synthetic test vector; no creative intent."
+    crs:Version="15.4"
+    crs:HasSettings="True"
+    crs:ProcessVersion="15.4"
+    crs:Exposure2012="-0.30"
+    crs:Contrast2012="+5">
+   <crs:Name><rdf:Alt><rdf:li xml:lang="x-default">TV 05 Adaptive With Global</rdf:li></rdf:Alt></crs:Name>
+   <crs:Group><rdf:Alt><rdf:li xml:lang="x-default">TruongRoom Test Vectors</rdf:li></rdf:Alt></crs:Group>
+   <crs:MaskGroupBasedCorrections><rdf:Seq>
+    <rdf:li><rdf:Description crs:What="Correction" crs:CorrectionAmount="1" crs:CorrectionActive="true" crs:CorrectionName="TV Mask 1" crs:CorrectionSyncID="0000000000000000000000000000C001" crs:LocalExposure2012="0.10" crs:LocalContrast2012="0" crs:LocalClarity2012="0.05">
+     <crs:CorrectionMasks><rdf:Seq><rdf:li crs:What="Mask/Image" crs:MaskActive="true" crs:MaskName="TV Component A" crs:MaskBlendMode="0" crs:MaskInverted="false" crs:MaskSyncID="0000000000000000000000000000D001" crs:MaskValue="1" crs:MaskVersion="1" crs:MaskSubType="1" crs:ReferencePoint="0.25 0.75" crs:ErrorReason="0"/></rdf:Seq></crs:CorrectionMasks>
+    </rdf:Description></rdf:li>
+    <rdf:li><rdf:Description crs:What="Correction" crs:CorrectionAmount="1" crs:CorrectionActive="true" crs:CorrectionName="TV Mask 2" crs:CorrectionSyncID="0000000000000000000000000000C002" crs:LocalExposure2012="0.10" crs:LocalContrast2012="0" crs:LocalClarity2012="0.05">
+     <crs:CorrectionMasks><rdf:Seq><rdf:li crs:What="Mask/Image" crs:MaskActive="true" crs:MaskName="TV Component D" crs:MaskBlendMode="0" crs:MaskInverted="false" crs:MaskSyncID="0000000000000000000000000000D004" crs:MaskValue="1" crs:MaskVersion="1" crs:MaskSubType="3" crs:MaskSubCategoryID="3" crs:ReferencePoint="0.25 0.75" crs:ErrorReason="0"/></rdf:Seq></crs:CorrectionMasks>
+    </rdf:Description></rdf:li>
+   </rdf:Seq></crs:MaskGroupBasedCorrections>
+  </rdf:Description>
+ </rdf:RDF>
+</x:xmpmeta>
+<?xpacket end="w"?>

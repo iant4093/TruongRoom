@@ -1,0 +1,17 @@
+<x:xmpmeta xmlns:x="adobe:ns:meta/">
+ <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+  <rdf:Description rdf:about=""
+    xmlns:trp="http://ns.truongroom.app/develop-preset/1.0/"
+    trp:FormatVersion="1"
+    trp:PresetUUID="0123456789ABCDEF0123456789ABCDEF"
+    trp:VersionID="20000000-0000-4000-8000-000000000001"
+    trp:toneCurve.master="1">
+   <trp:toneCurve.master>
+    <rdf:Seq>
+     <rdf:li>0, 0</rdf:li>
+     <rdf:li>255, 255</rdf:li>
+    </rdf:Seq>
+   </trp:toneCurve.master>
+  </rdf:Description>
+ </rdf:RDF>
+</x:xmpmeta>

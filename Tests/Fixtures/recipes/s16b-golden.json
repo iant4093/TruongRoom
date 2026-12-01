@@ -1,0 +1,185 @@
+{
+ "asset": "0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0",
+ "recipes": [
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"perspective\",\"params\":{\"aspect\":0,\"horizontal\":0,\"rotate\":0,\"scale\":100,\"vertical\":-24,\"x\":0,\"y\":0},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "exposureHundredths": 0,
+   "name": "perspective-vertical",
+   "note": "",
+   "operation": "{\"id\":\"perspective\",\"params\":{\"aspect\":0,\"horizontal\":0,\"rotate\":0,\"scale\":100,\"vertical\":-24,\"x\":0,\"y\":0},\"version\":1}",
+   "perspective": {
+    "aspect": 0,
+    "hasHomography": true,
+    "horizontal": 0,
+    "rotateTenths": 0,
+    "scale": 100,
+    "version": 1,
+    "vertical": -24,
+    "xTenths": 0,
+    "yTenths": 0
+   },
+   "withCrop": false,
+   "withTone": false
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"perspective\",\"params\":{\"aspect\":0,\"horizontal\":0,\"rotate\":0,\"scale\":100,\"vertical\":15,\"x\":0,\"y\":0},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "exposureHundredths": 0,
+   "name": "perspective-g3-sample",
+   "note": "G3's reserved sample, now a valid perspective v1",
+   "operation": "{\"id\":\"perspective\",\"params\":{\"aspect\":0,\"horizontal\":0,\"rotate\":0,\"scale\":100,\"vertical\":15,\"x\":0,\"y\":0},\"version\":1}",
+   "perspective": {
+    "aspect": 0,
+    "hasHomography": true,
+    "horizontal": 0,
+    "rotateTenths": 0,
+    "scale": 100,
+    "version": 1,
+    "vertical": 15,
+    "xTenths": 0,
+    "yTenths": 0
+   },
+   "withCrop": false,
+   "withTone": false
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"perspective\",\"params\":{\"aspect\":0,\"horizontal\":0,\"rotate\":1.5,\"scale\":100,\"vertical\":0,\"x\":0,\"y\":0},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "exposureHundredths": 0,
+   "name": "perspective-rotate-only",
+   "note": "no homography: Rotate joins the crop angle",
+   "operation": "{\"id\":\"perspective\",\"params\":{\"aspect\":0,\"horizontal\":0,\"rotate\":1.5,\"scale\":100,\"vertical\":0,\"x\":0,\"y\":0},\"version\":1}",
+   "perspective": {
+    "aspect": 0,
+    "hasHomography": false,
+    "horizontal": 0,
+    "rotateTenths": 15,
+    "scale": 100,
+    "version": 1,
+    "vertical": 0,
+    "xTenths": 0,
+    "yTenths": 0
+   },
+   "withCrop": false,
+   "withTone": false
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"perspective\",\"params\":{\"aspect\":0,\"horizontal\":0,\"rotate\":-0.3,\"scale\":100,\"vertical\":0,\"x\":12.5,\"y\":-0.1},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "exposureHundredths": 0,
+   "name": "perspective-tenths",
+   "note": "",
+   "operation": "{\"id\":\"perspective\",\"params\":{\"aspect\":0,\"horizontal\":0,\"rotate\":-0.3,\"scale\":100,\"vertical\":0,\"x\":12.5,\"y\":-0.1},\"version\":1}",
+   "perspective": {
+    "aspect": 0,
+    "hasHomography": true,
+    "horizontal": 0,
+    "rotateTenths": -3,
+    "scale": 100,
+    "version": 1,
+    "vertical": 0,
+    "xTenths": 125,
+    "yTenths": -1
+   },
+   "withCrop": false,
+   "withTone": false
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"perspective\",\"params\":{\"aspect\":100,\"horizontal\":-100,\"rotate\":-10,\"scale\":50,\"vertical\":100,\"x\":100,\"y\":-100},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "exposureHundredths": 0,
+   "name": "perspective-extremes",
+   "note": "",
+   "operation": "{\"id\":\"perspective\",\"params\":{\"aspect\":100,\"horizontal\":-100,\"rotate\":-10,\"scale\":50,\"vertical\":100,\"x\":100,\"y\":-100},\"version\":1}",
+   "perspective": {
+    "aspect": 100,
+    "hasHomography": true,
+    "horizontal": -100,
+    "rotateTenths": -100,
+    "scale": 50,
+    "version": 1,
+    "vertical": 100,
+    "xTenths": 1000,
+    "yTenths": -1000
+   },
+   "withCrop": false,
+   "withTone": false
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"perspective\",\"params\":{\"aspect\":0,\"horizontal\":0,\"rotate\":0,\"scale\":150,\"vertical\":0,\"x\":0,\"y\":0},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "exposureHundredths": 0,
+   "name": "perspective-scale-only",
+   "note": "",
+   "operation": "{\"id\":\"perspective\",\"params\":{\"aspect\":0,\"horizontal\":0,\"rotate\":0,\"scale\":150,\"vertical\":0,\"x\":0,\"y\":0},\"version\":1}",
+   "perspective": {
+    "aspect": 0,
+    "hasHomography": true,
+    "horizontal": 0,
+    "rotateTenths": 0,
+    "scale": 150,
+    "version": 1,
+    "vertical": 0,
+    "xTenths": 0,
+    "yTenths": 0
+   },
+   "withCrop": false,
+   "withTone": false
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"exposure\",\"params\":{\"ev\":0.37},\"version\":1},{\"id\":\"basicTone\",\"params\":{\"blacks\":0,\"contrast\":12,\"highlights\":0,\"shadows\":0,\"whites\":0},\"version\":1},{\"id\":\"perspective\",\"params\":{\"aspect\":20,\"horizontal\":35,\"rotate\":2.5,\"scale\":120,\"vertical\":-60,\"x\":-12.5,\"y\":8},\"version\":1},{\"id\":\"crop\",\"params\":{\"angle\":1.72,\"aspect\":\"free\",\"bottom\":0.9,\"constrain\":false,\"flipH\":false,\"left\":0.1,\"quarterTurns\":0,\"right\":0.85,\"top\":0.12},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "exposureHundredths": 37,
+   "name": "perspective-with-everything",
+   "note": "canonical order: exposure, basicTone, perspective, crop",
+   "operation": "{\"id\":\"perspective\",\"params\":{\"aspect\":20,\"horizontal\":35,\"rotate\":2.5,\"scale\":120,\"vertical\":-60,\"x\":-12.5,\"y\":8},\"version\":1}",
+   "perspective": {
+    "aspect": 20,
+    "hasHomography": true,
+    "horizontal": 35,
+    "rotateTenths": 25,
+    "scale": 120,
+    "version": 1,
+    "vertical": -60,
+    "xTenths": -125,
+    "yTenths": 80
+   },
+   "withCrop": true,
+   "withTone": true
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"perspective\",\"params\":{\"aspect\":-50,\"horizontal\":0,\"rotate\":5,\"scale\":100,\"vertical\":0,\"x\":10,\"y\":10},\"version\":2}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "exposureHundredths": 0,
+   "name": "perspective-v2-lightroom-rows",
+   "note": "version 2: the rows E-LRP batch 1 measured",
+   "operation": "{\"id\":\"perspective\",\"params\":{\"aspect\":-50,\"horizontal\":0,\"rotate\":5,\"scale\":100,\"vertical\":0,\"x\":10,\"y\":10},\"version\":2}",
+   "perspective": {
+    "aspect": -50,
+    "hasHomography": true,
+    "horizontal": 0,
+    "rotateTenths": 50,
+    "scale": 100,
+    "version": 2,
+    "vertical": 0,
+    "xTenths": 100,
+    "yTenths": 100
+   },
+   "withCrop": false,
+   "withTone": false
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"perspective\",\"params\":{\"aspect\":0,\"horizontal\":0,\"rotate\":-2.5,\"scale\":100,\"vertical\":0,\"x\":0,\"y\":0},\"version\":2}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "exposureHundredths": 0,
+   "name": "perspective-v2-rotate-only",
+   "note": "version 2: Rotate alone, no homography",
+   "operation": "{\"id\":\"perspective\",\"params\":{\"aspect\":0,\"horizontal\":0,\"rotate\":-2.5,\"scale\":100,\"vertical\":0,\"x\":0,\"y\":0},\"version\":2}",
+   "perspective": {
+    "aspect": 0,
+    "hasHomography": false,
+    "horizontal": 0,
+    "rotateTenths": -25,
+    "scale": 100,
+    "version": 2,
+    "vertical": 0,
+    "xTenths": 0,
+    "yTenths": 0
+   },
+   "withCrop": false,
+   "withTone": false
+  }
+ ]
+}

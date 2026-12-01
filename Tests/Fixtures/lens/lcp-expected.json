@@ -1,0 +1,1567 @@
+{
+ "cases": [
+  {
+   "camera": {
+    "make": "Canon",
+    "model": "Canon EOS R7"
+   },
+   "expected": {
+    "profile": {
+     "calibAspect": 1.5,
+     "calibCrop": 1.5,
+     "key": "57becb10bb21b8c9118b7eb1be9b535697139bb016512f6984688310d47aff39",
+     "mountRelation": "otherMount",
+     "name": "Viltrox 75mm F1.2 XF (synthetic)",
+     "source": "userLCP",
+     "sourceVersion": "57becb10bb21b8c9118b7eb1be9b535697139bb016512f6984688310d47aff39"
+    },
+    "resolved": {
+     "center": [
+      0.0,
+      0.0
+     ],
+     "distortion": {
+      "focal": [
+       3.19,
+       3.19
+      ],
+      "imageCenter": [
+       0.5013,
+       0.4991
+      ],
+      "model": "acm",
+      "terms": [
+       0.018,
+       -0.041,
+       0.019,
+       0.00012,
+       -8e-05
+      ]
+     },
+     "flags": [
+      "lcpConventionUnverified"
+     ],
+     "imageCrop": 1.613,
+     "orientation": 1,
+     "realFocal": 75.0,
+     "tca": {
+      "blue": {
+       "focal": [
+        3.19,
+        3.19
+       ],
+       "imageCenter": [
+        0.5013,
+        0.4991
+       ],
+       "scale": 0.99975,
+       "terms": [
+        -0.00112,
+        0.0007,
+        -0.0002,
+        -1e-05,
+        2e-05
+       ]
+      },
+      "model": "acm",
+      "red": {
+       "focal": [
+        3.19,
+        3.19
+       ],
+       "imageCenter": [
+        0.5013,
+        0.4991
+       ],
+       "scale": 1.00025,
+       "terms": [
+        0.00132,
+        -0.0009,
+        0.0003,
+        2e-05,
+        -1e-05
+       ]
+      }
+     },
+     "vignetting": {
+      "focal": [
+       3.19,
+       3.19
+      ],
+      "imageCenter": [
+       0.5008,
+       0.4995
+      ],
+      "model": "acm",
+      "terms": [
+       -1.250047,
+       0.507914,
+       -0.110531
+      ]
+     }
+    }
+   },
+   "fNumber": 1.2,
+   "file": "synthetic-other-mount-75mm.lcp",
+   "focal": 75,
+   "height": 4640,
+   "imageCrop": 1.613,
+   "orientation": 1,
+   "width": 6960
+  },
+  {
+   "camera": {
+    "make": "Canon",
+    "model": "Canon EOS R7"
+   },
+   "expected": {
+    "profile": {
+     "calibAspect": 1.5,
+     "calibCrop": 1.5,
+     "key": "57becb10bb21b8c9118b7eb1be9b535697139bb016512f6984688310d47aff39",
+     "mountRelation": "otherMount",
+     "name": "Viltrox 75mm F1.2 XF (synthetic)",
+     "source": "userLCP",
+     "sourceVersion": "57becb10bb21b8c9118b7eb1be9b535697139bb016512f6984688310d47aff39"
+    },
+    "resolved": {
+     "center": [
+      0.0,
+      0.0
+     ],
+     "distortion": {
+      "focal": [
+       3.19,
+       3.19
+      ],
+      "imageCenter": [
+       0.5013,
+       0.4991
+      ],
+      "model": "acm",
+      "terms": [
+       0.018,
+       -0.041,
+       0.019,
+       0.00012,
+       -8e-05
+      ]
+     },
+     "flags": [
+      "lcpConventionUnverified"
+     ],
+     "imageCrop": 1.613,
+     "orientation": 1,
+     "realFocal": 75.0,
+     "tca": {
+      "blue": {
+       "focal": [
+        3.19,
+        3.19
+       ],
+       "imageCenter": [
+        0.5013,
+        0.4991
+       ],
+       "scale": 0.99975,
+       "terms": [
+        -0.00112,
+        0.0007,
+        -0.0002,
+        -1e-05,
+        2e-05
+       ]
+      },
+      "model": "acm",
+      "red": {
+       "focal": [
+        3.19,
+        3.19
+       ],
+       "imageCenter": [
+        0.5013,
+        0.4991
+       ],
+       "scale": 1.00025,
+       "terms": [
+        0.00132,
+        -0.0009,
+        0.0003,
+        2e-05,
+        -1e-05
+       ]
+      }
+     },
+     "vignetting": {
+      "focal": [
+       3.19,
+       3.19
+      ],
+      "imageCenter": [
+       0.5008,
+       0.4995
+      ],
+      "model": "acm",
+      "terms": [
+       -1.027761252312,
+       0.414320589478,
+       -0.089472221252
+      ]
+     }
+    }
+   },
+   "fNumber": 1.8,
+   "file": "synthetic-other-mount-75mm.lcp",
+   "focal": 75,
+   "height": 4640,
+   "imageCrop": 1.613,
+   "orientation": 1,
+   "width": 6960
+  },
+  {
+   "camera": {
+    "make": "Canon",
+    "model": "Canon EOS R7"
+   },
+   "expected": {
+    "profile": {
+     "calibAspect": 1.5,
+     "calibCrop": 1.5,
+     "key": "57becb10bb21b8c9118b7eb1be9b535697139bb016512f6984688310d47aff39",
+     "mountRelation": "otherMount",
+     "name": "Viltrox 75mm F1.2 XF (synthetic)",
+     "source": "userLCP",
+     "sourceVersion": "57becb10bb21b8c9118b7eb1be9b535697139bb016512f6984688310d47aff39"
+    },
+    "resolved": {
+     "center": [
+      0.0,
+      0.0
+     ],
+     "distortion": {
+      "focal": [
+       3.19,
+       3.19
+      ],
+      "imageCenter": [
+       0.5013,
+       0.4991
+      ],
+      "model": "acm",
+      "terms": [
+       0.018,
+       -0.041,
+       0.019,
+       0.00012,
+       -8e-05
+      ]
+     },
+     "flags": [
+      "lcpConventionUnverified"
+     ],
+     "imageCrop": 1.613,
+     "orientation": 1,
+     "realFocal": 75.0,
+     "tca": {
+      "blue": {
+       "focal": [
+        3.19,
+        3.19
+       ],
+       "imageCenter": [
+        0.5013,
+        0.4991
+       ],
+       "scale": 0.99975,
+       "terms": [
+        -0.00112,
+        0.0007,
+        -0.0002,
+        -1e-05,
+        2e-05
+       ]
+      },
+      "model": "acm",
+      "red": {
+       "focal": [
+        3.19,
+        3.19
+       ],
+       "imageCenter": [
+        0.5013,
+        0.4991
+       ],
+       "scale": 1.00025,
+       "terms": [
+        0.00132,
+        -0.0009,
+        0.0003,
+        2e-05,
+        -1e-05
+       ]
+      }
+     },
+     "vignetting": {
+      "focal": [
+       3.19,
+       3.19
+      ],
+      "imageCenter": [
+       0.5008,
+       0.4995
+      ],
+      "model": "acm",
+      "terms": [
+       -0.59,
+       0.23,
+       -0.048
+      ]
+     }
+    }
+   },
+   "fNumber": 4,
+   "file": "synthetic-other-mount-75mm.lcp",
+   "focal": 75,
+   "height": 4640,
+   "imageCrop": 1.613,
+   "orientation": 1,
+   "width": 6960
+  },
+  {
+   "camera": {
+    "make": "Canon",
+    "model": "Canon EOS R7"
+   },
+   "expected": {
+    "profile": {
+     "calibAspect": 1.5,
+     "calibCrop": 1.5,
+     "key": "57becb10bb21b8c9118b7eb1be9b535697139bb016512f6984688310d47aff39",
+     "mountRelation": "otherMount",
+     "name": "Viltrox 75mm F1.2 XF (synthetic)",
+     "source": "userLCP",
+     "sourceVersion": "57becb10bb21b8c9118b7eb1be9b535697139bb016512f6984688310d47aff39"
+    },
+    "resolved": {
+     "center": [
+      0.0,
+      0.0
+     ],
+     "distortion": {
+      "focal": [
+       3.19,
+       3.19
+      ],
+      "imageCenter": [
+       0.5013,
+       0.4991
+      ],
+      "model": "acm",
+      "terms": [
+       0.018,
+       -0.041,
+       0.019,
+       0.00012,
+       -8e-05
+      ]
+     },
+     "flags": [
+      "lcpConventionUnverified",
+      "vignettingOutsideCalibratedRange"
+     ],
+     "imageCrop": 1.613,
+     "orientation": 1,
+     "realFocal": 75.0,
+     "tca": {
+      "blue": {
+       "focal": [
+        3.19,
+        3.19
+       ],
+       "imageCenter": [
+        0.5013,
+        0.4991
+       ],
+       "scale": 0.99975,
+       "terms": [
+        -0.00112,
+        0.0007,
+        -0.0002,
+        -1e-05,
+        2e-05
+       ]
+      },
+      "model": "acm",
+      "red": {
+       "focal": [
+        3.19,
+        3.19
+       ],
+       "imageCenter": [
+        0.5013,
+        0.4991
+       ],
+       "scale": 1.00025,
+       "terms": [
+        0.00132,
+        -0.0009,
+        0.0003,
+        2e-05,
+        -1e-05
+       ]
+      }
+     },
+     "vignetting": {
+      "focal": [
+       3.19,
+       3.19
+      ],
+      "imageCenter": [
+       0.5008,
+       0.4995
+      ],
+      "model": "acm",
+      "terms": [
+       -0.21,
+       0.07,
+       -0.012
+      ]
+     }
+    }
+   },
+   "fNumber": 16,
+   "file": "synthetic-other-mount-75mm.lcp",
+   "focal": 75,
+   "height": 4640,
+   "imageCrop": 1.613,
+   "orientation": 1,
+   "width": 6960
+  },
+  {
+   "camera": {
+    "make": "Canon",
+    "model": "Canon EOS R7"
+   },
+   "expected": {
+    "profile": {
+     "calibAspect": 1.5,
+     "calibCrop": 1.5,
+     "key": "57becb10bb21b8c9118b7eb1be9b535697139bb016512f6984688310d47aff39",
+     "mountRelation": "otherMount",
+     "name": "Viltrox 75mm F1.2 XF (synthetic)",
+     "source": "userLCP",
+     "sourceVersion": "57becb10bb21b8c9118b7eb1be9b535697139bb016512f6984688310d47aff39"
+    },
+    "resolved": {
+     "center": [
+      0.0,
+      0.0
+     ],
+     "distortion": {
+      "focal": [
+       3.19,
+       3.19
+      ],
+      "imageCenter": [
+       0.5013,
+       0.4991
+      ],
+      "model": "acm",
+      "terms": [
+       0.018,
+       -0.041,
+       0.019,
+       0.00012,
+       -8e-05
+      ]
+     },
+     "flags": [
+      "lcpConventionUnverified",
+      "vignettingOutsideCalibratedRange"
+     ],
+     "imageCrop": 1.613,
+     "orientation": 1,
+     "realFocal": 75.0,
+     "tca": {
+      "blue": {
+       "focal": [
+        3.19,
+        3.19
+       ],
+       "imageCenter": [
+        0.5013,
+        0.4991
+       ],
+       "scale": 0.99975,
+       "terms": [
+        -0.00112,
+        0.0007,
+        -0.0002,
+        -1e-05,
+        2e-05
+       ]
+      },
+      "model": "acm",
+      "red": {
+       "focal": [
+        3.19,
+        3.19
+       ],
+       "imageCenter": [
+        0.5013,
+        0.4991
+       ],
+       "scale": 1.00025,
+       "terms": [
+        0.00132,
+        -0.0009,
+        0.0003,
+        2e-05,
+        -1e-05
+       ]
+      }
+     },
+     "vignetting": {
+      "focal": [
+       3.19,
+       3.19
+      ],
+      "imageCenter": [
+       0.5008,
+       0.4995
+      ],
+      "model": "acm",
+      "terms": [
+       -1.250047,
+       0.507914,
+       -0.110531
+      ]
+     }
+    }
+   },
+   "fNumber": 1.0,
+   "file": "synthetic-other-mount-75mm.lcp",
+   "focal": 75,
+   "height": 4640,
+   "imageCrop": 1.613,
+   "orientation": 1,
+   "width": 6960
+  },
+  {
+   "camera": {
+    "make": "Canon",
+    "model": "Canon EOS R7"
+   },
+   "expected": {
+    "profile": {
+     "calibAspect": 1.5,
+     "calibCrop": 1.5,
+     "key": "57becb10bb21b8c9118b7eb1be9b535697139bb016512f6984688310d47aff39",
+     "mountRelation": "otherMount",
+     "name": "Viltrox 75mm F1.2 XF (synthetic)",
+     "source": "userLCP",
+     "sourceVersion": "57becb10bb21b8c9118b7eb1be9b535697139bb016512f6984688310d47aff39"
+    },
+    "resolved": {
+     "center": [
+      0.0,
+      0.0
+     ],
+     "distortion": {
+      "focal": [
+       3.19,
+       3.19
+      ],
+      "imageCenter": [
+       0.5013,
+       0.4991
+      ],
+      "model": "acm",
+      "terms": [
+       0.018,
+       -0.041,
+       0.019,
+       0.00012,
+       -8e-05
+      ]
+     },
+     "flags": [
+      "chromaticAberrationOutsideCalibratedRange",
+      "distortionOutsideCalibratedRange",
+      "lcpConventionUnverified",
+      "vignettingOutsideCalibratedRange"
+     ],
+     "imageCrop": 1.613,
+     "orientation": 1,
+     "realFocal": 50.0,
+     "tca": {
+      "blue": {
+       "focal": [
+        3.19,
+        3.19
+       ],
+       "imageCenter": [
+        0.5013,
+        0.4991
+       ],
+       "scale": 0.99975,
+       "terms": [
+        -0.00112,
+        0.0007,
+        -0.0002,
+        -1e-05,
+        2e-05
+       ]
+      },
+      "model": "acm",
+      "red": {
+       "focal": [
+        3.19,
+        3.19
+       ],
+       "imageCenter": [
+        0.5013,
+        0.4991
+       ],
+       "scale": 1.00025,
+       "terms": [
+        0.00132,
+        -0.0009,
+        0.0003,
+        2e-05,
+        -1e-05
+       ]
+      }
+     },
+     "vignetting": {
+      "focal": [
+       3.19,
+       3.19
+      ],
+      "imageCenter": [
+       0.5008,
+       0.4995
+      ],
+      "model": "acm",
+      "terms": [
+       -0.785538,
+       0.312332,
+       -0.066525
+      ]
+     }
+    }
+   },
+   "fNumber": 2.8,
+   "file": "synthetic-other-mount-75mm.lcp",
+   "focal": 50,
+   "height": 4640,
+   "imageCrop": 1.613,
+   "orientation": 1,
+   "width": 6960
+  },
+  {
+   "camera": {
+    "make": "Canon",
+    "model": "Canon EOS R7"
+   },
+   "expected": {
+    "profile": {
+     "calibAspect": 1.5,
+     "calibCrop": 1.5,
+     "key": "57becb10bb21b8c9118b7eb1be9b535697139bb016512f6984688310d47aff39",
+     "mountRelation": "otherMount",
+     "name": "Viltrox 75mm F1.2 XF (synthetic)",
+     "source": "userLCP",
+     "sourceVersion": "57becb10bb21b8c9118b7eb1be9b535697139bb016512f6984688310d47aff39"
+    },
+    "resolved": {
+     "center": [
+      0.0,
+      0.0
+     ],
+     "distortion": {
+      "focal": [
+       3.19,
+       3.19
+      ],
+      "imageCenter": [
+       0.5013,
+       0.4991
+      ],
+      "model": "acm",
+      "terms": [
+       0.018,
+       -0.041,
+       0.019,
+       0.00012,
+       -8e-05
+      ]
+     },
+     "flags": [
+      "lcpConventionUnverified"
+     ],
+     "imageCrop": 1.613,
+     "orientation": 6,
+     "realFocal": 75.0,
+     "tca": {
+      "blue": {
+       "focal": [
+        3.19,
+        3.19
+       ],
+       "imageCenter": [
+        0.5013,
+        0.4991
+       ],
+       "scale": 0.99975,
+       "terms": [
+        -0.00112,
+        0.0007,
+        -0.0002,
+        -1e-05,
+        2e-05
+       ]
+      },
+      "model": "acm",
+      "red": {
+       "focal": [
+        3.19,
+        3.19
+       ],
+       "imageCenter": [
+        0.5013,
+        0.4991
+       ],
+       "scale": 1.00025,
+       "terms": [
+        0.00132,
+        -0.0009,
+        0.0003,
+        2e-05,
+        -1e-05
+       ]
+      }
+     },
+     "vignetting": {
+      "focal": [
+       3.19,
+       3.19
+      ],
+      "imageCenter": [
+       0.5008,
+       0.4995
+      ],
+      "model": "acm",
+      "terms": [
+       -0.785538,
+       0.312332,
+       -0.066525
+      ]
+     }
+    }
+   },
+   "fNumber": 2.8,
+   "file": "synthetic-other-mount-75mm.lcp",
+   "focal": 75,
+   "height": 6960,
+   "imageCrop": 1.613,
+   "orientation": 6,
+   "width": 4640
+  },
+  {
+   "camera": {
+    "make": "Canon",
+    "model": "Canon EOS R7"
+   },
+   "expected": {
+    "profile": {
+     "calibAspect": 1.5,
+     "calibCrop": 1.5,
+     "key": "103befc9309c73ed28723da0ad640ce85abab3599ac665a1a80ad4f70c567f5b",
+     "mountRelation": "otherMount",
+     "name": "Viltrox 75mm F1.2 XF (synthetic)",
+     "source": "userLCP",
+     "sourceVersion": "103befc9309c73ed28723da0ad640ce85abab3599ac665a1a80ad4f70c567f5b"
+    },
+    "resolved": {
+     "center": [
+      0.0,
+      0.0
+     ],
+     "distortion": {
+      "focal": [
+       3.19,
+       3.19
+      ],
+      "imageCenter": [
+       0.5013,
+       0.4991
+      ],
+      "model": "acm",
+      "terms": [
+       0.018,
+       -0.041,
+       0.019,
+       0.00012,
+       -8e-05
+      ]
+     },
+     "flags": [
+      "lcpConventionUnverified"
+     ],
+     "imageCrop": 1.613,
+     "orientation": 1,
+     "realFocal": 75.0,
+     "tca": {
+      "blue": {
+       "focal": [
+        3.19,
+        3.19
+       ],
+       "imageCenter": [
+        0.5013,
+        0.4991
+       ],
+       "scale": 0.99975,
+       "terms": [
+        -0.00112,
+        0.0007,
+        -0.0002,
+        -1e-05,
+        2e-05
+       ]
+      },
+      "model": "acm",
+      "red": {
+       "focal": [
+        3.19,
+        3.19
+       ],
+       "imageCenter": [
+        0.5013,
+        0.4991
+       ],
+       "scale": 1.00025,
+       "terms": [
+        0.00132,
+        -0.0009,
+        0.0003,
+        2e-05,
+        -1e-05
+       ]
+      }
+     },
+     "vignetting": {
+      "focal": [
+       3.19,
+       3.19
+      ],
+      "imageCenter": [
+       0.5008,
+       0.4995
+      ],
+      "model": "acm",
+      "terms": [
+       -1.250047,
+       0.507914,
+       -0.110531
+      ]
+     }
+    }
+   },
+   "fNumber": 1.2,
+   "file": "synthetic-attributes.lcp",
+   "focal": 75,
+   "height": 4640,
+   "imageCrop": 1.613,
+   "orientation": 1,
+   "width": 6960
+  },
+  {
+   "camera": {
+    "make": "Canon",
+    "model": "Canon EOS R7"
+   },
+   "expected": {
+    "profile": {
+     "calibAspect": 1.5,
+     "calibCrop": 1.5,
+     "key": "103befc9309c73ed28723da0ad640ce85abab3599ac665a1a80ad4f70c567f5b",
+     "mountRelation": "otherMount",
+     "name": "Viltrox 75mm F1.2 XF (synthetic)",
+     "source": "userLCP",
+     "sourceVersion": "103befc9309c73ed28723da0ad640ce85abab3599ac665a1a80ad4f70c567f5b"
+    },
+    "resolved": {
+     "center": [
+      0.0,
+      0.0
+     ],
+     "distortion": {
+      "focal": [
+       3.19,
+       3.19
+      ],
+      "imageCenter": [
+       0.5013,
+       0.4991
+      ],
+      "model": "acm",
+      "terms": [
+       0.018,
+       -0.041,
+       0.019,
+       0.00012,
+       -8e-05
+      ]
+     },
+     "flags": [
+      "lcpConventionUnverified"
+     ],
+     "imageCrop": 1.613,
+     "orientation": 1,
+     "realFocal": 75.0,
+     "tca": {
+      "blue": {
+       "focal": [
+        3.19,
+        3.19
+       ],
+       "imageCenter": [
+        0.5013,
+        0.4991
+       ],
+       "scale": 0.99975,
+       "terms": [
+        -0.00112,
+        0.0007,
+        -0.0002,
+        -1e-05,
+        2e-05
+       ]
+      },
+      "model": "acm",
+      "red": {
+       "focal": [
+        3.19,
+        3.19
+       ],
+       "imageCenter": [
+        0.5013,
+        0.4991
+       ],
+       "scale": 1.00025,
+       "terms": [
+        0.00132,
+        -0.0009,
+        0.0003,
+        2e-05,
+        -1e-05
+       ]
+      }
+     },
+     "vignetting": {
+      "focal": [
+       3.19,
+       3.19
+      ],
+      "imageCenter": [
+       0.5008,
+       0.4995
+      ],
+      "model": "acm",
+      "terms": [
+       -1.027761252312,
+       0.414320589478,
+       -0.089472221252
+      ]
+     }
+    }
+   },
+   "fNumber": 1.8,
+   "file": "synthetic-attributes.lcp",
+   "focal": 75,
+   "height": 4640,
+   "imageCrop": 1.613,
+   "orientation": 1,
+   "width": 6960
+  },
+  {
+   "camera": {
+    "make": "Canon",
+    "model": "Canon EOS R7"
+   },
+   "expected": {
+    "profile": {
+     "calibAspect": 1.5,
+     "calibCrop": 1.5,
+     "key": "103befc9309c73ed28723da0ad640ce85abab3599ac665a1a80ad4f70c567f5b",
+     "mountRelation": "otherMount",
+     "name": "Viltrox 75mm F1.2 XF (synthetic)",
+     "source": "userLCP",
+     "sourceVersion": "103befc9309c73ed28723da0ad640ce85abab3599ac665a1a80ad4f70c567f5b"
+    },
+    "resolved": {
+     "center": [
+      0.0,
+      0.0
+     ],
+     "distortion": {
+      "focal": [
+       3.19,
+       3.19
+      ],
+      "imageCenter": [
+       0.5013,
+       0.4991
+      ],
+      "model": "acm",
+      "terms": [
+       0.018,
+       -0.041,
+       0.019,
+       0.00012,
+       -8e-05
+      ]
+     },
+     "flags": [
+      "chromaticAberrationOutsideCalibratedRange",
+      "distortionOutsideCalibratedRange",
+      "lcpConventionUnverified",
+      "vignettingOutsideCalibratedRange"
+     ],
+     "imageCrop": 1.613,
+     "orientation": 1,
+     "realFocal": 50.0,
+     "tca": {
+      "blue": {
+       "focal": [
+        3.19,
+        3.19
+       ],
+       "imageCenter": [
+        0.5013,
+        0.4991
+       ],
+       "scale": 0.99975,
+       "terms": [
+        -0.00112,
+        0.0007,
+        -0.0002,
+        -1e-05,
+        2e-05
+       ]
+      },
+      "model": "acm",
+      "red": {
+       "focal": [
+        3.19,
+        3.19
+       ],
+       "imageCenter": [
+        0.5013,
+        0.4991
+       ],
+       "scale": 1.00025,
+       "terms": [
+        0.00132,
+        -0.0009,
+        0.0003,
+        2e-05,
+        -1e-05
+       ]
+      }
+     },
+     "vignetting": {
+      "focal": [
+       3.19,
+       3.19
+      ],
+      "imageCenter": [
+       0.5008,
+       0.4995
+      ],
+      "model": "acm",
+      "terms": [
+       -0.785538,
+       0.312332,
+       -0.066525
+      ]
+     }
+    }
+   },
+   "fNumber": 2.8,
+   "file": "synthetic-attributes.lcp",
+   "focal": 50,
+   "height": 4640,
+   "imageCrop": 1.613,
+   "orientation": 1,
+   "width": 6960
+  },
+  {
+   "camera": {
+    "make": "Canon",
+    "model": "Canon EOS R7"
+   },
+   "expected": {
+    "profile": {
+     "calibAspect": 1.5,
+     "calibCrop": 1.613,
+     "key": "97e4fcd2222239219221a897a1bbbe483ecd6404b8052720a025969e8d18e79b",
+     "mountRelation": "native",
+     "name": "Synthetic RF 24-70mm F2.8 (project-made)",
+     "source": "userLCP",
+     "sourceVersion": "97e4fcd2222239219221a897a1bbbe483ecd6404b8052720a025969e8d18e79b"
+    },
+    "resolved": {
+     "center": [
+      0.0,
+      0.0
+     ],
+     "distortion": {
+      "focal": [
+       1.076233,
+       1.076233
+      ],
+      "imageCenter": [
+       0.4994,
+       0.5021
+      ],
+      "model": "acm",
+      "terms": [
+       -0.09,
+       0.05,
+       -0.01,
+       0.0003,
+       -0.0002
+      ]
+     },
+     "flags": [
+      "lcpConventionUnverified"
+     ],
+     "imageCrop": 1.613,
+     "orientation": 1,
+     "realFocal": 24.0,
+     "tca": null,
+     "vignetting": {
+      "focal": [
+       1.076233,
+       1.076233
+      ],
+      "imageCenter": [
+       0.4996,
+       0.5017
+      ],
+      "model": "acm",
+      "terms": [
+       -0.743498,
+       0.210874,
+       -0.042175
+      ]
+     }
+    }
+   },
+   "fNumber": 2.8,
+   "file": "synthetic-native-zoom.lcp",
+   "focal": 24,
+   "height": 4640,
+   "imageCrop": 1.613,
+   "orientation": 1,
+   "width": 6960
+  },
+  {
+   "camera": {
+    "make": "Canon",
+    "model": "Canon EOS R7"
+   },
+   "expected": {
+    "profile": {
+     "calibAspect": 1.5,
+     "calibCrop": 1.613,
+     "key": "97e4fcd2222239219221a897a1bbbe483ecd6404b8052720a025969e8d18e79b",
+     "mountRelation": "native",
+     "name": "Synthetic RF 24-70mm F2.8 (project-made)",
+     "source": "userLCP",
+     "sourceVersion": "97e4fcd2222239219221a897a1bbbe483ecd6404b8052720a025969e8d18e79b"
+    },
+    "resolved": {
+     "center": [
+      0.0,
+      0.0
+     ],
+     "distortion": {
+      "focal": [
+       1.345291545455,
+       1.345291545455
+      ],
+      "imageCenter": [
+       0.4994,
+       0.5021
+      ],
+      "model": "acm",
+      "terms": [
+       -0.075652363636,
+       0.044782727273,
+       -0.009347636364,
+       0.000273818182,
+       -0.000186909091
+      ]
+     },
+     "flags": [
+      "lcpConventionUnverified"
+     ],
+     "imageCrop": 1.613,
+     "orientation": 1,
+     "realFocal": 30.0,
+     "tca": null,
+     "vignetting": {
+      "focal": [
+       1.345291545455,
+       1.345291545455
+      ],
+      "imageCenter": [
+       0.4996,
+       0.5017
+      ],
+      "model": "acm",
+      "terms": [
+       -0.480511980758,
+       0.15087439037,
+       -0.030174878074
+      ]
+     }
+    }
+   },
+   "fNumber": 5.6,
+   "file": "synthetic-native-zoom.lcp",
+   "focal": 30,
+   "height": 4640,
+   "imageCrop": 1.613,
+   "orientation": 1,
+   "width": 6960
+  },
+  {
+   "camera": {
+    "make": "Canon",
+    "model": "Canon EOS R7"
+   },
+   "expected": {
+    "profile": {
+     "calibAspect": 1.5,
+     "calibCrop": 1.613,
+     "key": "97e4fcd2222239219221a897a1bbbe483ecd6404b8052720a025969e8d18e79b",
+     "mountRelation": "native",
+     "name": "Synthetic RF 24-70mm F2.8 (project-made)",
+     "source": "userLCP",
+     "sourceVersion": "97e4fcd2222239219221a897a1bbbe483ecd6404b8052720a025969e8d18e79b"
+    },
+    "resolved": {
+     "center": [
+      0.0,
+      0.0
+     ],
+     "distortion": {
+      "focal": [
+       1.883408,
+       1.883408
+      ],
+      "imageCenter": [
+       0.4994,
+       0.5021
+      ],
+      "model": "acm",
+      "terms": [
+       -0.046956666667,
+       0.0343478,
+       -0.008043333333,
+       0.000221666667,
+       -0.0001606
+      ]
+     },
+     "flags": [
+      "lcpConventionUnverified"
+     ],
+     "imageCrop": 1.613,
+     "orientation": 1,
+     "realFocal": 42.0,
+     "tca": null,
+     "vignetting": {
+      "focal": [
+       1.883408,
+       1.883408
+      ],
+      "imageCenter": [
+       0.4996,
+       0.5017
+      ],
+      "model": "acm",
+      "terms": [
+       -0.574989710542,
+       0.191558562413,
+       -0.038311787358
+      ]
+     }
+    }
+   },
+   "fNumber": 3.5,
+   "file": "synthetic-native-zoom.lcp",
+   "focal": 42,
+   "height": 4640,
+   "imageCrop": 1.613,
+   "orientation": 1,
+   "width": 6960
+  },
+  {
+   "camera": {
+    "make": "Canon",
+    "model": "Canon EOS R7"
+   },
+   "expected": {
+    "profile": {
+     "calibAspect": 1.5,
+     "calibCrop": 1.613,
+     "key": "97e4fcd2222239219221a897a1bbbe483ecd6404b8052720a025969e8d18e79b",
+     "mountRelation": "native",
+     "name": "Synthetic RF 24-70mm F2.8 (project-made)",
+     "source": "userLCP",
+     "sourceVersion": "97e4fcd2222239219221a897a1bbbe483ecd6404b8052720a025969e8d18e79b"
+    },
+    "resolved": {
+     "center": [
+      0.0,
+      0.0
+     ],
+     "distortion": {
+      "focal": [
+       3.139013,
+       3.139013
+      ],
+      "imageCenter": [
+       0.4994,
+       0.5021
+      ],
+      "model": "acm",
+      "terms": [
+       0.02,
+       0.01,
+       -0.005,
+       0.0001,
+       -0.0001
+      ]
+     },
+     "flags": [
+      "lcpConventionUnverified"
+     ],
+     "imageCrop": 1.613,
+     "orientation": 1,
+     "realFocal": 70.0,
+     "tca": null,
+     "vignetting": {
+      "focal": [
+       3.139013,
+       3.139013
+      ],
+      "imageCenter": [
+       0.4996,
+       0.5017
+      ],
+      "model": "acm",
+      "terms": [
+       -0.247,
+       0.12,
+       -0.024
+      ]
+     }
+    }
+   },
+   "fNumber": 8,
+   "file": "synthetic-native-zoom.lcp",
+   "focal": 70,
+   "height": 4640,
+   "imageCrop": 1.613,
+   "orientation": 1,
+   "width": 6960
+  },
+  {
+   "camera": {
+    "make": "Canon",
+    "model": "Canon EOS R7"
+   },
+   "expected": {
+    "profile": {
+     "calibAspect": 1.5,
+     "calibCrop": 1.613,
+     "key": "97e4fcd2222239219221a897a1bbbe483ecd6404b8052720a025969e8d18e79b",
+     "mountRelation": "native",
+     "name": "Synthetic RF 24-70mm F2.8 (project-made)",
+     "source": "userLCP",
+     "sourceVersion": "97e4fcd2222239219221a897a1bbbe483ecd6404b8052720a025969e8d18e79b"
+    },
+    "resolved": {
+     "center": [
+      0.0,
+      0.0
+     ],
+     "distortion": {
+      "focal": [
+       1.076233,
+       1.076233
+      ],
+      "imageCenter": [
+       0.4994,
+       0.5021
+      ],
+      "model": "acm",
+      "terms": [
+       -0.09,
+       0.05,
+       -0.01,
+       0.0003,
+       -0.0002
+      ]
+     },
+     "flags": [
+      "distortionOutsideCalibratedRange",
+      "lcpConventionUnverified",
+      "vignettingOutsideCalibratedRange"
+     ],
+     "imageCrop": 1.613,
+     "orientation": 1,
+     "realFocal": 18.0,
+     "tca": null,
+     "vignetting": {
+      "focal": [
+       1.076233,
+       1.076233
+      ],
+      "imageCenter": [
+       0.4996,
+       0.5017
+      ],
+      "model": "acm",
+      "terms": [
+       -0.62,
+       0.18,
+       -0.036
+      ]
+     }
+    }
+   },
+   "fNumber": 4,
+   "file": "synthetic-native-zoom.lcp",
+   "focal": 18,
+   "height": 4640,
+   "imageCrop": 1.613,
+   "orientation": 1,
+   "width": 6960
+  },
+  {
+   "camera": {
+    "make": "Canon",
+    "model": "Canon EOS R7"
+   },
+   "expected": {
+    "profile": {
+     "calibAspect": 1.5,
+     "calibCrop": 1.613,
+     "key": "97e4fcd2222239219221a897a1bbbe483ecd6404b8052720a025969e8d18e79b",
+     "mountRelation": "native",
+     "name": "Synthetic RF 24-70mm F2.8 (project-made)",
+     "source": "userLCP",
+     "sourceVersion": "97e4fcd2222239219221a897a1bbbe483ecd6404b8052720a025969e8d18e79b"
+    },
+    "resolved": {
+     "center": [
+      0.0,
+      0.0
+     ],
+     "distortion": {
+      "focal": [
+       3.139013,
+       3.139013
+      ],
+      "imageCenter": [
+       0.4994,
+       0.5021
+      ],
+      "model": "acm",
+      "terms": [
+       0.02,
+       0.01,
+       -0.005,
+       0.0001,
+       -0.0001
+      ]
+     },
+     "flags": [
+      "distortionOutsideCalibratedRange",
+      "lcpConventionUnverified",
+      "vignettingOutsideCalibratedRange"
+     ],
+     "imageCrop": 1.613,
+     "orientation": 8,
+     "realFocal": 100.0,
+     "tca": null,
+     "vignetting": {
+      "focal": [
+       3.139013,
+       3.139013
+      ],
+      "imageCenter": [
+       0.4996,
+       0.5017
+      ],
+      "model": "acm",
+      "terms": [
+       -0.247,
+       0.12,
+       -0.024
+      ]
+     }
+    }
+   },
+   "fNumber": 11,
+   "file": "synthetic-native-zoom.lcp",
+   "focal": 100,
+   "height": 6960,
+   "imageCrop": 1.613,
+   "orientation": 8,
+   "width": 4640
+  },
+  {
+   "camera": {
+    "make": "Canon",
+    "model": "Canon EOS R7"
+   },
+   "expected": {
+    "error": "malformedXML"
+   },
+   "fNumber": 1.2,
+   "file": "corrupt-truncated.lcp",
+   "focal": 75,
+   "height": 4640,
+   "imageCrop": 1.613,
+   "orientation": 1,
+   "width": 6960
+  },
+  {
+   "camera": {
+    "make": "Canon",
+    "model": "Canon EOS R7"
+   },
+   "expected": {
+    "error": "noCameraProfiles"
+   },
+   "fNumber": 1.2,
+   "file": "corrupt-no-profiles.lcp",
+   "focal": 75,
+   "height": 4640,
+   "imageCrop": 1.613,
+   "orientation": 1,
+   "width": 6960
+  }
+ ],
+ "generator": "Tests/Fixtures/lens/make_lens_fixtures.py (s17_oracle.lcp_resolve_bytes)",
+ "normative": "expected.resolved (numbers rounded to 1e-12), profile.calibCrop, profile.calibAspect, and error vs non-error. profile.key/name/sourceVersion/mountRelation and the error reason strings are the oracle's illustrative choices.",
+ "schemaVersion": 1
+}

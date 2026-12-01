@@ -1,0 +1,12 @@
+{
+  "01-exposure.xmp": "accept",
+  "02-sequence.xmp": "accept",
+  "03-unknown-path.xmp": "accept",
+  "04-format-2.xmp": "reject:unsupported",
+  "05-foreign-namespace.xmp": "reject:malformed",
+  "06-duplicate.xmp": "reject:malformed",
+  "07-bag.xmp": "reject:malformed",
+  "08-lowercase-uuid.xmp": "reject:malformed",
+  "09-no-settings.xmp": "reject:malformed",
+  "10-toolkit.xmp": "reject:malformed"
+}

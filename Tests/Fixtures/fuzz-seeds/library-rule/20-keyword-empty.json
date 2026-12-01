@@ -1,0 +1,1 @@
+{"match":"all","rules":[{"field":"keyword","op":"empty","value":true}],"v":1}

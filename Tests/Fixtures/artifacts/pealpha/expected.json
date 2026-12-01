@@ -1,0 +1,374 @@
+{
+ "files": {
+  "r-area-over.pealpha": {
+   "expect": "reject",
+   "kind": "limitExceeded",
+   "why": "area 131072x2049 > 2^28"
+  },
+  "r-channels.pealpha": {
+   "expect": "reject",
+   "kind": "unsupported",
+   "why": "two channels"
+  },
+  "r-codec-unknown.pealpha": {
+   "expect": "reject",
+   "kind": "unsupported",
+   "why": "codec 3"
+  },
+  "r-decoded-lie.pealpha": {
+   "expect": "reject",
+   "kind": "malformed",
+   "why": "decoded bytes 2^32-1"
+  },
+  "r-deflate-adler.pealpha": {
+   "expect": "reject",
+   "kind": "integrity",
+   "why": "Adler-32 checksum flipped"
+  },
+  "r-deflate-overrun.pealpha": {
+   "expect": "reject",
+   "kind": "limitExceeded",
+   "why": "inflates to 4x the declared size"
+  },
+  "r-deflate-raw-not-zlib.pealpha": {
+   "expect": "reject",
+   "kind": "integrity",
+   "why": "raw DEFLATE without the zlib header"
+  },
+  "r-deflate-short.pealpha": {
+   "expect": "reject",
+   "kind": "malformed",
+   "why": "stream decodes to 4 bytes fewer"
+  },
+  "r-deflate-trailing.pealpha": {
+   "expect": "reject",
+   "kind": "malformed",
+   "why": "bytes after the zlib stream end"
+  },
+  "r-deflate-truncated.pealpha": {
+   "expect": "reject",
+   "kind": "malformed",
+   "why": "stream cut in the middle"
+  },
+  "r-duplicate-tile.pealpha": {
+   "expect": "reject",
+   "kind": "malformed",
+   "why": "tile (0,0) listed twice"
+  },
+  "r-edge-width.pealpha": {
+   "expect": "reject",
+   "kind": "malformed",
+   "why": "edge tile claims 256 wide"
+  },
+  "r-flags.pealpha": {
+   "expect": "reject",
+   "kind": "unsupported",
+   "why": "unknown flag"
+  },
+  "r-hash.pealpha": {
+   "expect": "reject",
+   "kind": "integrity",
+   "why": "tile 0 SHA-256 flipped"
+  },
+  "r-header-bytes.pealpha": {
+   "expect": "reject",
+   "kind": "malformed",
+   "why": "headerBytes 128"
+  },
+  "r-index-offset-wrap.pealpha": {
+   "expect": "reject",
+   "kind": "malformed",
+   "why": "indexOffset 2^64-1"
+  },
+  "r-index-offset.pealpha": {
+   "expect": "reject",
+   "kind": "malformed",
+   "why": "indexOffset off by one"
+  },
+  "r-magic.pealpha": {
+   "expect": "reject",
+   "kind": "malformed",
+   "why": "wrong magic"
+  },
+  "r-manifest-2p63.pealpha": {
+   "expect": "reject",
+   "kind": "limitExceeded",
+   "why": "manifest length 2^63"
+  },
+  "r-manifest-dims.pealpha": {
+   "expect": "reject",
+   "kind": "integrity",
+   "why": "coverageDimensions differ from the header"
+  },
+  "r-manifest-duplicate-key.pealpha": {
+   "expect": "reject",
+   "kind": "malformed",
+   "why": "duplicate key"
+  },
+  "r-manifest-instances-all.pealpha": {
+   "expect": "reject",
+   "kind": "malformed",
+   "why": "selectedInstances is not an array"
+  },
+  "r-manifest-missing-key.pealpha": {
+   "expect": "reject",
+   "kind": "malformed",
+   "why": "dependencyHash missing (all nine required)"
+  },
+  "r-manifest-normalization.pealpha": {
+   "expect": "reject",
+   "kind": "unsupported",
+   "why": "unregistered normalization clamp-unit v2"
+  },
+  "r-manifest-not-json.pealpha": {
+   "expect": "reject",
+   "kind": "malformed",
+   "why": "manifest is not JSON (truncated)"
+  },
+  "r-manifest-over-1mib.pealpha": {
+   "expect": "reject",
+   "kind": "limitExceeded",
+   "why": "manifest 1 MiB + 1"
+  },
+  "r-manifest-two-keys.pealpha": {
+   "expect": "reject",
+   "kind": "malformed",
+   "why": "only coordinateVersion and coverageDimensions"
+  },
+  "r-manifest-unknown-key.pealpha": {
+   "expect": "reject",
+   "kind": "malformed",
+   "why": "unknown manifest key"
+  },
+  "r-manifest-version.pealpha": {
+   "expect": "reject",
+   "kind": "unsupported",
+   "why": "coordinateVersion 2"
+  },
+  "r-offset-2p63.pealpha": {
+   "expect": "reject",
+   "kind": "malformed",
+   "why": "payload offset 2^63"
+  },
+  "r-offset-gap.pealpha": {
+   "expect": "reject",
+   "kind": "malformed",
+   "why": "gap between payloads"
+  },
+  "r-offset-overlap.pealpha": {
+   "expect": "reject",
+   "kind": "malformed",
+   "why": "payloads overlap"
+  },
+  "r-out-of-order.pealpha": {
+   "expect": "reject",
+   "kind": "malformed",
+   "why": "tiles (1,0) and (0,0) swapped"
+  },
+  "r-payload-offset.pealpha": {
+   "expect": "reject",
+   "kind": "malformed",
+   "why": "payloadOffset inside the index"
+  },
+  "r-raw-length.pealpha": {
+   "expect": "reject",
+   "kind": "malformed",
+   "why": "raw stored length != decoded length"
+  },
+  "r-reserved.pealpha": {
+   "expect": "reject",
+   "kind": "malformed",
+   "why": "reserved byte set"
+  },
+  "r-short-header.pealpha": {
+   "expect": "reject",
+   "kind": "malformed",
+   "why": "shorter than the header"
+  },
+  "r-sparse-hash.pealpha": {
+   "expect": "reject",
+   "kind": "integrity",
+   "why": "sparse tile hash is not SHA-256(zeros)"
+  },
+  "r-sparse-payload.pealpha": {
+   "expect": "reject",
+   "kind": "malformed",
+   "why": "sparse tile with an offset"
+  },
+  "r-tile-count-overflow.pealpha": {
+   "expect": "reject",
+   "kind": "malformed",
+   "why": "tileCount 2^32-1"
+  },
+  "r-tile-count.pealpha": {
+   "expect": "reject",
+   "kind": "malformed",
+   "why": "tileCount 5 for 2x2 tiles"
+  },
+  "r-tile-side.pealpha": {
+   "expect": "reject",
+   "kind": "unsupported",
+   "why": "tileSide 512"
+  },
+  "r-total-max.pealpha": {
+   "expect": "reject",
+   "kind": "malformed",
+   "why": "totalFileBytes 2^64-1"
+  },
+  "r-total-mismatch.pealpha": {
+   "expect": "reject",
+   "kind": "malformed",
+   "why": "totalFileBytes != file length"
+  },
+  "r-trailing.pealpha": {
+   "expect": "reject",
+   "kind": "malformed",
+   "why": "one byte after the last payload"
+  },
+  "r-truncated-raw.pealpha": {
+   "expect": "reject",
+   "kind": "malformed",
+   "why": "last byte cut"
+  },
+  "r-truncated.pealpha": {
+   "expect": "reject",
+   "kind": "malformed",
+   "why": "last byte cut; length field adjusted"
+  },
+  "r-value-1p5.pealpha": {
+   "expect": "reject",
+   "kind": "integrity",
+   "why": "1.5 with a correct hash"
+  },
+  "r-value-nan.pealpha": {
+   "expect": "reject",
+   "kind": "integrity",
+   "why": "NaN with a correct hash"
+  },
+  "r-value-neg-half.pealpha": {
+   "expect": "reject",
+   "kind": "integrity",
+   "why": "-0.5 with a correct hash"
+  },
+  "r-value-neg-subnormal.pealpha": {
+   "expect": "reject",
+   "kind": "integrity",
+   "why": "negative subnormal with a correct hash"
+  },
+  "r-value-neginf.pealpha": {
+   "expect": "reject",
+   "kind": "integrity",
+   "why": "-Inf with a correct hash"
+  },
+  "r-value-posinf.pealpha": {
+   "expect": "reject",
+   "kind": "integrity",
+   "why": "+Inf with a correct hash"
+  },
+  "r-version.pealpha": {
+   "expect": "reject",
+   "kind": "unsupported",
+   "why": "containerVersion 2"
+  },
+  "r-width-131073.pealpha": {
+   "expect": "reject",
+   "kind": "limitExceeded",
+   "why": "side over cap"
+  },
+  "r-width-2p32-1.pealpha": {
+   "expect": "reject",
+   "kind": "limitExceeded",
+   "why": "side 2^32-1"
+  },
+  "r-width-zero.pealpha": {
+   "expect": "reject",
+   "kind": "limitExceeded",
+   "why": "width 0"
+  },
+  "r-zlib-not-smaller.pealpha": {
+   "expect": "reject",
+   "kind": "malformed",
+   "why": "zlib stored >= decoded"
+  },
+  "v-1x1-half.pealpha": {
+   "expect": "decode",
+   "height": 1,
+   "sha256": "d99e58435243d9fef9c88273b8d553b4fba4d0baf8009d29eae74fa99e0d9f57",
+   "why": "1x1, raw (zlib is not smaller)",
+   "width": 1
+  },
+  "v-1x1-negzero.pealpha": {
+   "expect": "decode",
+   "height": 1,
+   "sha256": "6d58692645c9d1cfaf13541cbd258f86193ef63c2f1d38f6bbca9617372d7bd6",
+   "why": "-0 is stored, not sparse",
+   "width": 1
+  },
+  "v-256-negzero.pealpha": {
+   "expect": "decode",
+   "height": 256,
+   "sha256": "d3e67a3dfdb112904b8b6a903bfe8ddd1cc5d8f684363b09f698f7db1900f83d",
+   "why": "all -0: zlib, preserved as bytes",
+   "width": 256
+  },
+  "v-256-zero.pealpha": {
+   "expect": "decode",
+   "height": 256,
+   "sha256": "8a39d2abd3999ab73c34db2476849cddf303ce389b35826850f9a700589b4a90",
+   "why": "all +0: one sparse tile",
+   "width": 256
+  },
+  "v-256x160-dense-random.pealpha": {
+   "expect": "decode",
+   "height": 160,
+   "sha256": "8c20cc07ce8de9e496eebc20c35c15e54f086ccf4cf94ea5996dc83b2bf5027a",
+   "why": "random finite coverage (all bit patterns in [0, 1])",
+   "width": 256
+  },
+  "v-257x259-ramp.pealpha": {
+   "expect": "decode",
+   "height": 259,
+   "sha256": "bd660f1ab79f0deae6658b2a8f0a9d0027c7bac873b3633a6eb369fa2d6555a6",
+   "why": "edge tiles 1 and 3 px wide/high",
+   "width": 257
+  },
+  "v-257x259-subnormal-mixed.pealpha": {
+   "expect": "decode",
+   "height": 259,
+   "sha256": "339cbf1c7816ae393bf4e04087d6a703b11daba81e5a3cedb7192c8cf3be8e30",
+   "why": "subnormals, +0, -0, 1.0 bit-exact",
+   "width": 257
+  },
+  "v-260x258-base.pealpha": {
+   "expect": "decode",
+   "height": 258,
+   "sha256": "7a4e75582d394ed8f45f9f7bf01088af521c074012f921a79d7106a9e4d0f0c6",
+   "why": "the base of the hostile cases (zlib, raw, sparse, sparse)",
+   "width": 260
+  },
+  "v-512x384-soft-edges.pealpha": {
+   "expect": "decode",
+   "height": 384,
+   "sha256": "fb89be1cafde9fca04a622107a1f3f26c8de59d4746c9ab2996d7af9ad4c6c8e",
+   "why": "fractional soft edge (radial), sparse corners",
+   "width": 512
+  },
+  "v-600x300-mixed-codecs.pealpha": {
+   "expect": "decode",
+   "height": 300,
+   "sha256": "96adcb8857025dc597703466c02f81dce71e31e041cb2b58eeb67a5ff284f48b",
+   "why": "sparse, zlib and raw tiles in one file",
+   "width": 600
+  },
+  "v-64x48-scaled-manifest.pealpha": {
+   "expect": "decode",
+   "height": 48,
+   "sha256": "b6326e9705aec55ad0b1ef3546f3db2683d458ba408ff2d5749fcf9d806d5b67",
+   "why": "scale transform, two instances, non-ASCII version",
+   "width": 64
+  }
+ },
+ "generator": "make_pealpha_fixtures.py",
+ "seed": 20261001,
+ "spec": "docs/30 PEALPHA v1 (ADR-042; rulings 2026-10-01: all nine manifest keys required, coordinateVersion 1, normalization clamp-unit v1 only)"
+}

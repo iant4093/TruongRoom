@@ -1,0 +1,1 @@
+{"match":"all","rules":[{"field":"camera","op":"==","value":"a\u0001b"}],"v":1}

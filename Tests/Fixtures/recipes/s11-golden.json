@@ -1,0 +1,2050 @@
+{
+ "asset": "0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0",
+ "recipes": [
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"toneCurve\",\"params\":{\"blue\":[[0,0],[255,255]],\"green\":[[0,0],[255,255]],\"master\":[[0,10],[40,36],[128,130],[200,212],[255,245]],\"parametric\":{\"darks\":0,\"highlights\":0,\"lights\":0,\"shadows\":0,\"splits\":[25,50,75]},\"red\":[[0,0],[255,255]]},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "curve": {
+    "blue": [
+     [
+      0,
+      0
+     ],
+     [
+      255,
+      255
+     ]
+    ],
+    "green": [
+     [
+      0,
+      0
+     ],
+     [
+      255,
+      255
+     ]
+    ],
+    "master": [
+     [
+      0,
+      10
+     ],
+     [
+      40,
+      36
+     ],
+     [
+      128,
+      130
+     ],
+     [
+      200,
+      212
+     ],
+     [
+      255,
+      245
+     ]
+    ],
+    "parametric": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "red": [
+     [
+      0,
+      0
+     ],
+     [
+      255,
+      255
+     ]
+    ],
+    "splits": [
+     25,
+     50,
+     75
+    ]
+   },
+   "curveNode": true,
+   "exposureHundredths": 0,
+   "graphVersion": 3,
+   "kinds": [
+    "toneCurve"
+   ],
+   "mixer": {
+    "gray": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "hue": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "luminance": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "mode": "color",
+    "saturation": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "name": "curve-master-film",
+   "note": "the sheet's K5 (0.10): raised blacks, lowered whites",
+   "presence": {
+    "saturation": 0,
+    "vibrance": 0
+   },
+   "tone": {
+    "blacks": 0,
+    "contrast": 0,
+    "highlights": 0,
+    "shadows": 0,
+    "whites": 0
+   }
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"toneCurve\",\"params\":{\"blue\":[[0,0],[255,255]],\"green\":[[0,0],[255,255]],\"master\":[[0,0],[64,40],[192,215],[255,255]],\"parametric\":{\"darks\":0,\"highlights\":0,\"lights\":0,\"shadows\":0,\"splits\":[25,50,75]},\"red\":[[0,0],[255,255]]},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "curve": {
+    "blue": [
+     [
+      0,
+      0
+     ],
+     [
+      255,
+      255
+     ]
+    ],
+    "green": [
+     [
+      0,
+      0
+     ],
+     [
+      255,
+      255
+     ]
+    ],
+    "master": [
+     [
+      0,
+      0
+     ],
+     [
+      64,
+      40
+     ],
+     [
+      192,
+      215
+     ],
+     [
+      255,
+      255
+     ]
+    ],
+    "parametric": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "red": [
+     [
+      0,
+      0
+     ],
+     [
+      255,
+      255
+     ]
+    ],
+    "splits": [
+     25,
+     50,
+     75
+    ]
+   },
+   "curveNode": true,
+   "exposureHundredths": 0,
+   "graphVersion": 3,
+   "kinds": [
+    "toneCurve"
+   ],
+   "mixer": {
+    "gray": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "hue": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "luminance": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "mode": "color",
+    "saturation": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "name": "curve-master-s",
+   "note": "the sheet's K2",
+   "presence": {
+    "saturation": 0,
+    "vibrance": 0
+   },
+   "tone": {
+    "blacks": 0,
+    "contrast": 0,
+    "highlights": 0,
+    "shadows": 0,
+    "whites": 0
+   }
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"toneCurve\",\"params\":{\"blue\":[[0,0],[255,255]],\"green\":[[0,0],[255,255]],\"master\":[[0,255],[255,0]],\"parametric\":{\"darks\":0,\"highlights\":0,\"lights\":0,\"shadows\":0,\"splits\":[25,50,75]},\"red\":[[0,0],[255,255]]},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "curve": {
+    "blue": [
+     [
+      0,
+      0
+     ],
+     [
+      255,
+      255
+     ]
+    ],
+    "green": [
+     [
+      0,
+      0
+     ],
+     [
+      255,
+      255
+     ]
+    ],
+    "master": [
+     [
+      0,
+      255
+     ],
+     [
+      255,
+      0
+     ]
+    ],
+    "parametric": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "red": [
+     [
+      0,
+      0
+     ],
+     [
+      255,
+      255
+     ]
+    ],
+    "splits": [
+     25,
+     50,
+     75
+    ]
+   },
+   "curveNode": true,
+   "exposureHundredths": 0,
+   "graphVersion": 3,
+   "kinds": [
+    "toneCurve"
+   ],
+   "mixer": {
+    "gray": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "hue": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "luminance": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "mode": "color",
+    "saturation": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "name": "curve-inverted",
+   "note": "the sheet's K3: any y is allowed at the ends",
+   "presence": {
+    "saturation": 0,
+    "vibrance": 0
+   },
+   "tone": {
+    "blacks": 0,
+    "contrast": 0,
+    "highlights": 0,
+    "shadows": 0,
+    "whites": 0
+   }
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"toneCurve\",\"params\":{\"blue\":[[0,0],[255,255]],\"green\":[[0,0],[255,255]],\"master\":[[0,0],[128,255],[255,0]],\"parametric\":{\"darks\":0,\"highlights\":0,\"lights\":0,\"shadows\":0,\"splits\":[25,50,75]},\"red\":[[0,0],[255,255]]},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "curve": {
+    "blue": [
+     [
+      0,
+      0
+     ],
+     [
+      255,
+      255
+     ]
+    ],
+    "green": [
+     [
+      0,
+      0
+     ],
+     [
+      255,
+      255
+     ]
+    ],
+    "master": [
+     [
+      0,
+      0
+     ],
+     [
+      128,
+      255
+     ],
+     [
+      255,
+      0
+     ]
+    ],
+    "parametric": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "red": [
+     [
+      0,
+      0
+     ],
+     [
+      255,
+      255
+     ]
+    ],
+    "splits": [
+     25,
+     50,
+     75
+    ]
+   },
+   "curveNode": true,
+   "exposureHundredths": 0,
+   "graphVersion": 3,
+   "kinds": [
+    "toneCurve"
+   ],
+   "mixer": {
+    "gray": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "hue": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "luminance": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "mode": "color",
+    "saturation": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "name": "curve-peak",
+   "note": "the sheet's K4: a non-monotone curve is a valid curve",
+   "presence": {
+    "saturation": 0,
+    "vibrance": 0
+   },
+   "tone": {
+    "blacks": 0,
+    "contrast": 0,
+    "highlights": 0,
+    "shadows": 0,
+    "whites": 0
+   }
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"toneCurve\",\"params\":{\"blue\":[[0,0],[255,255]],\"green\":[[0,0],[255,255]],\"master\":[[0,0],[127,0],[128,255],[255,255]],\"parametric\":{\"darks\":0,\"highlights\":0,\"lights\":0,\"shadows\":0,\"splits\":[25,50,75]},\"red\":[[0,0],[255,255]]},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "curve": {
+    "blue": [
+     [
+      0,
+      0
+     ],
+     [
+      255,
+      255
+     ]
+    ],
+    "green": [
+     [
+      0,
+      0
+     ],
+     [
+      255,
+      255
+     ]
+    ],
+    "master": [
+     [
+      0,
+      0
+     ],
+     [
+      127,
+      0
+     ],
+     [
+      128,
+      255
+     ],
+     [
+      255,
+      255
+     ]
+    ],
+    "parametric": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "red": [
+     [
+      0,
+      0
+     ],
+     [
+      255,
+      255
+     ]
+    ],
+    "splits": [
+     25,
+     50,
+     75
+    ]
+   },
+   "curveNode": true,
+   "exposureHundredths": 0,
+   "graphVersion": 3,
+   "kinds": [
+    "toneCurve"
+   ],
+   "mixer": {
+    "gray": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "hue": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "luminance": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "mode": "color",
+    "saturation": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "name": "curve-one-unit-step",
+   "note": "knots one unit apart (the table's worst case)",
+   "presence": {
+    "saturation": 0,
+    "vibrance": 0
+   },
+   "tone": {
+    "blacks": 0,
+    "contrast": 0,
+    "highlights": 0,
+    "shadows": 0,
+    "whites": 0
+   }
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"toneCurve\",\"params\":{\"blue\":[[0,0],[255,255]],\"green\":[[0,0],[255,255]],\"master\":[[0,0],[255,255]],\"parametric\":{\"darks\":0,\"highlights\":0,\"lights\":0,\"shadows\":0,\"splits\":[25,50,75]},\"red\":[[0,0],[70,58],[190,204],[255,255]]},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "curve": {
+    "blue": [
+     [
+      0,
+      0
+     ],
+     [
+      255,
+      255
+     ]
+    ],
+    "green": [
+     [
+      0,
+      0
+     ],
+     [
+      255,
+      255
+     ]
+    ],
+    "master": [
+     [
+      0,
+      0
+     ],
+     [
+      255,
+      255
+     ]
+    ],
+    "parametric": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "red": [
+     [
+      0,
+      0
+     ],
+     [
+      70,
+      58
+     ],
+     [
+      190,
+      204
+     ],
+     [
+      255,
+      255
+     ]
+    ],
+    "splits": [
+     25,
+     50,
+     75
+    ]
+   },
+   "curveNode": true,
+   "exposureHundredths": 0,
+   "graphVersion": 3,
+   "kinds": [
+    "toneCurve"
+   ],
+   "mixer": {
+    "gray": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "hue": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "luminance": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "mode": "color",
+    "saturation": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "name": "curve-red",
+   "note": "one channel curve; the other three lists are written as the identity",
+   "presence": {
+    "saturation": 0,
+    "vibrance": 0
+   },
+   "tone": {
+    "blacks": 0,
+    "contrast": 0,
+    "highlights": 0,
+    "shadows": 0,
+    "whites": 0
+   }
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"toneCurve\",\"params\":{\"blue\":[[0,12],[96,100],[200,196],[255,240]],\"green\":[[0,4],[128,124],[255,250]],\"master\":[[0,10],[40,36],[128,130],[200,212],[255,245]],\"parametric\":{\"darks\":0,\"highlights\":0,\"lights\":0,\"shadows\":0,\"splits\":[25,50,75]},\"red\":[[0,0],[70,58],[190,204],[255,255]]},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "curve": {
+    "blue": [
+     [
+      0,
+      12
+     ],
+     [
+      96,
+      100
+     ],
+     [
+      200,
+      196
+     ],
+     [
+      255,
+      240
+     ]
+    ],
+    "green": [
+     [
+      0,
+      4
+     ],
+     [
+      128,
+      124
+     ],
+     [
+      255,
+      250
+     ]
+    ],
+    "master": [
+     [
+      0,
+      10
+     ],
+     [
+      40,
+      36
+     ],
+     [
+      128,
+      130
+     ],
+     [
+      200,
+      212
+     ],
+     [
+      255,
+      245
+     ]
+    ],
+    "parametric": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "red": [
+     [
+      0,
+      0
+     ],
+     [
+      70,
+      58
+     ],
+     [
+      190,
+      204
+     ],
+     [
+      255,
+      255
+     ]
+    ],
+    "splits": [
+     25,
+     50,
+     75
+    ]
+   },
+   "curveNode": true,
+   "exposureHundredths": 0,
+   "graphVersion": 3,
+   "kinds": [
+    "toneCurve"
+   ],
+   "mixer": {
+    "gray": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "hue": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "luminance": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "mode": "color",
+    "saturation": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "name": "curve-channels",
+   "note": "",
+   "presence": {
+    "saturation": 0,
+    "vibrance": 0
+   },
+   "tone": {
+    "blacks": 0,
+    "contrast": 0,
+    "highlights": 0,
+    "shadows": 0,
+    "whites": 0
+   }
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"toneCurve\",\"params\":{\"blue\":[[0,0],[255,255]],\"green\":[[0,0],[255,255]],\"master\":[[0,0],[255,255]],\"parametric\":{\"darks\":0,\"highlights\":-50,\"lights\":0,\"shadows\":30,\"splits\":[25,50,75]},\"red\":[[0,0],[255,255]]},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "curve": {
+    "blue": [
+     [
+      0,
+      0
+     ],
+     [
+      255,
+      255
+     ]
+    ],
+    "green": [
+     [
+      0,
+      0
+     ],
+     [
+      255,
+      255
+     ]
+    ],
+    "master": [
+     [
+      0,
+      0
+     ],
+     [
+      255,
+      255
+     ]
+    ],
+    "parametric": [
+     30,
+     0,
+     0,
+     -50
+    ],
+    "red": [
+     [
+      0,
+      0
+     ],
+     [
+      255,
+      255
+     ]
+    ],
+    "splits": [
+     25,
+     50,
+     75
+    ]
+   },
+   "curveNode": true,
+   "exposureHundredths": 0,
+   "graphVersion": 3,
+   "kinds": [
+    "toneCurve"
+   ],
+   "mixer": {
+    "gray": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "hue": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "luminance": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "mode": "color",
+    "saturation": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "name": "curve-parametric",
+   "note": "region values with the default splits",
+   "presence": {
+    "saturation": 0,
+    "vibrance": 0
+   },
+   "tone": {
+    "blacks": 0,
+    "contrast": 0,
+    "highlights": 0,
+    "shadows": 0,
+    "whites": 0
+   }
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"toneCurve\",\"params\":{\"blue\":[[0,0],[255,255]],\"green\":[[0,0],[255,255]],\"master\":[[0,0],[255,255]],\"parametric\":{\"darks\":100,\"highlights\":100,\"lights\":-100,\"shadows\":-100,\"splits\":[1,2,3]},\"red\":[[0,0],[255,255]]},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "curve": {
+    "blue": [
+     [
+      0,
+      0
+     ],
+     [
+      255,
+      255
+     ]
+    ],
+    "green": [
+     [
+      0,
+      0
+     ],
+     [
+      255,
+      255
+     ]
+    ],
+    "master": [
+     [
+      0,
+      0
+     ],
+     [
+      255,
+      255
+     ]
+    ],
+    "parametric": [
+     -100,
+     100,
+     -100,
+     100
+    ],
+    "red": [
+     [
+      0,
+      0
+     ],
+     [
+      255,
+      255
+     ]
+    ],
+    "splits": [
+     1,
+     2,
+     3
+    ]
+   },
+   "curveNode": true,
+   "exposureHundredths": 0,
+   "graphVersion": 3,
+   "kinds": [
+    "toneCurve"
+   ],
+   "mixer": {
+    "gray": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "hue": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "luminance": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "mode": "color",
+    "saturation": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "name": "curve-parametric-extremes",
+   "note": "",
+   "presence": {
+    "saturation": 0,
+    "vibrance": 0
+   },
+   "tone": {
+    "blacks": 0,
+    "contrast": 0,
+    "highlights": 0,
+    "shadows": 0,
+    "whites": 0
+   }
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"toneCurve\",\"params\":{\"blue\":[[0,0],[255,255]],\"green\":[[0,0],[255,255]],\"master\":[[0,0],[255,255]],\"parametric\":{\"darks\":0,\"highlights\":0,\"lights\":0,\"shadows\":0,\"splits\":[20,45,80]},\"red\":[[0,0],[255,255]]},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "curve": {
+    "blue": [
+     [
+      0,
+      0
+     ],
+     [
+      255,
+      255
+     ]
+    ],
+    "green": [
+     [
+      0,
+      0
+     ],
+     [
+      255,
+      255
+     ]
+    ],
+    "master": [
+     [
+      0,
+      0
+     ],
+     [
+      255,
+      255
+     ]
+    ],
+    "parametric": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "red": [
+     [
+      0,
+      0
+     ],
+     [
+      255,
+      255
+     ]
+    ],
+    "splits": [
+     20,
+     45,
+     80
+    ]
+   },
+   "curveNode": false,
+   "exposureHundredths": 0,
+   "graphVersion": 3,
+   "kinds": [
+    "toneCurve"
+   ],
+   "mixer": {
+    "gray": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "hue": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "luminance": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "mode": "color",
+    "saturation": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "name": "curve-splits-only",
+   "note": "recipe identity is not render identity (0.6): moved splits are stored with every region value 0, and there is no graph node",
+   "presence": {
+    "saturation": 0,
+    "vibrance": 0
+   },
+   "tone": {
+    "blacks": 0,
+    "contrast": 0,
+    "highlights": 0,
+    "shadows": 0,
+    "whites": 0
+   }
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"toneCurve\",\"params\":{\"blue\":[[0,0],[255,255]],\"green\":[[0,0],[255,255]],\"master\":[[0,0],[4,7],[8,8],[12,15],[16,16],[20,23],[24,24],[28,31],[32,32],[36,39],[40,40],[44,47],[48,48],[52,55],[56,56],[60,63],[64,64],[68,71],[72,72],[76,79],[80,80],[84,87],[88,88],[92,95],[96,96],[100,103],[104,104],[108,111],[112,112],[116,119],[120,120],[124,127],[128,128],[132,135],[136,136],[140,143],[144,144],[148,151],[152,152],[156,159],[160,160],[164,167],[168,168],[172,175],[176,176],[180,183],[184,184],[188,191],[192,192],[196,199],[200,200],[204,207],[208,208],[212,215],[216,216],[220,223],[224,224],[228,231],[232,232],[236,239],[240,240],[244,247],[248,248],[255,255]],\"parametric\":{\"darks\":0,\"highlights\":0,\"lights\":0,\"shadows\":0,\"splits\":[25,50,75]},\"red\":[[0,0],[255,255]]},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "curve": {
+    "blue": [
+     [
+      0,
+      0
+     ],
+     [
+      255,
+      255
+     ]
+    ],
+    "green": [
+     [
+      0,
+      0
+     ],
+     [
+      255,
+      255
+     ]
+    ],
+    "master": [
+     [
+      0,
+      0
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      8,
+      8
+     ],
+     [
+      12,
+      15
+     ],
+     [
+      16,
+      16
+     ],
+     [
+      20,
+      23
+     ],
+     [
+      24,
+      24
+     ],
+     [
+      28,
+      31
+     ],
+     [
+      32,
+      32
+     ],
+     [
+      36,
+      39
+     ],
+     [
+      40,
+      40
+     ],
+     [
+      44,
+      47
+     ],
+     [
+      48,
+      48
+     ],
+     [
+      52,
+      55
+     ],
+     [
+      56,
+      56
+     ],
+     [
+      60,
+      63
+     ],
+     [
+      64,
+      64
+     ],
+     [
+      68,
+      71
+     ],
+     [
+      72,
+      72
+     ],
+     [
+      76,
+      79
+     ],
+     [
+      80,
+      80
+     ],
+     [
+      84,
+      87
+     ],
+     [
+      88,
+      88
+     ],
+     [
+      92,
+      95
+     ],
+     [
+      96,
+      96
+     ],
+     [
+      100,
+      103
+     ],
+     [
+      104,
+      104
+     ],
+     [
+      108,
+      111
+     ],
+     [
+      112,
+      112
+     ],
+     [
+      116,
+      119
+     ],
+     [
+      120,
+      120
+     ],
+     [
+      124,
+      127
+     ],
+     [
+      128,
+      128
+     ],
+     [
+      132,
+      135
+     ],
+     [
+      136,
+      136
+     ],
+     [
+      140,
+      143
+     ],
+     [
+      144,
+      144
+     ],
+     [
+      148,
+      151
+     ],
+     [
+      152,
+      152
+     ],
+     [
+      156,
+      159
+     ],
+     [
+      160,
+      160
+     ],
+     [
+      164,
+      167
+     ],
+     [
+      168,
+      168
+     ],
+     [
+      172,
+      175
+     ],
+     [
+      176,
+      176
+     ],
+     [
+      180,
+      183
+     ],
+     [
+      184,
+      184
+     ],
+     [
+      188,
+      191
+     ],
+     [
+      192,
+      192
+     ],
+     [
+      196,
+      199
+     ],
+     [
+      200,
+      200
+     ],
+     [
+      204,
+      207
+     ],
+     [
+      208,
+      208
+     ],
+     [
+      212,
+      215
+     ],
+     [
+      216,
+      216
+     ],
+     [
+      220,
+      223
+     ],
+     [
+      224,
+      224
+     ],
+     [
+      228,
+      231
+     ],
+     [
+      232,
+      232
+     ],
+     [
+      236,
+      239
+     ],
+     [
+      240,
+      240
+     ],
+     [
+      244,
+      247
+     ],
+     [
+      248,
+      248
+     ],
+     [
+      255,
+      255
+     ]
+    ],
+    "parametric": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "red": [
+     [
+      0,
+      0
+     ],
+     [
+      255,
+      255
+     ]
+    ],
+    "splits": [
+     25,
+     50,
+     75
+    ]
+   },
+   "curveNode": true,
+   "exposureHundredths": 0,
+   "graphVersion": 3,
+   "kinds": [
+    "toneCurve"
+   ],
+   "mixer": {
+    "gray": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "hue": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "luminance": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "mode": "color",
+    "saturation": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "name": "curve-sixty-four-knots",
+   "note": "the longest list a curve may have",
+   "presence": {
+    "saturation": 0,
+    "vibrance": 0
+   },
+   "tone": {
+    "blacks": 0,
+    "contrast": 0,
+    "highlights": 0,
+    "shadows": 0,
+    "whites": 0
+   }
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"presence\",\"params\":{\"saturation\":-3,\"vibrance\":11},\"version\":1},{\"id\":\"toneCurve\",\"params\":{\"blue\":[[0,0],[255,255]],\"green\":[[0,0],[255,255]],\"master\":[[0,10],[40,36],[128,130],[200,212],[255,245]],\"parametric\":{\"darks\":0,\"highlights\":0,\"lights\":0,\"shadows\":0,\"splits\":[25,50,75]},\"red\":[[0,0],[255,255]]},\"version\":1},{\"id\":\"colorMixer\",\"params\":{\"gray\":[0,0,0,0,0,0,0,0],\"hue\":[0,0,0,0,0,0,0,0],\"luminance\":[0,0,0,0,0,0,0,0],\"mode\":\"color\",\"saturation\":[0,-20,0,0,0,0,0,0]},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "curve": {
+    "blue": [
+     [
+      0,
+      0
+     ],
+     [
+      255,
+      255
+     ]
+    ],
+    "green": [
+     [
+      0,
+      0
+     ],
+     [
+      255,
+      255
+     ]
+    ],
+    "master": [
+     [
+      0,
+      10
+     ],
+     [
+      40,
+      36
+     ],
+     [
+      128,
+      130
+     ],
+     [
+      200,
+      212
+     ],
+     [
+      255,
+      245
+     ]
+    ],
+    "parametric": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "red": [
+     [
+      0,
+      0
+     ],
+     [
+      255,
+      255
+     ]
+    ],
+    "splits": [
+     25,
+     50,
+     75
+    ]
+   },
+   "curveNode": true,
+   "exposureHundredths": 0,
+   "graphVersion": 3,
+   "kinds": [
+    "presence",
+    "toneCurve",
+    "colorMixer"
+   ],
+   "mixer": {
+    "gray": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "hue": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "luminance": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "mode": "color",
+    "saturation": [
+     0,
+     -20,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "name": "presence-curve-mixer",
+   "note": "canonical order: presence (10th kind), toneCurve (11th), colorMixer (12th)",
+   "presence": {
+    "saturation": -3,
+    "vibrance": 11
+   },
+   "tone": {
+    "blacks": 0,
+    "contrast": 0,
+    "highlights": 0,
+    "shadows": 0,
+    "whites": 0
+   }
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"exposure\",\"params\":{\"ev\":0.37},\"version\":1},{\"id\":\"basicTone\",\"params\":{\"blacks\":-5,\"contrast\":12,\"highlights\":0,\"shadows\":0,\"whites\":9},\"version\":1},{\"id\":\"presence\",\"params\":{\"saturation\":-3,\"vibrance\":11},\"version\":1},{\"id\":\"toneCurve\",\"params\":{\"blue\":[[0,12],[96,100],[200,196],[255,240]],\"green\":[[0,0],[255,255]],\"master\":[[0,0],[64,40],[192,215],[255,255]],\"parametric\":{\"darks\":-20,\"highlights\":0,\"lights\":0,\"shadows\":0,\"splits\":[25,50,75]},\"red\":[[0,0],[255,255]]},\"version\":1},{\"id\":\"colorMixer\",\"params\":{\"gray\":[0,0,0,0,0,0,0,0],\"hue\":[0,5,0,0,0,0,0,0],\"luminance\":[0,0,0,0,0,-50,0,0],\"mode\":\"color\",\"saturation\":[0,0,0,0,0,0,0,0]},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "curve": {
+    "blue": [
+     [
+      0,
+      12
+     ],
+     [
+      96,
+      100
+     ],
+     [
+      200,
+      196
+     ],
+     [
+      255,
+      240
+     ]
+    ],
+    "green": [
+     [
+      0,
+      0
+     ],
+     [
+      255,
+      255
+     ]
+    ],
+    "master": [
+     [
+      0,
+      0
+     ],
+     [
+      64,
+      40
+     ],
+     [
+      192,
+      215
+     ],
+     [
+      255,
+      255
+     ]
+    ],
+    "parametric": [
+     0,
+     -20,
+     0,
+     0
+    ],
+    "red": [
+     [
+      0,
+      0
+     ],
+     [
+      255,
+      255
+     ]
+    ],
+    "splits": [
+     25,
+     50,
+     75
+    ]
+   },
+   "curveNode": true,
+   "exposureHundredths": 37,
+   "graphVersion": 3,
+   "kinds": [
+    "exposure",
+    "basicTone",
+    "presence",
+    "toneCurve",
+    "colorMixer"
+   ],
+   "mixer": {
+    "gray": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "hue": [
+     0,
+     5,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "luminance": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     -50,
+     0,
+     0
+    ],
+    "mode": "color",
+    "saturation": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "name": "all-five",
+   "note": "every operation this build renders, in the canonical order",
+   "presence": {
+    "saturation": -3,
+    "vibrance": 11
+   },
+   "tone": {
+    "blacks": -5,
+    "contrast": 12,
+    "highlights": 0,
+    "shadows": 0,
+    "whites": 9
+   }
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"basicTone\",\"params\":{\"blacks\":4,\"contrast\":8,\"highlights\":0,\"shadows\":0,\"whites\":-6},\"version\":1},{\"id\":\"presence\",\"params\":{\"saturation\":-5,\"vibrance\":18},\"version\":1},{\"id\":\"toneCurve\",\"params\":{\"blue\":[[0,8],[80,84],[180,176],[255,246]],\"green\":[[0,0],[128,126],[255,252]],\"master\":[[0,14],[34,38],[70,72],[128,132],[190,198],[255,242]],\"parametric\":{\"darks\":0,\"highlights\":0,\"lights\":0,\"shadows\":0,\"splits\":[25,50,75]},\"red\":[[0,0],[60,56],[200,205],[255,255]]},\"version\":1},{\"id\":\"colorMixer\",\"params\":{\"gray\":[0,0,0,0,0,0,0,0],\"hue\":[0,0,0,0,0,0,0,0],\"luminance\":[0,0,0,0,0,0,0,0],\"mode\":\"color\",\"saturation\":[0,-9,0,-45,0,0,0,0]},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "curve": {
+    "blue": [
+     [
+      0,
+      8
+     ],
+     [
+      80,
+      84
+     ],
+     [
+      180,
+      176
+     ],
+     [
+      255,
+      246
+     ]
+    ],
+    "green": [
+     [
+      0,
+      0
+     ],
+     [
+      128,
+      126
+     ],
+     [
+      255,
+      252
+     ]
+    ],
+    "master": [
+     [
+      0,
+      14
+     ],
+     [
+      34,
+      38
+     ],
+     [
+      70,
+      72
+     ],
+     [
+      128,
+      132
+     ],
+     [
+      190,
+      198
+     ],
+     [
+      255,
+      242
+     ]
+    ],
+    "parametric": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "red": [
+     [
+      0,
+      0
+     ],
+     [
+      60,
+      56
+     ],
+     [
+      200,
+      205
+     ],
+     [
+      255,
+      255
+     ]
+    ],
+    "splits": [
+     25,
+     50,
+     75
+    ]
+   },
+   "curveNode": true,
+   "exposureHundredths": 0,
+   "graphVersion": 3,
+   "kinds": [
+    "basicTone",
+    "presence",
+    "toneCurve",
+    "colorMixer"
+   ],
+   "mixer": {
+    "gray": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "hue": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "luminance": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "mode": "color",
+    "saturation": [
+     0,
+     -9,
+     0,
+     -45,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "name": "p-like-synthetic",
+   "note": "synthetic knots in the shape of a typical preset (a 6-knot master and 3-4-knot channel curves); never a user's preset",
+   "presence": {
+    "saturation": -5,
+    "vibrance": 18
+   },
+   "tone": {
+    "blacks": 4,
+    "contrast": 8,
+    "highlights": 0,
+    "shadows": 0,
+    "whites": -6
+   }
+  }
+ ]
+}

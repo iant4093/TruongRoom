@@ -1,0 +1,1081 @@
+{
+ "asset": "0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0",
+ "recipes": [
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"colorGrade\",\"params\":{\"balance\":20,\"blending\":50,\"global\":{\"hue\":0,\"lum\":0,\"sat\":0},\"highlights\":{\"hue\":40,\"lum\":0,\"sat\":25},\"midtones\":{\"hue\":0,\"lum\":0,\"sat\":0},\"shadows\":{\"hue\":220,\"lum\":0,\"sat\":20}},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "exposureHundredths": 0,
+   "grade": {
+    "balance": 20,
+    "blending": 50,
+    "global": {
+     "hue": 0,
+     "lum": 0,
+     "sat": 0
+    },
+    "highlights": {
+     "hue": 40,
+     "lum": 0,
+     "sat": 25
+    },
+    "midtones": {
+     "hue": 0,
+     "lum": 0,
+     "sat": 0
+    },
+    "shadows": {
+     "hue": 220,
+     "lum": 0,
+     "sat": 20
+    }
+   },
+   "gradeNode": true,
+   "graphVersion": 3,
+   "kinds": [
+    "colorGrade"
+   ],
+   "mixer": {
+    "gray": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "hue": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "luminance": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "mode": "color",
+    "saturation": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "name": "grade-sheet-fixture",
+   "note": "the operator sheet's fixture values (section 3): Blending stays at its default, 50",
+   "presence": {
+    "saturation": 0,
+    "vibrance": 0
+   },
+   "tone": {
+    "blacks": 0,
+    "contrast": 0,
+    "highlights": 0,
+    "shadows": 0,
+    "whites": 0
+   }
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"colorGrade\",\"params\":{\"balance\":15,\"blending\":100,\"global\":{\"hue\":0,\"lum\":0,\"sat\":0},\"highlights\":{\"hue\":47,\"lum\":0,\"sat\":5},\"midtones\":{\"hue\":0,\"lum\":0,\"sat\":0},\"shadows\":{\"hue\":215,\"lum\":0,\"sat\":5}},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "exposureHundredths": 0,
+   "grade": {
+    "balance": 15,
+    "blending": 100,
+    "global": {
+     "hue": 0,
+     "lum": 0,
+     "sat": 0
+    },
+    "highlights": {
+     "hue": 47,
+     "lum": 0,
+     "sat": 5
+    },
+    "midtones": {
+     "hue": 0,
+     "lum": 0,
+     "sat": 0
+    },
+    "shadows": {
+     "hue": 215,
+     "lum": 0,
+     "sat": 5
+    }
+   },
+   "gradeNode": true,
+   "graphVersion": 3,
+   "kinds": [
+    "colorGrade"
+   ],
+   "mixer": {
+    "gray": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "hue": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "luminance": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "mode": "color",
+    "saturation": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "name": "grade-sheet-encoding",
+   "note": "the sheet's encoding example (0.10)",
+   "presence": {
+    "saturation": 0,
+    "vibrance": 0
+   },
+   "tone": {
+    "blacks": 0,
+    "contrast": 0,
+    "highlights": 0,
+    "shadows": 0,
+    "whites": 0
+   }
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"colorGrade\",\"params\":{\"balance\":-30,\"blending\":30,\"global\":{\"hue\":300,\"lum\":-10,\"sat\":3},\"highlights\":{\"hue\":40,\"lum\":12,\"sat\":25},\"midtones\":{\"hue\":30,\"lum\":4,\"sat\":6},\"shadows\":{\"hue\":220,\"lum\":-8,\"sat\":20}},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "exposureHundredths": 0,
+   "grade": {
+    "balance": -30,
+    "blending": 30,
+    "global": {
+     "hue": 300,
+     "lum": -10,
+     "sat": 3
+    },
+    "highlights": {
+     "hue": 40,
+     "lum": 12,
+     "sat": 25
+    },
+    "midtones": {
+     "hue": 30,
+     "lum": 4,
+     "sat": 6
+    },
+    "shadows": {
+     "hue": 220,
+     "lum": -8,
+     "sat": 20
+    }
+   },
+   "gradeNode": true,
+   "graphVersion": 3,
+   "kinds": [
+    "colorGrade"
+   ],
+   "mixer": {
+    "gray": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "hue": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "luminance": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "mode": "color",
+    "saturation": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "name": "grade-all-ranges",
+   "note": "",
+   "presence": {
+    "saturation": 0,
+    "vibrance": 0
+   },
+   "tone": {
+    "blacks": 0,
+    "contrast": 0,
+    "highlights": 0,
+    "shadows": 0,
+    "whites": 0
+   }
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"colorGrade\",\"params\":{\"balance\":-100,\"blending\":0,\"global\":{\"hue\":180,\"lum\":-100,\"sat\":100},\"highlights\":{\"hue\":359,\"lum\":100,\"sat\":100},\"midtones\":{\"hue\":0,\"lum\":100,\"sat\":100},\"shadows\":{\"hue\":359,\"lum\":-100,\"sat\":100}},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "exposureHundredths": 0,
+   "grade": {
+    "balance": -100,
+    "blending": 0,
+    "global": {
+     "hue": 180,
+     "lum": -100,
+     "sat": 100
+    },
+    "highlights": {
+     "hue": 359,
+     "lum": 100,
+     "sat": 100
+    },
+    "midtones": {
+     "hue": 0,
+     "lum": 100,
+     "sat": 100
+    },
+    "shadows": {
+     "hue": 359,
+     "lum": -100,
+     "sat": 100
+    }
+   },
+   "gradeNode": true,
+   "graphVersion": 3,
+   "kinds": [
+    "colorGrade"
+   ],
+   "mixer": {
+    "gray": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "hue": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "luminance": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "mode": "color",
+    "saturation": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "name": "grade-extremes",
+   "note": "",
+   "presence": {
+    "saturation": 0,
+    "vibrance": 0
+   },
+   "tone": {
+    "blacks": 0,
+    "contrast": 0,
+    "highlights": 0,
+    "shadows": 0,
+    "whites": 0
+   }
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"colorGrade\",\"params\":{\"balance\":0,\"blending\":50,\"global\":{\"hue\":0,\"lum\":-10,\"sat\":0},\"highlights\":{\"hue\":0,\"lum\":0,\"sat\":0},\"midtones\":{\"hue\":0,\"lum\":0,\"sat\":0},\"shadows\":{\"hue\":0,\"lum\":0,\"sat\":0}},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "exposureHundredths": 0,
+   "grade": {
+    "balance": 0,
+    "blending": 50,
+    "global": {
+     "hue": 0,
+     "lum": -10,
+     "sat": 0
+    },
+    "highlights": {
+     "hue": 0,
+     "lum": 0,
+     "sat": 0
+    },
+    "midtones": {
+     "hue": 0,
+     "lum": 0,
+     "sat": 0
+    },
+    "shadows": {
+     "hue": 0,
+     "lum": 0,
+     "sat": 0
+    }
+   },
+   "gradeNode": true,
+   "graphVersion": 3,
+   "kinds": [
+    "colorGrade"
+   ],
+   "mixer": {
+    "gray": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "hue": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "luminance": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "mode": "color",
+    "saturation": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "name": "grade-luminance-only",
+   "note": "a luminance alone renders (no saturation anywhere)",
+   "presence": {
+    "saturation": 0,
+    "vibrance": 0
+   },
+   "tone": {
+    "blacks": 0,
+    "contrast": 0,
+    "highlights": 0,
+    "shadows": 0,
+    "whites": 0
+   }
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"colorGrade\",\"params\":{\"balance\":0,\"blending\":50,\"global\":{\"hue\":0,\"lum\":0,\"sat\":0},\"highlights\":{\"hue\":0,\"lum\":0,\"sat\":0},\"midtones\":{\"hue\":0,\"lum\":0,\"sat\":0},\"shadows\":{\"hue\":215,\"lum\":0,\"sat\":0}},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "exposureHundredths": 0,
+   "grade": {
+    "balance": 0,
+    "blending": 50,
+    "global": {
+     "hue": 0,
+     "lum": 0,
+     "sat": 0
+    },
+    "highlights": {
+     "hue": 0,
+     "lum": 0,
+     "sat": 0
+    },
+    "midtones": {
+     "hue": 0,
+     "lum": 0,
+     "sat": 0
+    },
+    "shadows": {
+     "hue": 215,
+     "lum": 0,
+     "sat": 0
+    }
+   },
+   "gradeNode": false,
+   "graphVersion": 3,
+   "kinds": [
+    "colorGrade"
+   ],
+   "mixer": {
+    "gray": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "hue": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "luminance": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "mode": "color",
+    "saturation": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "name": "grade-hue-stored",
+   "note": "recipe identity is not render identity (0.6): the hue is stored at saturation 0, and there is no graph node",
+   "presence": {
+    "saturation": 0,
+    "vibrance": 0
+   },
+   "tone": {
+    "blacks": 0,
+    "contrast": 0,
+    "highlights": 0,
+    "shadows": 0,
+    "whites": 0
+   }
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"colorGrade\",\"params\":{\"balance\":0,\"blending\":100,\"global\":{\"hue\":0,\"lum\":0,\"sat\":0},\"highlights\":{\"hue\":0,\"lum\":0,\"sat\":0},\"midtones\":{\"hue\":0,\"lum\":0,\"sat\":0},\"shadows\":{\"hue\":0,\"lum\":0,\"sat\":0}},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "exposureHundredths": 0,
+   "grade": {
+    "balance": 0,
+    "blending": 100,
+    "global": {
+     "hue": 0,
+     "lum": 0,
+     "sat": 0
+    },
+    "highlights": {
+     "hue": 0,
+     "lum": 0,
+     "sat": 0
+    },
+    "midtones": {
+     "hue": 0,
+     "lum": 0,
+     "sat": 0
+    },
+    "shadows": {
+     "hue": 0,
+     "lum": 0,
+     "sat": 0
+    }
+   },
+   "gradeNode": false,
+   "graphVersion": 3,
+   "kinds": [
+    "colorGrade"
+   ],
+   "mixer": {
+    "gray": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "hue": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "luminance": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "mode": "color",
+    "saturation": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "name": "grade-blending-stored",
+   "note": "an imported photo keeps its own Blending (ADR-053 item 2): stored, no graph node",
+   "presence": {
+    "saturation": 0,
+    "vibrance": 0
+   },
+   "tone": {
+    "blacks": 0,
+    "contrast": 0,
+    "highlights": 0,
+    "shadows": 0,
+    "whites": 0
+   }
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"colorGrade\",\"params\":{\"balance\":35,\"blending\":50,\"global\":{\"hue\":0,\"lum\":0,\"sat\":0},\"highlights\":{\"hue\":0,\"lum\":0,\"sat\":0},\"midtones\":{\"hue\":0,\"lum\":0,\"sat\":0},\"shadows\":{\"hue\":0,\"lum\":0,\"sat\":0}},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "exposureHundredths": 0,
+   "grade": {
+    "balance": 35,
+    "blending": 50,
+    "global": {
+     "hue": 0,
+     "lum": 0,
+     "sat": 0
+    },
+    "highlights": {
+     "hue": 0,
+     "lum": 0,
+     "sat": 0
+    },
+    "midtones": {
+     "hue": 0,
+     "lum": 0,
+     "sat": 0
+    },
+    "shadows": {
+     "hue": 0,
+     "lum": 0,
+     "sat": 0
+    }
+   },
+   "gradeNode": false,
+   "graphVersion": 3,
+   "kinds": [
+    "colorGrade"
+   ],
+   "mixer": {
+    "gray": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "hue": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "luminance": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "mode": "color",
+    "saturation": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "name": "grade-balance-stored",
+   "note": "a Balance alone is stored, no graph node",
+   "presence": {
+    "saturation": 0,
+    "vibrance": 0
+   },
+   "tone": {
+    "blacks": 0,
+    "contrast": 0,
+    "highlights": 0,
+    "shadows": 0,
+    "whites": 0
+   }
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"colorMixer\",\"params\":{\"gray\":[0,0,0,0,0,0,0,0],\"hue\":[0,0,0,0,0,0,0,0],\"luminance\":[0,0,0,0,0,0,0,0],\"mode\":\"color\",\"saturation\":[0,-20,0,0,0,0,0,0]},\"version\":1},{\"id\":\"colorGrade\",\"params\":{\"balance\":0,\"blending\":50,\"global\":{\"hue\":0,\"lum\":0,\"sat\":0},\"highlights\":{\"hue\":0,\"lum\":0,\"sat\":0},\"midtones\":{\"hue\":0,\"lum\":0,\"sat\":0},\"shadows\":{\"hue\":220,\"lum\":0,\"sat\":20}},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "exposureHundredths": 0,
+   "grade": {
+    "balance": 0,
+    "blending": 50,
+    "global": {
+     "hue": 0,
+     "lum": 0,
+     "sat": 0
+    },
+    "highlights": {
+     "hue": 0,
+     "lum": 0,
+     "sat": 0
+    },
+    "midtones": {
+     "hue": 0,
+     "lum": 0,
+     "sat": 0
+    },
+    "shadows": {
+     "hue": 220,
+     "lum": 0,
+     "sat": 20
+    }
+   },
+   "gradeNode": true,
+   "graphVersion": 3,
+   "kinds": [
+    "colorMixer",
+    "colorGrade"
+   ],
+   "mixer": {
+    "gray": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "hue": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "luminance": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "mode": "color",
+    "saturation": [
+     0,
+     -20,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "name": "mixer-grade",
+   "note": "canonical order: colorMixer (12th kind), then colorGrade (13th kind)",
+   "presence": {
+    "saturation": 0,
+    "vibrance": 0
+   },
+   "tone": {
+    "blacks": 0,
+    "contrast": 0,
+    "highlights": 0,
+    "shadows": 0,
+    "whites": 0
+   }
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"colorMixer\",\"params\":{\"gray\":[0,40,0,0,0,0,0,0],\"hue\":[0,0,0,0,0,0,0,0],\"luminance\":[0,0,0,0,0,0,0,0],\"mode\":\"grayscale\",\"saturation\":[0,0,0,0,0,0,0,0]},\"version\":1},{\"id\":\"colorGrade\",\"params\":{\"balance\":15,\"blending\":100,\"global\":{\"hue\":0,\"lum\":0,\"sat\":0},\"highlights\":{\"hue\":47,\"lum\":0,\"sat\":5},\"midtones\":{\"hue\":0,\"lum\":0,\"sat\":0},\"shadows\":{\"hue\":215,\"lum\":0,\"sat\":5}},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "exposureHundredths": 0,
+   "grade": {
+    "balance": 15,
+    "blending": 100,
+    "global": {
+     "hue": 0,
+     "lum": 0,
+     "sat": 0
+    },
+    "highlights": {
+     "hue": 47,
+     "lum": 0,
+     "sat": 5
+    },
+    "midtones": {
+     "hue": 0,
+     "lum": 0,
+     "sat": 0
+    },
+    "shadows": {
+     "hue": 215,
+     "lum": 0,
+     "sat": 5
+    }
+   },
+   "gradeNode": true,
+   "graphVersion": 3,
+   "kinds": [
+    "colorMixer",
+    "colorGrade"
+   ],
+   "mixer": {
+    "gray": [
+     0,
+     40,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "hue": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "luminance": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "mode": "grayscale",
+    "saturation": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "name": "grayscale-grade",
+   "note": "grading tones a Black & White photo (it runs after the mixer)",
+   "presence": {
+    "saturation": 0,
+    "vibrance": 0
+   },
+   "tone": {
+    "blacks": 0,
+    "contrast": 0,
+    "highlights": 0,
+    "shadows": 0,
+    "whites": 0
+   }
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"exposure\",\"params\":{\"ev\":0.37},\"version\":1},{\"id\":\"basicTone\",\"params\":{\"blacks\":-5,\"contrast\":12,\"highlights\":0,\"shadows\":0,\"whites\":9},\"version\":1},{\"id\":\"presence\",\"params\":{\"saturation\":-3,\"vibrance\":11},\"version\":1},{\"id\":\"colorMixer\",\"params\":{\"gray\":[0,0,0,0,0,0,0,0],\"hue\":[0,5,0,0,0,0,0,0],\"luminance\":[0,0,0,0,0,-50,0,0],\"mode\":\"color\",\"saturation\":[0,0,0,0,0,0,0,0]},\"version\":1},{\"id\":\"colorGrade\",\"params\":{\"balance\":20,\"blending\":50,\"global\":{\"hue\":0,\"lum\":0,\"sat\":0},\"highlights\":{\"hue\":40,\"lum\":0,\"sat\":25},\"midtones\":{\"hue\":0,\"lum\":0,\"sat\":0},\"shadows\":{\"hue\":220,\"lum\":0,\"sat\":20}},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "exposureHundredths": 37,
+   "grade": {
+    "balance": 20,
+    "blending": 50,
+    "global": {
+     "hue": 0,
+     "lum": 0,
+     "sat": 0
+    },
+    "highlights": {
+     "hue": 40,
+     "lum": 0,
+     "sat": 25
+    },
+    "midtones": {
+     "hue": 0,
+     "lum": 0,
+     "sat": 0
+    },
+    "shadows": {
+     "hue": 220,
+     "lum": 0,
+     "sat": 20
+    }
+   },
+   "gradeNode": true,
+   "graphVersion": 3,
+   "kinds": [
+    "exposure",
+    "basicTone",
+    "presence",
+    "colorMixer",
+    "colorGrade"
+   ],
+   "mixer": {
+    "gray": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "hue": [
+     0,
+     5,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "luminance": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     -50,
+     0,
+     0
+    ],
+    "mode": "color",
+    "saturation": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "name": "all-five",
+   "note": "every operation this build renders, in the canonical order",
+   "presence": {
+    "saturation": -3,
+    "vibrance": 11
+   },
+   "tone": {
+    "blacks": -5,
+    "contrast": 12,
+    "highlights": 0,
+    "shadows": 0,
+    "whites": 9
+   }
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"basicTone\",\"params\":{\"blacks\":4,\"contrast\":8,\"highlights\":0,\"shadows\":0,\"whites\":-6},\"version\":1},{\"id\":\"presence\",\"params\":{\"saturation\":-5,\"vibrance\":18},\"version\":1},{\"id\":\"colorGrade\",\"params\":{\"balance\":25,\"blending\":100,\"global\":{\"hue\":0,\"lum\":0,\"sat\":0},\"highlights\":{\"hue\":44,\"lum\":0,\"sat\":11},\"midtones\":{\"hue\":0,\"lum\":0,\"sat\":0},\"shadows\":{\"hue\":222,\"lum\":0,\"sat\":4}},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "exposureHundredths": 0,
+   "grade": {
+    "balance": 25,
+    "blending": 100,
+    "global": {
+     "hue": 0,
+     "lum": 0,
+     "sat": 0
+    },
+    "highlights": {
+     "hue": 44,
+     "lum": 0,
+     "sat": 11
+    },
+    "midtones": {
+     "hue": 0,
+     "lum": 0,
+     "sat": 0
+    },
+    "shadows": {
+     "hue": 222,
+     "lum": 0,
+     "sat": 4
+    }
+   },
+   "gradeNode": true,
+   "graphVersion": 3,
+   "kinds": [
+    "basicTone",
+    "presence",
+    "colorGrade"
+   ],
+   "mixer": {
+    "gray": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "hue": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "luminance": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "mode": "color",
+    "saturation": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "name": "p-like-synthetic",
+   "note": "synthetic values in the field set of a typical split-toning preset (shadow and highlight hue and saturation, balance; Blending 100 as an imported photo carries it); never a user's preset",
+   "presence": {
+    "saturation": -5,
+    "vibrance": 18
+   },
+   "tone": {
+    "blacks": 4,
+    "contrast": 8,
+    "highlights": 0,
+    "shadows": 0,
+    "whites": -6
+   }
+  }
+ ]
+}

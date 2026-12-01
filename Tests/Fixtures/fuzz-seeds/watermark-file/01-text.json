@@ -1,0 +1,1 @@
+{"id":"0f3c2a1e-5b6d-4c7e-8f90-a1b2c3d4e5f6","name":"Copyright","schema":1,"spec":{"anchor":"bottomRight","color":"#FFFFFF","fontFamily":null,"fontWeight":"regular","image":null,"insetXPermille":20,"insetYPermille":20,"kind":"text","opacity":60,"rotation":0,"schema":1,"shadow":false,"sizePermille":30,"text":"© {year} {copyright}"}}

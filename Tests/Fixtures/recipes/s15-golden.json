@@ -1,0 +1,524 @@
+{
+ "asset": "0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0",
+ "recipes": [
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"postCropVignette\",\"params\":{\"amount\":-2,\"feather\":78,\"highlights\":0,\"midpoint\":45,\"roundness\":0,\"style\":\"highlightPriority\"},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "codec": "ok",
+   "grain": {
+    "amount": 0,
+    "roughness": 50,
+    "seed": null,
+    "size": 25
+   },
+   "grainNode": false,
+   "grainPresent": false,
+   "graphVersion": 3,
+   "kinds": [
+    "postCropVignette"
+   ],
+   "name": "vignette-sheet",
+   "note": "the sheet's example values (0.10)",
+   "vignette": {
+    "amount": -2,
+    "feather": 78,
+    "highlights": 0,
+    "midpoint": 45,
+    "roundness": 0,
+    "style": "highlightPriority"
+   },
+   "vignetteNode": true,
+   "vignettePresent": true
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"postCropVignette\",\"params\":{\"amount\":-30,\"feather\":50,\"highlights\":0,\"midpoint\":50,\"roundness\":0,\"style\":\"highlightPriority\"},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "codec": "ok",
+   "grain": {
+    "amount": 0,
+    "roughness": 50,
+    "seed": null,
+    "size": 25
+   },
+   "grainNode": false,
+   "grainPresent": false,
+   "graphVersion": 3,
+   "kinds": [
+    "postCropVignette"
+   ],
+   "name": "vignette-amount-only",
+   "note": "one field; the others are written at their defaults",
+   "vignette": {
+    "amount": -30,
+    "feather": 50,
+    "highlights": 0,
+    "midpoint": 50,
+    "roundness": 0,
+    "style": "highlightPriority"
+   },
+   "vignetteNode": true,
+   "vignettePresent": true
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"postCropVignette\",\"params\":{\"amount\":-100,\"feather\":0,\"highlights\":100,\"midpoint\":0,\"roundness\":-100,\"style\":\"highlightPriority\"},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "codec": "ok",
+   "grain": {
+    "amount": 0,
+    "roughness": 50,
+    "seed": null,
+    "size": 25
+   },
+   "grainNode": false,
+   "grainPresent": false,
+   "graphVersion": 3,
+   "kinds": [
+    "postCropVignette"
+   ],
+   "name": "vignette-dark-extremes",
+   "note": "",
+   "vignette": {
+    "amount": -100,
+    "feather": 0,
+    "highlights": 100,
+    "midpoint": 0,
+    "roundness": -100,
+    "style": "highlightPriority"
+   },
+   "vignetteNode": true,
+   "vignettePresent": true
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"postCropVignette\",\"params\":{\"amount\":100,\"feather\":100,\"highlights\":0,\"midpoint\":100,\"roundness\":100,\"style\":\"highlightPriority\"},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "codec": "ok",
+   "grain": {
+    "amount": 0,
+    "roughness": 50,
+    "seed": null,
+    "size": 25
+   },
+   "grainNode": false,
+   "grainPresent": false,
+   "graphVersion": 3,
+   "kinds": [
+    "postCropVignette"
+   ],
+   "name": "vignette-light-extremes",
+   "note": "",
+   "vignette": {
+    "amount": 100,
+    "feather": 100,
+    "highlights": 0,
+    "midpoint": 100,
+    "roundness": 100,
+    "style": "highlightPriority"
+   },
+   "vignetteNode": true,
+   "vignettePresent": true
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"postCropVignette\",\"params\":{\"amount\":0,\"feather\":70,\"highlights\":0,\"midpoint\":30,\"roundness\":0,\"style\":\"highlightPriority\"},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "codec": "ok",
+   "grain": {
+    "amount": 0,
+    "roughness": 50,
+    "seed": null,
+    "size": 25
+   },
+   "grainNode": false,
+   "grainPresent": false,
+   "graphVersion": 3,
+   "kinds": [
+    "postCropVignette"
+   ],
+   "name": "vignette-stored-at-amount-zero",
+   "note": "recipe identity is not render identity (0.6): the fields are stored at amount 0, and there is no graph node",
+   "vignette": {
+    "amount": 0,
+    "feather": 70,
+    "highlights": 0,
+    "midpoint": 30,
+    "roundness": 0,
+    "style": "highlightPriority"
+   },
+   "vignetteNode": false,
+   "vignettePresent": true
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"postCropVignette\",\"params\":{\"amount\":-20,\"feather\":50,\"highlights\":0,\"midpoint\":50,\"roundness\":0,\"style\":\"colorPriority\"},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "codec": "unsupported",
+   "grain": {
+    "amount": 0,
+    "roughness": 50,
+    "seed": null,
+    "size": 25
+   },
+   "grainNode": false,
+   "grainPresent": false,
+   "graphVersion": 3,
+   "kinds": [
+    "postCropVignette"
+   ],
+   "name": "vignette-color-priority",
+   "note": "a declared style this build cannot render (U-10): the parser reads it, the codec reports unsupported",
+   "vignette": {
+    "amount": -20,
+    "feather": 50,
+    "highlights": 0,
+    "midpoint": 50,
+    "roundness": 0,
+    "style": "colorPriority"
+   },
+   "vignetteNode": true,
+   "vignettePresent": true
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"postCropVignette\",\"params\":{\"amount\":-20,\"feather\":50,\"highlights\":0,\"midpoint\":50,\"roundness\":0,\"style\":\"paintOverlay\"},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "codec": "unsupported",
+   "grain": {
+    "amount": 0,
+    "roughness": 50,
+    "seed": null,
+    "size": 25
+   },
+   "grainNode": false,
+   "grainPresent": false,
+   "graphVersion": 3,
+   "kinds": [
+    "postCropVignette"
+   ],
+   "name": "vignette-paint-overlay",
+   "note": "",
+   "vignette": {
+    "amount": -20,
+    "feather": 50,
+    "highlights": 0,
+    "midpoint": 50,
+    "roundness": 0,
+    "style": "paintOverlay"
+   },
+   "vignetteNode": true,
+   "vignettePresent": true
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"postCropVignette\",\"params\":{\"amount\":0,\"feather\":50,\"highlights\":0,\"midpoint\":50,\"roundness\":0,\"style\":\"colorPriority\"},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "codec": "unsupported",
+   "grain": {
+    "amount": 0,
+    "roughness": 50,
+    "seed": null,
+    "size": 25
+   },
+   "grainNode": false,
+   "grainPresent": false,
+   "graphVersion": 3,
+   "kinds": [
+    "postCropVignette"
+   ],
+   "name": "vignette-other-style-at-amount-zero",
+   "note": "another style is unsupported even with no graph node: it is never shown as Highlight Priority",
+   "vignette": {
+    "amount": 0,
+    "feather": 50,
+    "highlights": 0,
+    "midpoint": 50,
+    "roundness": 0,
+    "style": "colorPriority"
+   },
+   "vignetteNode": false,
+   "vignettePresent": true
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"grain\",\"params\":{\"amount\":10,\"roughness\":38,\"seed\":1653368407,\"size\":20},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "codec": "ok",
+   "grain": {
+    "amount": 10,
+    "roughness": 38,
+    "seed": 1653368407,
+    "size": 20
+   },
+   "grainNode": true,
+   "grainPresent": true,
+   "graphVersion": 3,
+   "kinds": [
+    "grain"
+   ],
+   "name": "grain-sheet",
+   "note": "the sheet's example values (0.10)",
+   "vignette": {
+    "amount": 0,
+    "feather": 50,
+    "highlights": 0,
+    "midpoint": 50,
+    "roundness": 0,
+    "style": "highlightPriority"
+   },
+   "vignetteNode": false,
+   "vignettePresent": false
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"grain\",\"params\":{\"amount\":25,\"roughness\":50,\"seed\":1653368407,\"size\":25},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "codec": "ok",
+   "grain": {
+    "amount": 25,
+    "roughness": 50,
+    "seed": 1653368407,
+    "size": 25
+   },
+   "grainNode": true,
+   "grainPresent": true,
+   "graphVersion": 3,
+   "kinds": [
+    "grain"
+   ],
+   "name": "grain-amount-only",
+   "note": "",
+   "vignette": {
+    "amount": 0,
+    "feather": 50,
+    "highlights": 0,
+    "midpoint": 50,
+    "roundness": 0,
+    "style": "highlightPriority"
+   },
+   "vignetteNode": false,
+   "vignettePresent": false
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"grain\",\"params\":{\"amount\":100,\"roughness\":100,\"seed\":1653368407,\"size\":100},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "codec": "ok",
+   "grain": {
+    "amount": 100,
+    "roughness": 100,
+    "seed": 1653368407,
+    "size": 100
+   },
+   "grainNode": true,
+   "grainPresent": true,
+   "graphVersion": 3,
+   "kinds": [
+    "grain"
+   ],
+   "name": "grain-extremes",
+   "note": "",
+   "vignette": {
+    "amount": 0,
+    "feather": 50,
+    "highlights": 0,
+    "midpoint": 50,
+    "roundness": 0,
+    "style": "highlightPriority"
+   },
+   "vignetteNode": false,
+   "vignettePresent": false
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"grain\",\"params\":{\"amount\":0,\"roughness\":50,\"seed\":1653368407,\"size\":25},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "codec": "ok",
+   "grain": {
+    "amount": 0,
+    "roughness": 50,
+    "seed": 1653368407,
+    "size": 25
+   },
+   "grainNode": false,
+   "grainPresent": true,
+   "graphVersion": 3,
+   "kinds": [
+    "grain"
+   ],
+   "name": "grain-seed-kept-at-defaults",
+   "note": "every field back at its default: the operation stays (it carries its seed), and there is no graph node",
+   "vignette": {
+    "amount": 0,
+    "feather": 50,
+    "highlights": 0,
+    "midpoint": 50,
+    "roundness": 0,
+    "style": "highlightPriority"
+   },
+   "vignetteNode": false,
+   "vignettePresent": false
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"grain\",\"params\":{\"amount\":0,\"roughness\":10,\"seed\":1653368407,\"size\":60},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "codec": "ok",
+   "grain": {
+    "amount": 0,
+    "roughness": 10,
+    "seed": 1653368407,
+    "size": 60
+   },
+   "grainNode": false,
+   "grainPresent": true,
+   "graphVersion": 3,
+   "kinds": [
+    "grain"
+   ],
+   "name": "grain-stored-at-amount-zero",
+   "note": "",
+   "vignette": {
+    "amount": 0,
+    "feather": 50,
+    "highlights": 0,
+    "midpoint": 50,
+    "roundness": 0,
+    "style": "highlightPriority"
+   },
+   "vignetteNode": false,
+   "vignettePresent": false
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"grain\",\"params\":{\"amount\":10,\"roughness\":50,\"seed\":0,\"size\":25},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "codec": "ok",
+   "grain": {
+    "amount": 10,
+    "roughness": 50,
+    "seed": 0,
+    "size": 25
+   },
+   "grainNode": true,
+   "grainPresent": true,
+   "graphVersion": 3,
+   "kinds": [
+    "grain"
+   ],
+   "name": "grain-seed-zero",
+   "note": "",
+   "vignette": {
+    "amount": 0,
+    "feather": 50,
+    "highlights": 0,
+    "midpoint": 50,
+    "roundness": 0,
+    "style": "highlightPriority"
+   },
+   "vignetteNode": false,
+   "vignettePresent": false
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"grain\",\"params\":{\"amount\":10,\"roughness\":50,\"seed\":4294967295,\"size\":25},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "codec": "ok",
+   "grain": {
+    "amount": 10,
+    "roughness": 50,
+    "seed": 4294967295,
+    "size": 25
+   },
+   "grainNode": true,
+   "grainPresent": true,
+   "graphVersion": 3,
+   "kinds": [
+    "grain"
+   ],
+   "name": "grain-seed-maximum",
+   "note": "",
+   "vignette": {
+    "amount": 0,
+    "feather": 50,
+    "highlights": 0,
+    "midpoint": 50,
+    "roundness": 0,
+    "style": "highlightPriority"
+   },
+   "vignetteNode": false,
+   "vignettePresent": false
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"postCropVignette\",\"params\":{\"amount\":-30,\"feather\":60,\"highlights\":50,\"midpoint\":50,\"roundness\":0,\"style\":\"highlightPriority\"},\"version\":1},{\"id\":\"grain\",\"params\":{\"amount\":25,\"roughness\":50,\"seed\":1653368407,\"size\":25},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "codec": "ok",
+   "grain": {
+    "amount": 25,
+    "roughness": 50,
+    "seed": 1653368407,
+    "size": 25
+   },
+   "grainNode": true,
+   "grainPresent": true,
+   "graphVersion": 3,
+   "kinds": [
+    "postCropVignette",
+    "grain"
+   ],
+   "name": "vignette-grain",
+   "note": "canonical order: postCropVignette (19th kind), then grain (20th kind); the real-use values",
+   "vignette": {
+    "amount": -30,
+    "feather": 60,
+    "highlights": 50,
+    "midpoint": 50,
+    "roundness": 0,
+    "style": "highlightPriority"
+   },
+   "vignetteNode": true,
+   "vignettePresent": true
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"exposure\",\"params\":{\"ev\":0.37},\"version\":1},{\"id\":\"basicTone\",\"params\":{\"blacks\":-5,\"contrast\":12,\"highlights\":0,\"shadows\":0,\"whites\":9},\"version\":1},{\"id\":\"presence\",\"params\":{\"saturation\":-3,\"vibrance\":11},\"version\":1},{\"id\":\"colorMixer\",\"params\":{\"gray\":[0,0,0,0,0,0,0,0],\"hue\":[0,5,0,0,0,0,0,0],\"luminance\":[0,0,0,0,0,-50,0,0],\"mode\":\"color\",\"saturation\":[0,0,0,0,0,0,0,0]},\"version\":1},{\"id\":\"postCropVignette\",\"params\":{\"amount\":-2,\"feather\":78,\"highlights\":0,\"midpoint\":45,\"roundness\":0,\"style\":\"highlightPriority\"},\"version\":1},{\"id\":\"grain\",\"params\":{\"amount\":10,\"roughness\":38,\"seed\":1653368407,\"size\":20},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "codec": "ok",
+   "grain": {
+    "amount": 10,
+    "roughness": 38,
+    "seed": 1653368407,
+    "size": 20
+   },
+   "grainNode": true,
+   "grainPresent": true,
+   "graphVersion": 3,
+   "kinds": [
+    "exposure",
+    "basicTone",
+    "presence",
+    "colorMixer",
+    "postCropVignette",
+    "grain"
+   ],
+   "name": "all-six",
+   "note": "every operation this build renders, in the canonical order",
+   "vignette": {
+    "amount": -2,
+    "feather": 78,
+    "highlights": 0,
+    "midpoint": 45,
+    "roundness": 0,
+    "style": "highlightPriority"
+   },
+   "vignetteNode": true,
+   "vignettePresent": true
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"basicTone\",\"params\":{\"blacks\":4,\"contrast\":8,\"highlights\":0,\"shadows\":0,\"whites\":-6},\"version\":1},{\"id\":\"presence\",\"params\":{\"saturation\":-5,\"vibrance\":18},\"version\":1},{\"id\":\"postCropVignette\",\"params\":{\"amount\":-9,\"feather\":68,\"highlights\":0,\"midpoint\":40,\"roundness\":0,\"style\":\"highlightPriority\"},\"version\":1},{\"id\":\"grain\",\"params\":{\"amount\":40,\"roughness\":64,\"seed\":77,\"size\":30},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "codec": "ok",
+   "grain": {
+    "amount": 40,
+    "roughness": 64,
+    "seed": 77,
+    "size": 30
+   },
+   "grainNode": true,
+   "grainPresent": true,
+   "graphVersion": 3,
+   "kinds": [
+    "basicTone",
+    "presence",
+    "postCropVignette",
+    "grain"
+   ],
+   "name": "p-like-synthetic",
+   "note": "synthetic values in the field set of a typical preset; never a user's preset",
+   "vignette": {
+    "amount": -9,
+    "feather": 68,
+    "highlights": 0,
+    "midpoint": 40,
+    "roundness": 0,
+    "style": "highlightPriority"
+   },
+   "vignetteNode": true,
+   "vignettePresent": true
+  }
+ ],
+ "seed": 1653368407,
+ "styles": [
+  "highlightPriority",
+  "colorPriority",
+  "paintOverlay"
+ ]
+}

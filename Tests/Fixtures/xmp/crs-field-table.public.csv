@@ -1,0 +1,325 @@
+row_id,namespace_uri,path,scope,value_type,minimum,maximum,enum_values,support_class,inert_rule,explicit_reset,operator_card,native_operation,native_parameter,native_version,slice,milestone,existence_evidence,semantics_evidence,unverified_mapping,export_encoder
+FT-001,adobe:ns:meta/,xmptk,metadata,text,,,,metadata,none,,,,,,S22,Beta 1,observed,observed,no,
+FT-002,http://ns.adobe.com/camera-raw-settings/1.0/,PresetType,metadata,enumeration,,,Normal|Look,metadata,none,,,,,,S22,Beta 1,observed,observed,no,
+FT-003,http://ns.adobe.com/camera-raw-settings/1.0/,UUID,metadata,text,,,,metadata,none,,,,,,S22,Beta 1,observed,observed,no,
+FT-004,http://ns.adobe.com/camera-raw-settings/1.0/,Cluster,metadata,text,,,,metadata,none,,,,,,S22,Beta 1,observed,observed,no,
+FT-005,http://ns.adobe.com/camera-raw-settings/1.0/,Copyright,metadata,text,,,,metadata,none,,,,,,S22,Beta 1,observed,observed,no,
+FT-006,http://ns.adobe.com/camera-raw-settings/1.0/,ContactInfo,metadata,text,,,,metadata,none,,,,,,S22,Beta 1,observed,observed,no,
+FT-007,http://ns.adobe.com/camera-raw-settings/1.0/,Name,metadata,langAlt,,,,metadata,none,,,,,,S22,Beta 1,observed,observed,no,
+FT-008,http://ns.adobe.com/camera-raw-settings/1.0/,ShortName,metadata,langAlt,,,,metadata,none,,,,,,S22,Beta 1,observed,observed,no,
+FT-009,http://ns.adobe.com/camera-raw-settings/1.0/,SortName,metadata,langAlt,,,,metadata,none,,,,,,S22,Beta 1,observed,observed,no,
+FT-010,http://ns.adobe.com/camera-raw-settings/1.0/,Group,metadata,langAlt,,,,metadata,none,,,,,,S22,Beta 1,observed,observed,no,
+FT-011,http://ns.adobe.com/camera-raw-settings/1.0/,Description,metadata,langAlt,,,,metadata,none,,,,,,S22,Beta 1,observed,observed,no,
+FT-012,http://ns.adobe.com/camera-raw-settings/1.0/,CameraModelRestriction,metadata,text,,,,metadata,none,,,,,,S22,Beta 1,observed,unverified,no,
+FT-013,http://ns.adobe.com/camera-raw-settings/1.0/,HasSettings,metadata,boolean,,,,metadata,none,,,,,,S22,Beta 1,observed,observed,no,
+FT-014,http://ns.adobe.com/camera-raw-settings/1.0/,Version,metadata,text,,,,metadata,none,,,,,,S22,Beta 1,observed,observed,no,
+FT-015,http://ns.adobe.com/camera-raw-settings/1.0/,CompatibleVersion,metadata,integer,0,4294967295,,metadata,none,,,,,,S22,Beta 1,observed,unverified,no,
+FT-016,http://ns.adobe.com/camera-raw-settings/1.0/,ProcessVersion,metadata,text,,,,metadata,none,,,,,,S22,Beta 1,observed,observed,no,
+FT-017,http://ns.adobe.com/camera-raw-settings/1.0/,SupportsAmount,metadata,boolean,,,,metadata,none,,,,,,S22,Beta 1,observed,unverified,no,
+FT-018,http://ns.adobe.com/camera-raw-settings/1.0/,SupportsAmount2,metadata,boolean,,,,metadata,none,,,,,,S22,Beta 1,observed,unverified,no,
+FT-019,http://ns.adobe.com/camera-raw-settings/1.0/,SupportsColor,metadata,boolean,,,,metadata,none,,,,,,S22,Beta 1,observed,unverified,no,
+FT-020,http://ns.adobe.com/camera-raw-settings/1.0/,SupportsMonochrome,metadata,boolean,,,,metadata,none,,,,,,S22,Beta 1,observed,unverified,no,
+FT-021,http://ns.adobe.com/camera-raw-settings/1.0/,SupportsHighDynamicRange,metadata,boolean,,,,metadata,none,,,,,,S22,Beta 1,observed,unverified,no,
+FT-022,http://ns.adobe.com/camera-raw-settings/1.0/,SupportsNormalDynamicRange,metadata,boolean,,,,metadata,none,,,,,,S22,Beta 1,observed,unverified,no,
+FT-023,http://ns.adobe.com/camera-raw-settings/1.0/,SupportsSceneReferred,metadata,boolean,,,,metadata,none,,,,,,S22,Beta 1,observed,unverified,no,
+FT-024,http://ns.adobe.com/camera-raw-settings/1.0/,SupportsOutputReferred,metadata,boolean,,,,metadata,none,,,,,,S22,Beta 1,observed,unverified,no,
+FT-025,http://ns.adobe.com/camera-raw-settings/1.0/,RequiresRGBTables,metadata,boolean,,,,metadata,none,,,,,,S22,Beta 1,observed,observed,no,
+FT-026,http://ns.adobe.com/camera-raw-settings/1.0/,RGBTable,global,opaque,,,,r2,zeroOrEmpty,,,,,,-,R2,unverified,unverified,no,
+FT-027,http://ns.adobe.com/camera-raw-settings/1.0/,RawFileName,global,text,,,,metadata,none,,,,,,S22,Beta 1,unverified,documented,no,
+FT-028,http://ns.adobe.com/camera-raw-settings/1.0/,AlreadyApplied,global,boolean,,,,metadata,none,,,,,,S22,Beta 1,unverified,unverified,no,
+FT-029,http://ns.adobe.com/camera-raw-settings/1.0/,WhiteBalance,global,enumeration,,,As Shot|Auto|Custom|Daylight|Cloudy|Shade|Tungsten|Fluorescent|Flash,beta1-supported,none,As Shot,OP-WB-1,whiteBalance,mode,1,S08,Beta 1,observed,documented,no,whiteBalance
+FT-030,http://ns.adobe.com/camera-raw-settings/1.0/,Temperature,global,integer,2000,50000,,beta1-supported,none,,OP-WB-1,whiteBalance,temperature,1,S08,Beta 1,observed,documented,no,integer
+FT-031,http://ns.adobe.com/camera-raw-settings/1.0/,Tint,global,integer,-150,150,,beta1-supported,none,,OP-WB-1,whiteBalance,tint,1,S08,Beta 1,observed,documented,no,signedInteger
+FT-032,http://ns.adobe.com/camera-raw-settings/1.0/,IncrementalTemperature,global,integer,-100,100,,beta1-supported,none,,OP-WB-RGB-1,whiteBalanceRGB,temperature,1,S19,Beta 1,documented,unverified,yes,
+FT-033,http://ns.adobe.com/camera-raw-settings/1.0/,IncrementalTint,global,integer,-100,100,,beta1-supported,none,,OP-WB-RGB-1,whiteBalanceRGB,tint,1,S19,Beta 1,documented,unverified,yes,
+FT-034,http://ns.adobe.com/camera-raw-settings/1.0/,CustomTemperature,global,number,,,,unsupported,zeroOrEmpty,,,,,,-,R2,observed,unverified,no,
+FT-035,http://ns.adobe.com/camera-raw-settings/1.0/,CustomTint,global,number,,,,unsupported,zeroOrEmpty,,,,,,-,R2,observed,unverified,no,
+FT-036,http://ns.adobe.com/camera-raw-settings/1.0/,AutoWhiteVersion,global,number,,,,inert-bookkeeping,always,,,,,,-,Beta 1,documented,unverified,no,
+FT-037,http://ns.adobe.com/camera-raw-settings/1.0/,Exposure2012,global,decimal,-5,5,,beta1-supported,none,,OP-EXPOSURE-1,exposure,ev,1,S04,Beta 1,observed,documented,no,decimal2
+FT-038,http://ns.adobe.com/camera-raw-settings/1.0/,Contrast2012,global,integer,-100,100,,beta1-supported,none,,OP-TONE-BASIC-2,basicTone,contrast,2,S09,Beta 1,observed,documented,no,signedInteger
+FT-039,http://ns.adobe.com/camera-raw-settings/1.0/,Highlights2012,global,integer,-100,100,,beta1-supported,none,,OP-TONE-BASIC-2,basicTone,highlights,2,S09,Beta 1,observed,documented,no,signedInteger
+FT-040,http://ns.adobe.com/camera-raw-settings/1.0/,Shadows2012,global,integer,-100,100,,beta1-supported,none,,OP-TONE-BASIC-2,basicTone,shadows,2,S09,Beta 1,observed,documented,no,signedInteger
+FT-041,http://ns.adobe.com/camera-raw-settings/1.0/,Whites2012,global,integer,-100,100,,beta1-supported,none,,OP-TONE-BASIC-2,basicTone,whites,2,S09,Beta 1,observed,documented,no,signedInteger
+FT-042,http://ns.adobe.com/camera-raw-settings/1.0/,Blacks2012,global,integer,-100,100,,beta1-supported,none,,OP-TONE-BASIC-2,basicTone,blacks,2,S09,Beta 1,observed,documented,no,signedInteger
+FT-043,http://ns.adobe.com/camera-raw-settings/1.0/,AutoTone,global,boolean,,,,beta1-supported,none,,OP-AUTO-1,autoTone,-,1,S09,Beta 1,unverified,unverified,yes,
+FT-044,http://ns.adobe.com/camera-raw-settings/1.0/,Texture,global,integer,-100,100,,beta1-supported,none,,OP-DETAIL-BAND-1,detailBand,texture,1,S14,Beta 1,observed,documented,no,signedInteger
+FT-045,http://ns.adobe.com/camera-raw-settings/1.0/,Clarity2012,global,integer,-100,100,,beta1-supported,none,,OP-DETAIL-BAND-1,detailBand,clarity,1,S14,Beta 1,observed,documented,no,signedInteger
+FT-046,http://ns.adobe.com/camera-raw-settings/1.0/,Dehaze,global,integer,-100,100,,beta1-supported,none,,OP-DEHAZE-5,dehaze,amount,1,S14,Beta 1,observed,documented,no,signedInteger
+FT-047,http://ns.adobe.com/camera-raw-settings/1.0/,Vibrance,global,integer,-100,100,,beta1-supported,none,,OP-PRESENCE-2,presence,vibrance,2,S10,Beta 1,observed,documented,no,signedInteger
+FT-048,http://ns.adobe.com/camera-raw-settings/1.0/,Saturation,global,integer,-100,100,,beta1-supported,none,,OP-PRESENCE-2,presence,saturation,2,S10,Beta 1,observed,documented,no,signedInteger
+FT-049,http://ns.adobe.com/camera-raw-settings/1.0/,Exposure,global,number,,,,unsupported,zeroOrEmpty,,,,,,-,unsupported,observed,observed,no,
+FT-050,http://ns.adobe.com/camera-raw-settings/1.0/,Brightness,global,number,,,,unsupported,number:50,,,,,,-,unsupported,observed,observed,no,
+FT-051,http://ns.adobe.com/camera-raw-settings/1.0/,Contrast,global,number,,,,unsupported,number:25,,,,,,-,unsupported,observed,observed,no,
+FT-052,http://ns.adobe.com/camera-raw-settings/1.0/,Shadows,global,number,,,,unsupported,number:5,,,,,,-,unsupported,observed,observed,no,
+FT-053,http://ns.adobe.com/camera-raw-settings/1.0/,FillLight,global,number,,,,unsupported,zeroOrEmpty,,,,,,-,unsupported,documented,unverified,no,
+FT-054,http://ns.adobe.com/camera-raw-settings/1.0/,HighlightRecovery,global,number,,,,unsupported,zeroOrEmpty,,,,,,-,unsupported,documented,unverified,no,
+FT-055,http://ns.adobe.com/camera-raw-settings/1.0/,Clarity,global,number,,,,unsupported,zeroOrEmpty,,,,,,-,unsupported,documented,unverified,no,
+FT-056,http://ns.adobe.com/camera-raw-settings/1.0/,AutoExposure,global,opaque,,,,unsupported,zeroOrEmpty,,,,,,-,unsupported,documented,unverified,no,
+FT-057,http://ns.adobe.com/camera-raw-settings/1.0/,AutoBrightness,global,opaque,,,,unsupported,zeroOrEmpty,,,,,,-,unsupported,documented,unverified,no,
+FT-058,http://ns.adobe.com/camera-raw-settings/1.0/,AutoContrast,global,opaque,,,,unsupported,zeroOrEmpty,,,,,,-,unsupported,documented,unverified,no,
+FT-059,http://ns.adobe.com/camera-raw-settings/1.0/,AutoShadows,global,opaque,,,,unsupported,zeroOrEmpty,,,,,,-,unsupported,documented,unverified,no,
+FT-060,http://ns.adobe.com/camera-raw-settings/1.0/,ToneCurve,global,opaque,,,,unsupported,zeroOrEmpty,,,,,,-,unsupported,documented,unverified,no,
+FT-061,http://ns.adobe.com/camera-raw-settings/1.0/,ToneCurveName,global,text,,,,unsupported,zeroOrEmpty,,,,,,-,unsupported,documented,unverified,no,
+FT-062,http://ns.adobe.com/camera-raw-settings/1.0/,ToneCurveRed,global,opaque,,,,unsupported,zeroOrEmpty,,,,,,-,unsupported,documented,unverified,no,
+FT-063,http://ns.adobe.com/camera-raw-settings/1.0/,ToneCurveGreen,global,opaque,,,,unsupported,zeroOrEmpty,,,,,,-,unsupported,documented,unverified,no,
+FT-064,http://ns.adobe.com/camera-raw-settings/1.0/,ToneCurveBlue,global,opaque,,,,unsupported,zeroOrEmpty,,,,,,-,unsupported,documented,unverified,no,
+FT-065,http://ns.adobe.com/camera-raw-settings/1.0/,ChromaticAberrationR,global,number,,,,unsupported,zeroOrEmpty,,,,,,-,unsupported,documented,unverified,no,
+FT-066,http://ns.adobe.com/camera-raw-settings/1.0/,ChromaticAberrationB,global,number,,,,unsupported,zeroOrEmpty,,,,,,-,unsupported,documented,unverified,no,
+FT-067,http://ns.adobe.com/camera-raw-settings/1.0/,Defringe,global,number,,,,unsupported,zeroOrEmpty,,,,,,-,unsupported,documented,unverified,no,
+FT-068,http://ns.adobe.com/camera-raw-settings/1.0/,MoireFilter,global,opaque,,,,unsupported,zeroOrEmpty,,,,,,-,unsupported,documented,unverified,no,
+FT-069,http://ns.adobe.com/camera-raw-settings/1.0/,Smoothness,global,number,,,,unsupported,zeroOrEmpty,,,,,,-,unsupported,documented,unverified,no,
+FT-070,http://ns.adobe.com/camera-raw-settings/1.0/,Converter,global,text,,,,unsupported,zeroOrEmpty,,,,,,-,unsupported,documented,unverified,no,
+FT-071,http://ns.adobe.com/camera-raw-settings/1.0/,ToneCurveName2012,global,text,,,,beta1-supported,none,,OP-CURVE-2,toneCurve,label,2,S11,Beta 1,observed,observed,no,
+FT-072,http://ns.adobe.com/camera-raw-settings/1.0/,ToneCurvePV2012,global,curve,,,,beta1-supported,none,,OP-CURVE-2,toneCurve,master,2,S11,Beta 1,observed,observed,no,curve
+FT-073,http://ns.adobe.com/camera-raw-settings/1.0/,ToneCurvePV2012Red,global,curve,,,,beta1-supported,none,,OP-CURVE-2,toneCurve,red,2,S11,Beta 1,observed,observed,no,curve
+FT-074,http://ns.adobe.com/camera-raw-settings/1.0/,ToneCurvePV2012Green,global,curve,,,,beta1-supported,none,,OP-CURVE-2,toneCurve,green,2,S11,Beta 1,observed,observed,no,curve
+FT-075,http://ns.adobe.com/camera-raw-settings/1.0/,ToneCurvePV2012Blue,global,curve,,,,beta1-supported,none,,OP-CURVE-2,toneCurve,blue,2,S11,Beta 1,observed,observed,no,curve
+FT-076,http://ns.adobe.com/camera-raw-settings/1.0/,ParametricShadows,global,integer,-100,100,,beta1-supported,none,,OP-CURVE-PARAM-1,toneCurve,parametric.shadows,2,S11,Beta 1,documented,documented,no,signedInteger
+FT-077,http://ns.adobe.com/camera-raw-settings/1.0/,ParametricDarks,global,integer,-100,100,,beta1-supported,none,,OP-CURVE-PARAM-1,toneCurve,parametric.darks,2,S11,Beta 1,documented,documented,no,signedInteger
+FT-078,http://ns.adobe.com/camera-raw-settings/1.0/,ParametricLights,global,integer,-100,100,,beta1-supported,none,,OP-CURVE-PARAM-1,toneCurve,parametric.lights,2,S11,Beta 1,documented,documented,no,signedInteger
+FT-079,http://ns.adobe.com/camera-raw-settings/1.0/,ParametricHighlights,global,integer,-100,100,,beta1-supported,none,,OP-CURVE-PARAM-1,toneCurve,parametric.highlights,2,S11,Beta 1,documented,documented,no,signedInteger
+FT-080,http://ns.adobe.com/camera-raw-settings/1.0/,ParametricShadowSplit,global,integer,0,100,,beta1-supported,none,,OP-CURVE-PARAM-1,toneCurve,parametric.splits[0],2,S11,Beta 1,documented,documented,no,integer
+FT-081,http://ns.adobe.com/camera-raw-settings/1.0/,ParametricMidtoneSplit,global,integer,0,100,,beta1-supported,none,,OP-CURVE-PARAM-1,toneCurve,parametric.splits[1],2,S11,Beta 1,documented,documented,no,integer
+FT-082,http://ns.adobe.com/camera-raw-settings/1.0/,ParametricHighlightSplit,global,integer,0,100,,beta1-supported,none,,OP-CURVE-PARAM-1,toneCurve,parametric.splits[2],2,S11,Beta 1,documented,documented,no,integer
+FT-083,http://ns.adobe.com/camera-raw-settings/1.0/,HueAdjustmentRed,global,integer,-100,100,,beta1-supported,none,,OP-HSL-1,colorMixer,hue[0],1,S10,Beta 1,observed,observed,no,signedInteger
+FT-084,http://ns.adobe.com/camera-raw-settings/1.0/,HueAdjustmentOrange,global,integer,-100,100,,beta1-supported,none,,OP-HSL-1,colorMixer,hue[1],1,S10,Beta 1,observed,observed,no,signedInteger
+FT-085,http://ns.adobe.com/camera-raw-settings/1.0/,HueAdjustmentYellow,global,integer,-100,100,,beta1-supported,none,,OP-HSL-1,colorMixer,hue[2],1,S10,Beta 1,observed,observed,no,signedInteger
+FT-086,http://ns.adobe.com/camera-raw-settings/1.0/,HueAdjustmentGreen,global,integer,-100,100,,beta1-supported,none,,OP-HSL-1,colorMixer,hue[3],1,S10,Beta 1,observed,observed,no,signedInteger
+FT-087,http://ns.adobe.com/camera-raw-settings/1.0/,HueAdjustmentAqua,global,integer,-100,100,,beta1-supported,none,,OP-HSL-1,colorMixer,hue[4],1,S10,Beta 1,observed,observed,no,signedInteger
+FT-088,http://ns.adobe.com/camera-raw-settings/1.0/,HueAdjustmentBlue,global,integer,-100,100,,beta1-supported,none,,OP-HSL-1,colorMixer,hue[5],1,S10,Beta 1,observed,observed,no,signedInteger
+FT-089,http://ns.adobe.com/camera-raw-settings/1.0/,HueAdjustmentPurple,global,integer,-100,100,,beta1-supported,none,,OP-HSL-1,colorMixer,hue[6],1,S10,Beta 1,observed,observed,no,signedInteger
+FT-090,http://ns.adobe.com/camera-raw-settings/1.0/,HueAdjustmentMagenta,global,integer,-100,100,,beta1-supported,none,,OP-HSL-1,colorMixer,hue[7],1,S10,Beta 1,observed,observed,no,signedInteger
+FT-091,http://ns.adobe.com/camera-raw-settings/1.0/,SaturationAdjustmentRed,global,integer,-100,100,,beta1-supported,none,,OP-HSL-1,colorMixer,saturation[0],1,S10,Beta 1,observed,observed,no,signedInteger
+FT-092,http://ns.adobe.com/camera-raw-settings/1.0/,SaturationAdjustmentOrange,global,integer,-100,100,,beta1-supported,none,,OP-HSL-1,colorMixer,saturation[1],1,S10,Beta 1,observed,observed,no,signedInteger
+FT-093,http://ns.adobe.com/camera-raw-settings/1.0/,SaturationAdjustmentYellow,global,integer,-100,100,,beta1-supported,none,,OP-HSL-1,colorMixer,saturation[2],1,S10,Beta 1,observed,observed,no,signedInteger
+FT-094,http://ns.adobe.com/camera-raw-settings/1.0/,SaturationAdjustmentGreen,global,integer,-100,100,,beta1-supported,none,,OP-HSL-1,colorMixer,saturation[3],1,S10,Beta 1,observed,observed,no,signedInteger
+FT-095,http://ns.adobe.com/camera-raw-settings/1.0/,SaturationAdjustmentAqua,global,integer,-100,100,,beta1-supported,none,,OP-HSL-1,colorMixer,saturation[4],1,S10,Beta 1,observed,observed,no,signedInteger
+FT-096,http://ns.adobe.com/camera-raw-settings/1.0/,SaturationAdjustmentBlue,global,integer,-100,100,,beta1-supported,none,,OP-HSL-1,colorMixer,saturation[5],1,S10,Beta 1,observed,observed,no,signedInteger
+FT-097,http://ns.adobe.com/camera-raw-settings/1.0/,SaturationAdjustmentPurple,global,integer,-100,100,,beta1-supported,none,,OP-HSL-1,colorMixer,saturation[6],1,S10,Beta 1,observed,observed,no,signedInteger
+FT-098,http://ns.adobe.com/camera-raw-settings/1.0/,SaturationAdjustmentMagenta,global,integer,-100,100,,beta1-supported,none,,OP-HSL-1,colorMixer,saturation[7],1,S10,Beta 1,observed,observed,no,signedInteger
+FT-099,http://ns.adobe.com/camera-raw-settings/1.0/,LuminanceAdjustmentRed,global,integer,-100,100,,beta1-supported,none,,OP-HSL-1,colorMixer,luminance[0],1,S10,Beta 1,observed,observed,no,signedInteger
+FT-100,http://ns.adobe.com/camera-raw-settings/1.0/,LuminanceAdjustmentOrange,global,integer,-100,100,,beta1-supported,none,,OP-HSL-1,colorMixer,luminance[1],1,S10,Beta 1,observed,observed,no,signedInteger
+FT-101,http://ns.adobe.com/camera-raw-settings/1.0/,LuminanceAdjustmentYellow,global,integer,-100,100,,beta1-supported,none,,OP-HSL-1,colorMixer,luminance[2],1,S10,Beta 1,observed,observed,no,signedInteger
+FT-102,http://ns.adobe.com/camera-raw-settings/1.0/,LuminanceAdjustmentGreen,global,integer,-100,100,,beta1-supported,none,,OP-HSL-1,colorMixer,luminance[3],1,S10,Beta 1,observed,observed,no,signedInteger
+FT-103,http://ns.adobe.com/camera-raw-settings/1.0/,LuminanceAdjustmentAqua,global,integer,-100,100,,beta1-supported,none,,OP-HSL-1,colorMixer,luminance[4],1,S10,Beta 1,observed,observed,no,signedInteger
+FT-104,http://ns.adobe.com/camera-raw-settings/1.0/,LuminanceAdjustmentBlue,global,integer,-100,100,,beta1-supported,none,,OP-HSL-1,colorMixer,luminance[5],1,S10,Beta 1,observed,observed,no,signedInteger
+FT-105,http://ns.adobe.com/camera-raw-settings/1.0/,LuminanceAdjustmentPurple,global,integer,-100,100,,beta1-supported,none,,OP-HSL-1,colorMixer,luminance[6],1,S10,Beta 1,observed,observed,no,signedInteger
+FT-106,http://ns.adobe.com/camera-raw-settings/1.0/,LuminanceAdjustmentMagenta,global,integer,-100,100,,beta1-supported,none,,OP-HSL-1,colorMixer,luminance[7],1,S10,Beta 1,observed,observed,no,signedInteger
+FT-107,http://ns.adobe.com/camera-raw-settings/1.0/,GrayMixerRed,global,integer,-100,100,,beta1-supported,none,,OP-HSL-1,colorMixer,gray[0],1,S10,Beta 1,observed,observed,no,signedInteger
+FT-108,http://ns.adobe.com/camera-raw-settings/1.0/,GrayMixerOrange,global,integer,-100,100,,beta1-supported,none,,OP-HSL-1,colorMixer,gray[1],1,S10,Beta 1,observed,observed,no,signedInteger
+FT-109,http://ns.adobe.com/camera-raw-settings/1.0/,GrayMixerYellow,global,integer,-100,100,,beta1-supported,none,,OP-HSL-1,colorMixer,gray[2],1,S10,Beta 1,observed,observed,no,signedInteger
+FT-110,http://ns.adobe.com/camera-raw-settings/1.0/,GrayMixerGreen,global,integer,-100,100,,beta1-supported,none,,OP-HSL-1,colorMixer,gray[3],1,S10,Beta 1,observed,observed,no,signedInteger
+FT-111,http://ns.adobe.com/camera-raw-settings/1.0/,GrayMixerAqua,global,integer,-100,100,,beta1-supported,none,,OP-HSL-1,colorMixer,gray[4],1,S10,Beta 1,observed,observed,no,signedInteger
+FT-112,http://ns.adobe.com/camera-raw-settings/1.0/,GrayMixerBlue,global,integer,-100,100,,beta1-supported,none,,OP-HSL-1,colorMixer,gray[5],1,S10,Beta 1,observed,observed,no,signedInteger
+FT-113,http://ns.adobe.com/camera-raw-settings/1.0/,GrayMixerPurple,global,integer,-100,100,,beta1-supported,none,,OP-HSL-1,colorMixer,gray[6],1,S10,Beta 1,observed,observed,no,signedInteger
+FT-114,http://ns.adobe.com/camera-raw-settings/1.0/,GrayMixerMagenta,global,integer,-100,100,,beta1-supported,none,,OP-HSL-1,colorMixer,gray[7],1,S10,Beta 1,observed,observed,no,signedInteger
+FT-115,http://ns.adobe.com/camera-raw-settings/1.0/,ConvertToGrayscale,global,boolean,,,,beta1-supported,none,,OP-HSL-1,colorMixer,mode,1,S10,Beta 1,observed,observed,no,boolean
+FT-116,http://ns.adobe.com/camera-raw-settings/1.0/,Treatment,global,enumeration,,,Color|Black & White,beta1-supported,none,,OP-HSL-1,colorMixer,mode,1,S10,Beta 1,observed,observed,no,
+FT-117,http://ns.adobe.com/camera-raw-settings/1.0/,SplitToningShadowHue,global,integer,0,360,,beta1-supported,none,,OP-GRADE-1,colorGrade,shadows.hue,1,S12,Beta 1,observed,observed,no,integer
+FT-118,http://ns.adobe.com/camera-raw-settings/1.0/,SplitToningShadowSaturation,global,integer,0,100,,beta1-supported,none,,OP-GRADE-1,colorGrade,shadows.sat,1,S12,Beta 1,observed,observed,no,integer
+FT-119,http://ns.adobe.com/camera-raw-settings/1.0/,SplitToningHighlightHue,global,integer,0,360,,beta1-supported,none,,OP-GRADE-1,colorGrade,highlights.hue,1,S12,Beta 1,observed,observed,no,integer
+FT-120,http://ns.adobe.com/camera-raw-settings/1.0/,SplitToningHighlightSaturation,global,integer,0,100,,beta1-supported,none,,OP-GRADE-1,colorGrade,highlights.sat,1,S12,Beta 1,observed,observed,no,integer
+FT-121,http://ns.adobe.com/camera-raw-settings/1.0/,SplitToningBalance,global,integer,-100,100,,beta1-supported,none,,OP-GRADE-1,colorGrade,balance,1,S12,Beta 1,observed,observed,yes,signedInteger
+FT-122,http://ns.adobe.com/camera-raw-settings/1.0/,ColorGradeMidtoneHue,global,integer,0,360,,beta1-supported,none,,OP-GRADE-1,colorGrade,midtones.hue,1,S12,Beta 1,observed,observed,no,integer
+FT-123,http://ns.adobe.com/camera-raw-settings/1.0/,ColorGradeMidtoneSat,global,integer,0,100,,beta1-supported,none,,OP-GRADE-1,colorGrade,midtones.sat,1,S12,Beta 1,observed,observed,no,integer
+FT-124,http://ns.adobe.com/camera-raw-settings/1.0/,ColorGradeMidtoneLum,global,integer,-100,100,,beta1-supported,none,,OP-GRADE-1,colorGrade,midtones.lum,1,S12,Beta 1,observed,observed,no,signedInteger
+FT-125,http://ns.adobe.com/camera-raw-settings/1.0/,ColorGradeShadowLum,global,integer,-100,100,,beta1-supported,none,,OP-GRADE-1,colorGrade,shadows.lum,1,S12,Beta 1,observed,observed,no,signedInteger
+FT-126,http://ns.adobe.com/camera-raw-settings/1.0/,ColorGradeHighlightLum,global,integer,-100,100,,beta1-supported,none,,OP-GRADE-1,colorGrade,highlights.lum,1,S12,Beta 1,observed,observed,no,signedInteger
+FT-127,http://ns.adobe.com/camera-raw-settings/1.0/,ColorGradeGlobalHue,global,integer,0,360,,beta1-supported,none,,OP-GRADE-1,colorGrade,global.hue,1,S12,Beta 1,observed,observed,no,integer
+FT-128,http://ns.adobe.com/camera-raw-settings/1.0/,ColorGradeGlobalSat,global,integer,0,100,,beta1-supported,none,,OP-GRADE-1,colorGrade,global.sat,1,S12,Beta 1,observed,observed,no,integer
+FT-129,http://ns.adobe.com/camera-raw-settings/1.0/,ColorGradeGlobalLum,global,integer,-100,100,,beta1-supported,none,,OP-GRADE-1,colorGrade,global.lum,1,S12,Beta 1,observed,observed,no,signedInteger
+FT-130,http://ns.adobe.com/camera-raw-settings/1.0/,ColorGradeBlending,global,integer,0,100,,beta1-supported,none,,OP-GRADE-1,colorGrade,blending,1,S12,Beta 1,observed,observed,no,integer
+FT-131,http://ns.adobe.com/camera-raw-settings/1.0/,Sharpness,global,integer,0,150,,beta1-supported,none,,OP-SHARPEN-BASELINE-1,sharpen,amount,1,S13,Beta 1,observed,observed,yes,integer
+FT-132,http://ns.adobe.com/camera-raw-settings/1.0/,SharpenRadius,global,decimal,0.5,3,,beta1-supported,none,,OP-SHARPEN-BASELINE-1,sharpen,radiusTenths,1,S13,Beta 1,observed,observed,yes,decimal1
+FT-133,http://ns.adobe.com/camera-raw-settings/1.0/,SharpenDetail,global,integer,0,100,,beta1-supported,none,,OP-SHARPEN-BASELINE-1,sharpen,detail,1,S13,Beta 1,observed,observed,yes,integer
+FT-134,http://ns.adobe.com/camera-raw-settings/1.0/,SharpenEdgeMasking,global,integer,0,100,,beta1-supported,none,,OP-SHARPEN-BASELINE-1,sharpen,masking,1,S13,Beta 1,observed,observed,yes,integer
+FT-135,http://ns.adobe.com/camera-raw-settings/1.0/,LuminanceSmoothing,global,integer,0,100,,beta1-supported,none,,OP-NR-CONV-1,noiseReduction,luminance,1,S13,Beta 1,documented,unverified,yes,integer
+FT-136,http://ns.adobe.com/camera-raw-settings/1.0/,LuminanceNoiseReductionDetail,global,integer,0,100,,beta1-supported,none,,OP-NR-CONV-1,noiseReduction,luminanceDetail,1,S13,Beta 1,documented,unverified,yes,integer
+FT-137,http://ns.adobe.com/camera-raw-settings/1.0/,LuminanceNoiseReductionContrast,global,integer,0,100,,beta1-supported,none,,OP-NR-CONV-1,noiseReduction,luminanceContrast,1,S13,Beta 1,observed,unverified,yes,integer
+FT-138,http://ns.adobe.com/camera-raw-settings/1.0/,ColorNoiseReduction,global,integer,0,100,,beta1-supported,none,,OP-NR-CONV-1,noiseReduction,color,1,S13,Beta 1,observed,unverified,yes,integer
+FT-139,http://ns.adobe.com/camera-raw-settings/1.0/,ColorNoiseReductionDetail,global,integer,0,100,,beta1-supported,none,,OP-NR-CONV-1,noiseReduction,colorDetail,1,S13,Beta 1,documented,unverified,yes,integer
+FT-140,http://ns.adobe.com/camera-raw-settings/1.0/,ColorNoiseReductionSmoothness,global,integer,0,100,,beta1-supported,none,,OP-NR-CONV-1,noiseReduction,colorSmoothness,1,S13,Beta 1,documented,unverified,yes,integer
+FT-141,http://ns.adobe.com/camera-raw-settings/1.0/,PostCropVignetteAmount,global,integer,-100,100,,beta1-supported,none,,OP-VIGNETTE-PC-2,postCropVignette,amount,2,S15,Beta 1,observed,observed,no,signedInteger
+FT-142,http://ns.adobe.com/camera-raw-settings/1.0/,PostCropVignetteMidpoint,global,integer,0,100,,beta1-supported,none,,OP-VIGNETTE-PC-2,postCropVignette,midpoint,2,S15,Beta 1,observed,unverified,yes,integer
+FT-143,http://ns.adobe.com/camera-raw-settings/1.0/,PostCropVignetteFeather,global,integer,0,100,,beta1-supported,none,,OP-VIGNETTE-PC-2,postCropVignette,feather,2,S15,Beta 1,observed,unverified,yes,integer
+FT-144,http://ns.adobe.com/camera-raw-settings/1.0/,PostCropVignetteRoundness,global,integer,-100,100,,beta1-supported,none,,OP-VIGNETTE-PC-2,postCropVignette,roundness,2,S15,Beta 1,documented,unverified,yes,signedInteger
+FT-145,http://ns.adobe.com/camera-raw-settings/1.0/,PostCropVignetteHighlightContrast,global,integer,0,100,,beta1-supported,none,,OP-VIGNETTE-PC-2,postCropVignette,highlights,2,S15,Beta 1,documented,unverified,yes,integer
+FT-146,http://ns.adobe.com/camera-raw-settings/1.0/,PostCropVignetteStyle,global,integer,1,3,,beta1-supported,none,,OP-VIGNETTE-PC-2,postCropVignette,style,2,S15,Beta 1,documented,unverified,yes,integer
+FT-147,http://ns.adobe.com/camera-raw-settings/1.0/,OverrideLookVignette,global,boolean,,,,inert-bookkeeping,always,,,,,,-,Beta 1,observed,unverified,no,
+FT-148,http://ns.adobe.com/camera-raw-settings/1.0/,GrainAmount,global,integer,0,100,,beta1-supported,none,,OP-GRAIN-5,grain,amount,5,S15,Beta 1,observed,observed,no,integer
+FT-149,http://ns.adobe.com/camera-raw-settings/1.0/,GrainSize,global,integer,0,100,,beta1-supported,none,,OP-GRAIN-5,grain,size,5,S15,Beta 1,observed,observed,no,integer
+FT-150,http://ns.adobe.com/camera-raw-settings/1.0/,GrainFrequency,global,integer,0,100,,beta1-supported,none,,OP-GRAIN-5,grain,roughness,5,S15,Beta 1,observed,observed,no,integer
+FT-151,http://ns.adobe.com/camera-raw-settings/1.0/,GrainSeed,global,number,,,,inert-bookkeeping,always,,,,,,-,Beta 1,observed,observed,no,
+FT-152,http://ns.adobe.com/camera-raw-settings/1.0/,HasCrop,global,boolean,,,,beta1-supported,none,,OP-CROP-GEOM-1,crop,hasCrop,1,S16,Beta 1,documented,documented,yes,
+FT-153,http://ns.adobe.com/camera-raw-settings/1.0/,CropTop,global,decimal,0,1,,beta1-supported,none,,OP-CROP-GEOM-1,crop,top,1,S16,Beta 1,observed,unverified,yes,
+FT-154,http://ns.adobe.com/camera-raw-settings/1.0/,CropLeft,global,decimal,0,1,,beta1-supported,none,,OP-CROP-GEOM-1,crop,left,1,S16,Beta 1,observed,unverified,yes,
+FT-155,http://ns.adobe.com/camera-raw-settings/1.0/,CropBottom,global,decimal,0,1,,beta1-supported,none,,OP-CROP-GEOM-1,crop,bottom,1,S16,Beta 1,observed,unverified,yes,
+FT-156,http://ns.adobe.com/camera-raw-settings/1.0/,CropRight,global,decimal,0,1,,beta1-supported,none,,OP-CROP-GEOM-1,crop,right,1,S16,Beta 1,observed,unverified,yes,
+FT-157,http://ns.adobe.com/camera-raw-settings/1.0/,CropAngle,global,decimal,-45,45,,beta1-supported,none,,OP-CROP-GEOM-1,crop,angle,1,S16,Beta 1,observed,unverified,yes,
+FT-158,http://ns.adobe.com/camera-raw-settings/1.0/,CropConstrainAspectRatio,global,boolean,,,,metadata,none,,,,,,S16,Beta 1,observed,observed,no,
+FT-159,http://ns.adobe.com/camera-raw-settings/1.0/,CropConstrainToWarp,global,opaque,,,,beta1-supported,none,,OP-CROP-GEOM-1,crop,constrain,1,S16,Beta 1,documented,unverified,yes,
+FT-160,http://ns.adobe.com/camera-raw-settings/1.0/,CropWidth,global,number,,,,inert-bookkeeping,always,,,,,,-,Beta 1,documented,documented,no,
+FT-161,http://ns.adobe.com/camera-raw-settings/1.0/,CropHeight,global,number,,,,inert-bookkeeping,always,,,,,,-,Beta 1,documented,documented,no,
+FT-162,http://ns.adobe.com/camera-raw-settings/1.0/,CropUnit,global,number,,,,inert-bookkeeping,always,,,,,,-,Beta 1,documented,documented,no,
+FT-163,http://ns.adobe.com/camera-raw-settings/1.0/,CropUnits,global,number,,,,inert-bookkeeping,always,,,,,,-,Beta 1,documented,documented,no,
+FT-164,http://ns.adobe.com/tiff/1.0/,Orientation,sidecar,integer,1,8,,beta1-supported,none,,,,,,S16,Beta 1,documented,unverified,yes,
+FT-165,http://ns.adobe.com/camera-raw-settings/1.0/,LensProfileEnable,global,flag01,0,1,,beta1-supported,none,,OP-LENS-1,lensProfile,enable,1,S17b,Beta 1,observed,observed,yes,integer
+FT-166,http://ns.adobe.com/camera-raw-settings/1.0/,LensProfileSetup,global,text,,,,beta1-supported,none,,OP-LENS-1,lensProfile,selection.mode,1,S17b,Beta 1,observed,unverified,yes,
+FT-167,http://ns.adobe.com/camera-raw-settings/1.0/,LensProfileName,global,text,,,,metadata,none,,,,,,S17,Beta 1,observed,observed,no,
+FT-168,http://ns.adobe.com/camera-raw-settings/1.0/,LensProfileFilename,global,text,,,,metadata,none,,,,,,S17,Beta 1,observed,observed,no,
+FT-169,http://ns.adobe.com/camera-raw-settings/1.0/,LensProfileDigest,global,text,,,,metadata,none,,,,,,S17,Beta 1,observed,observed,no,
+FT-170,http://ns.adobe.com/camera-raw-settings/1.0/,LensProfileIsEmbedded,global,boolean,,,,metadata,none,,,,,,S17,Beta 1,observed,observed,no,
+FT-171,http://ns.adobe.com/camera-raw-settings/1.0/,LensProfileDistortionScale,global,integer,0,200,,beta1-supported,none,,OP-LENS-1,lensProfile,scales.distortion,1,S17b,Beta 1,observed,unverified,yes,integer
+FT-172,http://ns.adobe.com/camera-raw-settings/1.0/,LensProfileVignettingScale,global,integer,0,200,,beta1-supported,none,,OP-LENS-1,lensProfile,scales.vignetting,1,S17b,Beta 1,observed,unverified,yes,integer
+FT-173,http://ns.adobe.com/camera-raw-settings/1.0/,LensProfileChromaticAberrationScale,global,integer,0,200,,beta1-supported,none,,OP-LENS-1,lensProfile,scales.tca,1,S17b,Beta 1,documented,unverified,yes,integer
+FT-174,http://ns.adobe.com/camera-raw-settings/1.0/,LensManualDistortionAmount,global,integer,-100,100,,beta1-supported,none,,OP-LENS-1,lensManual,distortion,1,S17b,Beta 1,observed,unverified,yes,signedInteger
+FT-175,http://ns.adobe.com/camera-raw-settings/1.0/,VignetteAmount,global,integer,-100,100,,beta1-supported,none,,OP-LENS-1,lensManual,vignetting.amount,1,S17b,Beta 1,documented,documented,yes,signedInteger
+FT-176,http://ns.adobe.com/camera-raw-settings/1.0/,VignetteMidpoint,global,integer,0,100,,beta1-supported,none,,OP-LENS-1,lensManual,vignetting.midpoint,1,S17b,Beta 1,documented,documented,yes,integer
+FT-177,http://ns.adobe.com/camera-raw-settings/1.0/,AutoLateralCA,global,flag01,0,1,,beta1-supported,none,,OP-CA-AUTO-1,caAuto,enabled,2,S17c,Beta 1,observed,observed,yes,integer
+FT-178,http://ns.adobe.com/camera-raw-settings/1.0/,LensProfileMatchKeyExifMake,global,text,,,,metadata,none,,,,,,-,Beta 1,documented,unverified,no,
+FT-179,http://ns.adobe.com/camera-raw-settings/1.0/,LensProfileMatchKeyExifModel,global,text,,,,metadata,none,,,,,,-,Beta 1,documented,unverified,no,
+FT-180,http://ns.adobe.com/camera-raw-settings/1.0/,LensProfileMatchKeyCameraModelName,global,text,,,,metadata,none,,,,,,-,Beta 1,documented,unverified,no,
+FT-181,http://ns.adobe.com/camera-raw-settings/1.0/,LensProfileMatchKeyLensInfo,global,text,,,,metadata,none,,,,,,-,Beta 1,documented,unverified,no,
+FT-182,http://ns.adobe.com/camera-raw-settings/1.0/,LensProfileMatchKeyLensID,global,text,,,,metadata,none,,,,,,-,Beta 1,documented,unverified,no,
+FT-183,http://ns.adobe.com/camera-raw-settings/1.0/,LensProfileMatchKeyLensName,global,text,,,,metadata,none,,,,,,-,Beta 1,documented,unverified,no,
+FT-184,http://ns.adobe.com/camera-raw-settings/1.0/,LensProfileMatchKeyIsRaw,global,text,,,,metadata,none,,,,,,-,Beta 1,documented,unverified,no,
+FT-185,http://ns.adobe.com/camera-raw-settings/1.0/,LensProfileMatchKeySensorFormatFactor,global,text,,,,metadata,none,,,,,,-,Beta 1,documented,unverified,no,
+FT-186,http://ns.adobe.com/camera-raw-settings/1.0/,DefringePurpleAmount,global,integer,0,20,,beta1-supported,none,,OP-DEFRINGE-1,defringe,purpleAmount,1,S17d,Beta 1,observed,observed,yes,integer
+FT-187,http://ns.adobe.com/camera-raw-settings/1.0/,DefringePurpleHueLo,global,integer,0,100,,beta1-supported,none,,OP-DEFRINGE-1,defringe,purpleHueLo,1,S17d,Beta 1,observed,observed,yes,integer
+FT-188,http://ns.adobe.com/camera-raw-settings/1.0/,DefringePurpleHueHi,global,integer,0,100,,beta1-supported,none,,OP-DEFRINGE-1,defringe,purpleHueHi,1,S17d,Beta 1,observed,observed,yes,integer
+FT-189,http://ns.adobe.com/camera-raw-settings/1.0/,DefringeGreenAmount,global,integer,0,20,,beta1-supported,none,,OP-DEFRINGE-1,defringe,greenAmount,1,S17d,Beta 1,observed,observed,yes,integer
+FT-190,http://ns.adobe.com/camera-raw-settings/1.0/,DefringeGreenHueLo,global,integer,0,100,,beta1-supported,none,,OP-DEFRINGE-1,defringe,greenHueLo,1,S17d,Beta 1,observed,observed,yes,integer
+FT-191,http://ns.adobe.com/camera-raw-settings/1.0/,DefringeGreenHueHi,global,integer,0,100,,beta1-supported,none,,OP-DEFRINGE-1,defringe,greenHueHi,1,S17d,Beta 1,observed,observed,yes,integer
+FT-192,http://ns.adobe.com/camera-raw-settings/1.0/,PerspectiveVertical,global,number,,,,beta1-supported,none,,OP-PERSPECTIVE-2,perspective,vertical,2,S16b,Beta 1,observed,unverified,yes,
+FT-193,http://ns.adobe.com/camera-raw-settings/1.0/,PerspectiveHorizontal,global,number,,,,beta1-supported,none,,OP-PERSPECTIVE-2,perspective,horizontal,2,S16b,Beta 1,observed,unverified,yes,
+FT-194,http://ns.adobe.com/camera-raw-settings/1.0/,PerspectiveRotate,global,number,,,,beta1-supported,none,,OP-PERSPECTIVE-2,perspective,rotate,2,S16b,Beta 1,observed,unverified,yes,
+FT-195,http://ns.adobe.com/camera-raw-settings/1.0/,PerspectiveScale,global,number,,,,beta1-supported,none,,OP-PERSPECTIVE-2,perspective,scale,2,S16b,Beta 1,observed,unverified,yes,
+FT-196,http://ns.adobe.com/camera-raw-settings/1.0/,PerspectiveAspect,global,number,,,,beta1-supported,none,,OP-PERSPECTIVE-2,perspective,aspect,2,S16b,Beta 1,documented,unverified,yes,
+FT-197,http://ns.adobe.com/camera-raw-settings/1.0/,PerspectiveX,global,number,,,,beta1-supported,none,,OP-PERSPECTIVE-2,perspective,x,2,S16b,Beta 1,observed,unverified,yes,
+FT-198,http://ns.adobe.com/camera-raw-settings/1.0/,PerspectiveY,global,number,,,,beta1-supported,none,,OP-PERSPECTIVE-2,perspective,y,2,S16b,Beta 1,observed,unverified,yes,
+FT-199,http://ns.adobe.com/camera-raw-settings/1.0/,PerspectiveUpright,global,number,,,,r2,zeroOrEmpty,,,,,,-,R2,documented,unverified,no,
+FT-200,http://ns.adobe.com/camera-raw-settings/1.0/,UprightVersion,global,opaque,,,,inert-bookkeeping,always,,,,,,-,R2,observed,unverified,no,
+FT-201,http://ns.adobe.com/camera-raw-settings/1.0/,UprightCenterMode,global,opaque,,,,inert-bookkeeping,always,,,,,,-,R2,observed,unverified,no,
+FT-202,http://ns.adobe.com/camera-raw-settings/1.0/,UprightCenterNormX,global,opaque,,,,inert-bookkeeping,always,,,,,,-,R2,observed,unverified,no,
+FT-203,http://ns.adobe.com/camera-raw-settings/1.0/,UprightCenterNormY,global,opaque,,,,inert-bookkeeping,always,,,,,,-,R2,observed,unverified,no,
+FT-204,http://ns.adobe.com/camera-raw-settings/1.0/,UprightFocalMode,global,opaque,,,,inert-bookkeeping,always,,,,,,-,R2,observed,unverified,no,
+FT-205,http://ns.adobe.com/camera-raw-settings/1.0/,UprightFocalLength35mm,global,opaque,,,,inert-bookkeeping,always,,,,,,-,R2,observed,unverified,no,
+FT-206,http://ns.adobe.com/camera-raw-settings/1.0/,UprightPreview,global,opaque,,,,inert-bookkeeping,always,,,,,,-,R2,observed,unverified,no,
+FT-207,http://ns.adobe.com/camera-raw-settings/1.0/,UprightTransformCount,global,opaque,,,,inert-bookkeeping,always,,,,,,-,R2,observed,unverified,no,
+FT-208,http://ns.adobe.com/camera-raw-settings/1.0/,UprightFourSegmentsCount,global,opaque,,,,inert-bookkeeping,always,,,,,,-,R2,observed,unverified,no,
+FT-209,http://ns.adobe.com/camera-raw-settings/1.0/,UprightDependentDigest,global,opaque,,,,inert-bookkeeping,always,,,,,,-,R2,documented,unverified,no,
+FT-210,http://ns.adobe.com/camera-raw-settings/1.0/,UprightTransform_*,global,opaque,,,,inert-bookkeeping,always,,,,,,-,R2,documented,unverified,no,
+FT-211,http://ns.adobe.com/camera-raw-settings/1.0/,ShadowTint,global,integer,-100,100,,r2,zeroOrEmpty,,,,,,-,R2,documented,documented,no,
+FT-212,http://ns.adobe.com/camera-raw-settings/1.0/,RedHue,global,integer,-100,100,,r2,zeroOrEmpty,,,,,,-,R2,documented,documented,no,
+FT-213,http://ns.adobe.com/camera-raw-settings/1.0/,RedSaturation,global,integer,-100,100,,r2,zeroOrEmpty,,,,,,-,R2,documented,documented,no,
+FT-214,http://ns.adobe.com/camera-raw-settings/1.0/,GreenHue,global,integer,-100,100,,r2,zeroOrEmpty,,,,,,-,R2,documented,documented,no,
+FT-215,http://ns.adobe.com/camera-raw-settings/1.0/,GreenSaturation,global,integer,-100,100,,r2,zeroOrEmpty,,,,,,-,R2,documented,documented,no,
+FT-216,http://ns.adobe.com/camera-raw-settings/1.0/,BlueHue,global,integer,-100,100,,r2,zeroOrEmpty,,,,,,-,R2,documented,documented,no,
+FT-217,http://ns.adobe.com/camera-raw-settings/1.0/,BlueSaturation,global,integer,-100,100,,r2,zeroOrEmpty,,,,,,-,R2,documented,documented,no,
+FT-218,http://ns.adobe.com/camera-raw-settings/1.0/,PointColors,global,opaque,,,,r2,zeroOrEmpty,,,,,,-,R2,observed,observed,no,
+FT-219,http://ns.adobe.com/camera-raw-settings/1.0/,CurveRefineSaturation,global,number,,,,r2,number:100,,,,,,-,R2,observed,unverified,no,
+FT-220,http://ns.adobe.com/camera-raw-settings/1.0/,HDREditMode,global,number,,,,r2,zeroOrEmpty,,,,,,-,R2,observed,observed,no,
+FT-221,http://ns.adobe.com/camera-raw-settings/1.0/,HDRMaxValue,global,number,,,,inert-bookkeeping,always,,,,,,-,R2,observed,unverified,no,
+FT-222,http://ns.adobe.com/camera-raw-settings/1.0/,SDRBlend,global,number,,,,inert-bookkeeping,always,,,,,,-,R2,observed,unverified,no,
+FT-223,http://ns.adobe.com/camera-raw-settings/1.0/,SDRBrightness,global,number,,,,inert-bookkeeping,always,,,,,,-,R2,observed,unverified,no,
+FT-224,http://ns.adobe.com/camera-raw-settings/1.0/,SDRClarity,global,number,,,,inert-bookkeeping,always,,,,,,-,R2,observed,unverified,no,
+FT-225,http://ns.adobe.com/camera-raw-settings/1.0/,SDRContrast,global,number,,,,inert-bookkeeping,always,,,,,,-,R2,observed,unverified,no,
+FT-226,http://ns.adobe.com/camera-raw-settings/1.0/,SDRHighlights,global,number,,,,inert-bookkeeping,always,,,,,,-,R2,observed,unverified,no,
+FT-227,http://ns.adobe.com/camera-raw-settings/1.0/,SDRShadows,global,number,,,,inert-bookkeeping,always,,,,,,-,R2,observed,unverified,no,
+FT-228,http://ns.adobe.com/camera-raw-settings/1.0/,SDRWhites,global,number,,,,inert-bookkeeping,always,,,,,,-,R2,observed,unverified,no,
+FT-229,http://ns.adobe.com/camera-raw-settings/1.0/,LensBlur,global,opaque,,,,excluded,zeroOrEmpty,,,,,,-,excluded,observed,observed,no,
+FT-230,http://ns.adobe.com/camera-raw-settings/1.0/,EnableDistractionRemoval,global,boolean,,,,inert-bookkeeping,always,,,,,,-,excluded,observed,unverified,no,
+FT-231,http://ns.adobe.com/camera-raw-settings/1.0/,RedEyeInfo,global,opaque,,,,r2,zeroOrEmpty,,,,,,-,R2,observed,observed,no,
+FT-232,http://ns.adobe.com/camera-raw-settings/1.0/,FilterList,global,opaque,,,,unsupported,zeroOrEmpty,,,,,,-,R2,observed,unverified,no,
+FT-233,http://ns.adobe.com/camera-raw-settings/1.0/,AILook,global,opaque,,,,unsupported,zeroOrEmpty,,,,,,-,R2,observed,unverified,no,
+FT-234,http://ns.adobe.com/camera-raw-settings/1.0/,ToggleStyleDigest,global,opaque,,,,unsupported,zeroOrEmpty,,,,,,-,R2,observed,unverified,no,
+FT-235,http://ns.adobe.com/camera-raw-settings/1.0/,ToggleStyleAmount,global,opaque,,,,unsupported,zeroOrEmpty,,,,,,-,R2,observed,unverified,no,
+FT-236,http://ns.adobe.com/camera-raw-settings/1.0/,RetouchAreas,local,opaque,,,,beta2-local,none,,,,,,Beta 2,Beta 2,documented,unverified,no,
+FT-237,http://ns.adobe.com/camera-raw-settings/1.0/,RetouchInfo,local,opaque,,,,beta2-local,none,,,,,,-,Beta 2,documented,unverified,no,
+FT-238,http://ns.adobe.com/camera-raw-settings/1.0/,CircularGradientBasedCorrections,local,opaque,,,,beta2-local,none,,OP-MASK-1,,,,Beta 2,Beta 2,documented,unverified,no,
+FT-239,http://ns.adobe.com/camera-raw-settings/1.0/,GradientBasedCorrections,local,opaque,,,,beta2-local,none,,OP-MASK-1,,,,Beta 2,Beta 2,documented,unverified,no,
+FT-240,http://ns.adobe.com/camera-raw-settings/1.0/,PaintBasedCorrections,local,opaque,,,,beta2-local,none,,OP-MASK-1,,,,Beta 2,Beta 2,documented,unverified,no,
+FT-241,http://ns.adobe.com/camera-raw-settings/1.0/,CameraProfile,global,text,,,,beta1-substituted,none,,,,,,S18,Beta 1,observed,documented,no,
+FT-242,http://ns.adobe.com/camera-raw-settings/1.0/,CameraProfileDigest,global,text,,,,metadata,none,,,,,,S18,Beta 1,observed,observed,no,
+FT-243,http://ns.adobe.com/camera-raw-settings/1.0/,Look,global,opaque,,,,beta1-substituted,none,,,,,,S18,Beta 1,unverified,observed,no,
+FT-244,http://ns.adobe.com/camera-raw-settings/1.0/,Look/*,global,opaque,,,,metadata,none,,,,,,S18,Beta 1,observed,observed,no,
+FT-245,http://ns.adobe.com/camera-raw-settings/1.0/,Preset,global,opaque,,,,metadata,none,,,,,,S23,Beta 1,unverified,observed,no,
+FT-246,http://ns.adobe.com/camera-raw-settings/1.0/,Preset/*,global,opaque,,,,metadata,none,,,,,,S23,Beta 1,observed,observed,no,
+FT-247,http://ns.adobe.com/xap/1.0/,Rating,sidecar,integer,-1,5,,beta1-supported,none,,,,,,S22,Beta 1,documented,documented,no,
+FT-248,http://ns.adobe.com/xap/1.0/,Label,sidecar,text,,,,beta1-supported,none,,,,,,S22,Beta 1,documented,documented,no,
+FT-249,http://purl.org/dc/elements/1.1/,subject,sidecar,opaque,,,,beta1-supported,none,,,,,,S19,Beta 1,documented,unverified,yes,
+FT-250,http://ns.adobe.com/camera-raw-settings/1.0/,MaskGroupBasedCorrections,local,opaque,,,,beta2-local,none,,OP-MASK-1,,,,Beta 2/3,Beta 2,observed,observed,no,
+FT-251,http://ns.adobe.com/camera-raw-settings/1.0/,MaskGroupBasedCorrections[]/What,local,text,,,,metadata,none,,,,,,Beta 2,Beta 2,observed,observed,no,
+FT-252,http://ns.adobe.com/camera-raw-settings/1.0/,MaskGroupBasedCorrections[]/CorrectionAmount,local,number,,,,beta2-local,none,,OP-MASK-1,,,,Beta 2,Beta 2,observed,observed,no,
+FT-253,http://ns.adobe.com/camera-raw-settings/1.0/,MaskGroupBasedCorrections[]/CorrectionActive,local,boolean,,,,beta2-local,none,,,,,,Beta 2,Beta 2,observed,observed,no,
+FT-254,http://ns.adobe.com/camera-raw-settings/1.0/,MaskGroupBasedCorrections[]/CorrectionName,local,text,,,,metadata,none,,,,,,Beta 2,Beta 2,observed,observed,no,
+FT-255,http://ns.adobe.com/camera-raw-settings/1.0/,MaskGroupBasedCorrections[]/CorrectionSyncID,local,text,,,,metadata,none,,,,,,Beta 2,Beta 2,observed,observed,no,
+FT-256,http://ns.adobe.com/camera-raw-settings/1.0/,MaskGroupBasedCorrections[]/CorrectionID,local,text,,,,metadata,none,,,,,,Beta 2,Beta 2,observed,observed,no,
+FT-257,http://ns.adobe.com/camera-raw-settings/1.0/,MaskGroupBasedCorrections[]/CorrectionReferenceX,local,number,,,,metadata,none,,,,,,Beta 2,Beta 2,observed,observed,no,
+FT-258,http://ns.adobe.com/camera-raw-settings/1.0/,MaskGroupBasedCorrections[]/CorrectionReferenceY,local,number,,,,metadata,none,,,,,,Beta 2,Beta 2,observed,observed,no,
+FT-259,http://ns.adobe.com/camera-raw-settings/1.0/,MaskGroupBasedCorrections[]/LocalExposure2012,local,number,,,,beta2-local,none,,OP-MASK-1,,,,Beta 2,Beta 2,observed,unverified,no,
+FT-260,http://ns.adobe.com/camera-raw-settings/1.0/,MaskGroupBasedCorrections[]/LocalContrast2012,local,number,,,,beta2-local,none,,OP-MASK-1,,,,Beta 2,Beta 2,observed,unverified,no,
+FT-261,http://ns.adobe.com/camera-raw-settings/1.0/,MaskGroupBasedCorrections[]/LocalHighlights2012,local,number,,,,beta2-local,none,,OP-MASK-1,,,,Beta 2,Beta 2,observed,unverified,no,
+FT-262,http://ns.adobe.com/camera-raw-settings/1.0/,MaskGroupBasedCorrections[]/LocalShadows2012,local,number,,,,beta2-local,none,,OP-MASK-1,,,,Beta 2,Beta 2,observed,unverified,no,
+FT-263,http://ns.adobe.com/camera-raw-settings/1.0/,MaskGroupBasedCorrections[]/LocalWhites2012,local,number,,,,beta2-local,none,,OP-MASK-1,,,,Beta 2,Beta 2,observed,unverified,no,
+FT-264,http://ns.adobe.com/camera-raw-settings/1.0/,MaskGroupBasedCorrections[]/LocalBlacks2012,local,number,,,,beta2-local,none,,OP-MASK-1,,,,Beta 2,Beta 2,observed,unverified,no,
+FT-265,http://ns.adobe.com/camera-raw-settings/1.0/,MaskGroupBasedCorrections[]/LocalClarity2012,local,number,,,,beta2-local,none,,OP-MASK-1,,,,Beta 2,Beta 2,observed,unverified,no,
+FT-266,http://ns.adobe.com/camera-raw-settings/1.0/,MaskGroupBasedCorrections[]/LocalTexture,local,number,,,,beta2-local,none,,OP-MASK-1,,,,Beta 2,Beta 2,observed,unverified,no,
+FT-267,http://ns.adobe.com/camera-raw-settings/1.0/,MaskGroupBasedCorrections[]/LocalDehaze,local,number,,,,beta2-local,none,,OP-MASK-1,,,,Beta 2,Beta 2,observed,unverified,no,
+FT-268,http://ns.adobe.com/camera-raw-settings/1.0/,MaskGroupBasedCorrections[]/LocalTemperature,local,number,,,,beta2-local,none,,OP-MASK-1,,,,Beta 2,Beta 2,observed,unverified,no,
+FT-269,http://ns.adobe.com/camera-raw-settings/1.0/,MaskGroupBasedCorrections[]/LocalTint,local,number,,,,beta2-local,none,,OP-MASK-1,,,,Beta 2,Beta 2,observed,unverified,no,
+FT-270,http://ns.adobe.com/camera-raw-settings/1.0/,MaskGroupBasedCorrections[]/LocalSaturation,local,number,,,,beta2-local,none,,OP-MASK-1,,,,Beta 2,Beta 2,observed,unverified,no,
+FT-271,http://ns.adobe.com/camera-raw-settings/1.0/,MaskGroupBasedCorrections[]/LocalHue,local,number,,,,beta2-local,none,,OP-MASK-1,,,,Beta 2,Beta 2,observed,unverified,no,
+FT-272,http://ns.adobe.com/camera-raw-settings/1.0/,MaskGroupBasedCorrections[]/LocalSharpness,local,number,,,,beta2-local,none,,OP-MASK-1,,,,Beta 2,Beta 2,observed,unverified,no,
+FT-273,http://ns.adobe.com/camera-raw-settings/1.0/,MaskGroupBasedCorrections[]/LocalLuminanceNoise,local,number,,,,beta2-local,none,,OP-MASK-1,,,,Beta 2,Beta 2,observed,unverified,no,
+FT-274,http://ns.adobe.com/camera-raw-settings/1.0/,MaskGroupBasedCorrections[]/LocalMoire,local,number,,,,beta2-local,none,,OP-MASK-1,,,,Beta 2,Beta 2,observed,unverified,no,
+FT-275,http://ns.adobe.com/camera-raw-settings/1.0/,MaskGroupBasedCorrections[]/LocalDefringe,local,number,,,,beta2-local,none,,OP-MASK-1,,,,Beta 2,Beta 2,observed,unverified,no,
+FT-276,http://ns.adobe.com/camera-raw-settings/1.0/,MaskGroupBasedCorrections[]/LocalToningHue,local,number,,,,beta2-local,none,,OP-MASK-1,,,,Beta 2,Beta 2,observed,unverified,no,
+FT-277,http://ns.adobe.com/camera-raw-settings/1.0/,MaskGroupBasedCorrections[]/LocalToningSaturation,local,number,,,,beta2-local,none,,OP-MASK-1,,,,Beta 2,Beta 2,observed,unverified,no,
+FT-278,http://ns.adobe.com/camera-raw-settings/1.0/,MaskGroupBasedCorrections[]/LocalGrain,local,number,,,,r2,zeroOrEmpty,,,,,,-,R2,observed,observed,no,
+FT-279,http://ns.adobe.com/camera-raw-settings/1.0/,MaskGroupBasedCorrections[]/LocalCurveRefineSaturation,local,number,,,,inert-bookkeeping,number:100,,,,,,-,R2,observed,observed,no,
+FT-280,http://ns.adobe.com/camera-raw-settings/1.0/,MaskGroupBasedCorrections[]/LocalExposure,local,number,,,,inert-bookkeeping,zeroOrEmpty,,,,,,-,unsupported,observed,observed,no,
+FT-281,http://ns.adobe.com/camera-raw-settings/1.0/,MaskGroupBasedCorrections[]/LocalContrast,local,number,,,,inert-bookkeeping,zeroOrEmpty,,,,,,-,unsupported,observed,observed,no,
+FT-282,http://ns.adobe.com/camera-raw-settings/1.0/,MaskGroupBasedCorrections[]/LocalClarity,local,number,,,,inert-bookkeeping,zeroOrEmpty,,,,,,-,unsupported,observed,observed,no,
+FT-283,http://ns.adobe.com/camera-raw-settings/1.0/,MaskGroupBasedCorrections[]/LocalBrightness,local,number,,,,inert-bookkeeping,zeroOrEmpty,,,,,,-,unsupported,observed,observed,no,
+FT-284,http://ns.adobe.com/camera-raw-settings/1.0/,MaskGroupBasedCorrections[]/CorrectionMasks,mask,opaque,,,,beta2-local,none,,OP-MASK-1,,,,Beta 2/3,Beta 2,observed,observed,no,
+FT-285,http://ns.adobe.com/camera-raw-settings/1.0/,MaskGroupBasedCorrections[]/CorrectionMasks[]/What,mask,text,,,,beta2-local,none,,,,,,Beta 2,Beta 2,observed,observed,no,
+FT-286,http://ns.adobe.com/camera-raw-settings/1.0/,MaskGroupBasedCorrections[]/CorrectionMasks[]/MaskActive,mask,boolean,,,,beta2-local,none,,,,,,Beta 2,Beta 2,observed,observed,no,
+FT-287,http://ns.adobe.com/camera-raw-settings/1.0/,MaskGroupBasedCorrections[]/CorrectionMasks[]/MaskName,mask,text,,,,metadata,none,,,,,,Beta 2,Beta 2,observed,observed,no,
+FT-288,http://ns.adobe.com/camera-raw-settings/1.0/,MaskGroupBasedCorrections[]/CorrectionMasks[]/MaskBlendMode,mask,integer,0,255,,beta2-local,none,,OP-MASK-1,,,,Beta 2,Beta 2,observed,observed,no,
+FT-289,http://ns.adobe.com/camera-raw-settings/1.0/,MaskGroupBasedCorrections[]/CorrectionMasks[]/MaskInverted,mask,boolean,,,,beta2-local,none,,OP-MASK-1,,,,Beta 2,Beta 2,observed,observed,no,
+FT-290,http://ns.adobe.com/camera-raw-settings/1.0/,MaskGroupBasedCorrections[]/CorrectionMasks[]/MaskValue,mask,number,,,,beta2-local,none,,,,,,Beta 2,Beta 2,observed,observed,no,
+FT-291,http://ns.adobe.com/camera-raw-settings/1.0/,MaskGroupBasedCorrections[]/CorrectionMasks[]/MaskVersion,mask,number,,,,metadata,none,,,,,,Beta 3,Beta 3,observed,observed,no,
+FT-292,http://ns.adobe.com/camera-raw-settings/1.0/,MaskGroupBasedCorrections[]/CorrectionMasks[]/Version,mask,number,,,,metadata,none,,,,,,Beta 2,Beta 2,observed,observed,no,
+FT-293,http://ns.adobe.com/camera-raw-settings/1.0/,MaskGroupBasedCorrections[]/CorrectionMasks[]/MaskSyncID,mask,text,,,,metadata,none,,,,,,Beta 3,Beta 3,observed,observed,no,
+FT-294,http://ns.adobe.com/camera-raw-settings/1.0/,MaskGroupBasedCorrections[]/CorrectionMasks[]/MaskID,mask,text,,,,metadata,none,,,,,,Beta 3,Beta 3,observed,observed,no,
+FT-295,http://ns.adobe.com/camera-raw-settings/1.0/,MaskGroupBasedCorrections[]/CorrectionMasks[]/MaskSubType,mask,integer,0,255,,beta3-adaptive,none,,,,,,Beta 3,Beta 3,observed,observed,no,
+FT-296,http://ns.adobe.com/camera-raw-settings/1.0/,MaskGroupBasedCorrections[]/CorrectionMasks[]/MaskSubCategoryID,mask,integer,0,255,,beta3-adaptive,none,,,,,,Beta 3,Beta 3,observed,observed,no,
+FT-297,http://ns.adobe.com/camera-raw-settings/1.0/,MaskGroupBasedCorrections[]/CorrectionMasks[]/ReferencePoint,mask,text,,,,beta3-adaptive,none,,,,,,Beta 3,Beta 3,observed,observed,no,
+FT-298,http://ns.adobe.com/camera-raw-settings/1.0/,MaskGroupBasedCorrections[]/CorrectionMasks[]/ErrorReason,mask,number,,,,metadata,none,,,,,,Beta 3,Beta 3,observed,observed,no,
+FT-299,http://ns.adobe.com/camera-raw-settings/1.0/,MaskGroupBasedCorrections[]/CorrectionMasks[]/Top,mask,number,,,,beta2-local,none,,OP-MASK-1,,,,Beta 2,Beta 2,observed,unverified,no,
+FT-300,http://ns.adobe.com/camera-raw-settings/1.0/,MaskGroupBasedCorrections[]/CorrectionMasks[]/Left,mask,number,,,,beta2-local,none,,OP-MASK-1,,,,Beta 2,Beta 2,observed,unverified,no,
+FT-301,http://ns.adobe.com/camera-raw-settings/1.0/,MaskGroupBasedCorrections[]/CorrectionMasks[]/Bottom,mask,number,,,,beta2-local,none,,OP-MASK-1,,,,Beta 2,Beta 2,observed,unverified,no,
+FT-302,http://ns.adobe.com/camera-raw-settings/1.0/,MaskGroupBasedCorrections[]/CorrectionMasks[]/Right,mask,number,,,,beta2-local,none,,OP-MASK-1,,,,Beta 2,Beta 2,observed,unverified,no,
+FT-303,http://ns.adobe.com/camera-raw-settings/1.0/,MaskGroupBasedCorrections[]/CorrectionMasks[]/Angle,mask,number,,,,beta2-local,none,,OP-MASK-1,,,,Beta 2,Beta 2,observed,unverified,no,
+FT-304,http://ns.adobe.com/camera-raw-settings/1.0/,MaskGroupBasedCorrections[]/CorrectionMasks[]/Midpoint,mask,number,,,,beta2-local,none,,OP-MASK-1,,,,Beta 2,Beta 2,observed,unverified,no,
+FT-305,http://ns.adobe.com/camera-raw-settings/1.0/,MaskGroupBasedCorrections[]/CorrectionMasks[]/Roundness,mask,number,,,,beta2-local,none,,OP-MASK-1,,,,Beta 2,Beta 2,observed,unverified,no,
+FT-306,http://ns.adobe.com/camera-raw-settings/1.0/,MaskGroupBasedCorrections[]/CorrectionMasks[]/Feather,mask,number,,,,beta2-local,none,,OP-MASK-1,,,,Beta 2,Beta 2,observed,unverified,no,
+FT-307,http://ns.adobe.com/camera-raw-settings/1.0/,MaskGroupBasedCorrections[]/CorrectionMasks[]/Flipped,mask,opaque,,,,beta2-local,none,,OP-MASK-1,,,,Beta 2,Beta 2,observed,unverified,no,
+FT-308,http://ns.adobe.com/camera-raw-settings/1.0/,MaskGroupBasedCorrections[]/CorrectionMasks[]/ZeroX,mask,number,,,,beta2-local,none,,OP-MASK-1,,,,Beta 2,Beta 2,documented,unverified,no,
+FT-309,http://ns.adobe.com/camera-raw-settings/1.0/,MaskGroupBasedCorrections[]/CorrectionMasks[]/ZeroY,mask,number,,,,beta2-local,none,,OP-MASK-1,,,,Beta 2,Beta 2,documented,unverified,no,
+FT-310,http://ns.adobe.com/camera-raw-settings/1.0/,MaskGroupBasedCorrections[]/CorrectionMasks[]/FullX,mask,number,,,,beta2-local,none,,OP-MASK-1,,,,Beta 2,Beta 2,documented,unverified,no,
+FT-311,http://ns.adobe.com/camera-raw-settings/1.0/,MaskGroupBasedCorrections[]/CorrectionMasks[]/FullY,mask,number,,,,beta2-local,none,,OP-MASK-1,,,,Beta 2,Beta 2,documented,unverified,no,
+FT-312,http://ns.adobe.com/camera-raw-settings/1.0/,MaskGroupBasedCorrections[]/CorrectionMasks[]/Radius,mask,opaque,,,,beta2-local,none,,OP-MASK-1,,,,Beta 2,Beta 2,documented,unverified,no,
+FT-313,http://ns.adobe.com/camera-raw-settings/1.0/,MaskGroupBasedCorrections[]/CorrectionMasks[]/Flow,mask,opaque,,,,beta2-local,none,,OP-MASK-1,,,,Beta 2,Beta 2,documented,unverified,no,
+FT-314,http://ns.adobe.com/camera-raw-settings/1.0/,MaskGroupBasedCorrections[]/CorrectionMasks[]/CenterWeight,mask,opaque,,,,beta2-local,none,,OP-MASK-1,,,,Beta 2,Beta 2,documented,unverified,no,
+FT-315,http://ns.adobe.com/camera-raw-settings/1.0/,MaskGroupBasedCorrections[]/CorrectionMasks[]/Dabs,mask,opaque,,,,beta2-local,none,,OP-MASK-1,,,,Beta 2,Beta 2,documented,unverified,no,
+FT-316,http://ns.adobe.com/camera-raw-settings/1.0/,MaskGroupBasedCorrections[]/CorrectionMasks[]/ModelVersion,mask,opaque,,,,inert-bookkeeping,always,,,,,,-,Beta 3,observed,observed,no,
+FT-317,http://ns.adobe.com/camera-raw-settings/1.0/,MaskGroupBasedCorrections[]/CorrectionMasks[]/InputDigest,mask,opaque,,,,inert-bookkeeping,always,,,,,,-,Beta 3,observed,observed,no,
+FT-318,http://ns.adobe.com/camera-raw-settings/1.0/,MaskGroupBasedCorrections[]/CorrectionMasks[]/InputDigestVersion,mask,opaque,,,,inert-bookkeeping,always,,,,,,-,Beta 3,observed,observed,no,
+FT-319,http://ns.adobe.com/camera-raw-settings/1.0/,MaskGroupBasedCorrections[]/CorrectionMasks[]/LocalInputDigest,mask,opaque,,,,inert-bookkeeping,always,,,,,,-,Beta 3,observed,observed,no,
+FT-320,http://ns.adobe.com/camera-raw-settings/1.0/,MaskGroupBasedCorrections[]/CorrectionMasks[]/LocalInputDigestVersion,mask,opaque,,,,inert-bookkeeping,always,,,,,,-,Beta 3,observed,observed,no,
+FT-321,http://ns.adobe.com/camera-raw-settings/1.0/,MaskGroupBasedCorrections[]/CorrectionMasks[]/MaskDigest,mask,opaque,,,,inert-bookkeeping,always,,,,,,-,Beta 3,observed,observed,no,
+FT-322,http://ns.adobe.com/camera-raw-settings/1.0/,MaskGroupBasedCorrections[]/CorrectionMasks[]/FullMaskSize,mask,opaque,,,,inert-bookkeeping,always,,,,,,-,Beta 3,observed,observed,no,
+FT-323,http://ns.adobe.com/camera-raw-settings/1.0/,MaskGroupBasedCorrections[]/CorrectionMasks[]/Origin,mask,opaque,,,,inert-bookkeeping,always,,,,,,-,Beta 3,observed,observed,no,
+FT-324,http://ns.adobe.com/camera-raw-settings/1.0/,MaskGroupBasedCorrections[]/CorrectionMasks[]/WholeImageArea,mask,opaque,,,,inert-bookkeeping,always,,,,,,-,Beta 3,observed,observed,no,

@@ -1,0 +1,3 @@
+{ "v": 1,
+  "rules": [ {"value": ["red", "blue"], "op": "in", "field": "colorLabel"} ],
+  "match": "none" }

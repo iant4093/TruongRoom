@@ -1,0 +1,15 @@
+{
+  "formatVersion": 1,
+  "profiles": [
+    {
+      "cameraMake": "Testmaker",
+      "cameraModel": "Testmaker Q1",
+      "displayName": "Objectif été 50mm",
+      "importedAt": 0,
+      "lensName": "Objectif été 50mm",
+      "sha256": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "sourceFileName": "été.lcp",
+      "subProfileCount": 1
+    }
+  ]
+}

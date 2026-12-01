@@ -1,0 +1,864 @@
+{
+ "capabilitySet": [
+  {
+   "operation": "basicTone",
+   "version": 2
+  },
+  {
+   "operation": "colorGrade",
+   "version": 1
+  },
+  {
+   "operation": "colorMixer",
+   "version": 1
+  },
+  {
+   "operation": "crop",
+   "version": 1
+  },
+  {
+   "operation": "dehaze",
+   "version": 1
+  },
+  {
+   "operation": "detailBand",
+   "version": 1
+  },
+  {
+   "operation": "exposure",
+   "version": 1
+  },
+  {
+   "operation": "grain",
+   "version": 5
+  },
+  {
+   "operation": "noiseReduction",
+   "version": 1
+  },
+  {
+   "operation": "perspective",
+   "version": 2
+  },
+  {
+   "operation": "postCropVignette",
+   "version": 2
+  },
+  {
+   "operation": "presence",
+   "version": 2
+  },
+  {
+   "operation": "sharpen",
+   "version": 1
+  },
+  {
+   "operation": "toneCurve",
+   "version": 2
+  },
+  {
+   "operation": "whiteBalance",
+   "version": 1
+  }
+ ],
+ "hostile": {
+  "h-01-doctype.xmp": {
+   "byteLength": 1269,
+   "sha256": "cdf64caec70d95edc67bf863cf301f633de42a59451ca1446dd23e91006a0e9d",
+   "verdict": "reject:unsupported"
+  },
+  "h-02-entity-reference.xmp": {
+   "byteLength": 1210,
+   "sha256": "9b28077048daa692275b7738282e125bd234008ea80f5da05682d7146e947a60",
+   "verdict": "reject:unsupported"
+  },
+  "h-03-external-entity.xmp": {
+   "byteLength": 1231,
+   "sha256": "220d00986a2364d9d647d8bbe7efabc25335d33b1b1b798363ea711258b0c4e3",
+   "verdict": "reject:unsupported"
+  },
+  "h-04-utf16le.xmp": {
+   "byteLength": 2352,
+   "sha256": "6955293d69c50f925a806cdc0a57c78047945aa3e47a55239b4a1e00841efe65",
+   "verdict": "reject:unsupported"
+  },
+  "h-05-utf16-declared.xmp": {
+   "byteLength": 1217,
+   "sha256": "1a4818fe74f01fd25c5526a9ac8c6668fc7f030cd315a5e475fdf46a8fe16b28",
+   "verdict": "reject:unsupported"
+  },
+  "h-06-truncated.xmp": {
+   "byteLength": 588,
+   "sha256": "1f41e906d53d2f418c6d1a5bfcd53dbb05ee0b201514169e3db094086e2eedf5",
+   "verdict": "reject:malformed"
+  },
+  "h-07-not-xml.xmp": {
+   "byteLength": 32,
+   "sha256": "f6e84870b20214dba707890719047c2bd930f4673ea805e2e491047e0167c05b",
+   "verdict": "reject:malformed"
+  },
+  "h-08-depth-97.xmp": {
+   "byteLength": 679,
+   "sha256": "6925454707b7acef599136074de4eb36f95d6149a6be257fe4ff85ee9c16fe56",
+   "verdict": "reject:limitExceeded"
+  },
+  "h-09-conflicting-duplicate.xmp": {
+   "byteLength": 1219,
+   "sha256": "66928612d5d770e6e06a58a2b137b821c82549193048fbf0bae68c144e21a144",
+   "verdict": "invalid"
+  },
+  "h-10-out-of-range.xmp": {
+   "byteLength": 1177,
+   "sha256": "720353b293f7166451ce86f7e5e3cf4e70ea6c1422733b65e1c7ccd34b21f961",
+   "verdict": "invalid"
+  },
+  "h-11-treatment-conflict.xmp": {
+   "byteLength": 1214,
+   "sha256": "b5267f42ddef9f48b7946275f6332b7ff97b84a7c2ce5ba2d08b359eaa0ac34b",
+   "verdict": "invalid"
+  },
+  "h-12-curve-decreasing.xmp": {
+   "byteLength": 1313,
+   "sha256": "5b9c951901c4dcf1b8d7fcba86910e14d6a463ee7feb54cd205aab89c9befd10",
+   "verdict": "invalid"
+  },
+  "h-13-curve-bag.xmp": {
+   "byteLength": 1257,
+   "sha256": "c70ffa9199d9d024a62a549f7c0702e4cf78014ac73ed100b6a0d189748a2f6c",
+   "verdict": "invalid"
+  },
+  "h-14-nul-byte.xmp": {
+   "byteLength": 1177,
+   "sha256": "e5485cf9d49c4c2cc223e2e7ae12199ae192e60881f65b782b1f8377e4ab7d07",
+   "verdict": "reject:malformed"
+  },
+  "h-15-invalid-utf8.xmp": {
+   "byteLength": 1172,
+   "sha256": "2aa511decccbca68957990a7c25dbc99e898ecdadd3db746f0cffe1572e2f6c5",
+   "verdict": "reject:malformed"
+  },
+  "h-16-empty.xmp": {
+   "byteLength": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "verdict": "reject:malformed"
+  },
+  "h-17-not-xmp-root.xmp": {
+   "byteLength": 83,
+   "sha256": "85bc413d1aa6e854ed84ef70371494cd342f4797bf40d900a26447ca0c067905",
+   "verdict": "reject:unsupported"
+  },
+  "h-18-identical-duplicate.xmp": {
+   "byteLength": 1229,
+   "sha256": "a7ab85318a782346def09fd50c134b16e192310056d9b85e9990ece808122cbe",
+   "verdict": "ready"
+  },
+  "h-19-not-a-boolean.xmp": {
+   "byteLength": 1182,
+   "sha256": "89d02fc71e697d907536b267665e37e462228b92e0f85e9c4f243ef42e7f803c",
+   "verdict": "invalid"
+  },
+  "h-20-comment-with-doctype-text.xmp": {
+   "byteLength": 1226,
+   "sha256": "e5e652ece17d5c3a5ededaa0744c06abfea5eceefb314d4fe2dd3838e0982040",
+   "verdict": "ready"
+  },
+  "h-21-instruction-without-data.xmp": {
+   "byteLength": 1191,
+   "sha256": "e2ddf2a814e8df02eba530d6853301f9e1a3f2281c0085c0ed48313076b2cc9c",
+   "verdict": "reject:unsupported"
+  }
+ },
+ "note": "Synthetic, project-made test vectors with no creative intent (ADR-018). Expectations are stated by hand.",
+ "packs": {
+  "pack-one-doctype-member.zip": {
+   "byteLength": 1438,
+   "members": 2,
+   "registrable": 0,
+   "sha256": "93ebc5dc05135c2beb59a1a52eeeaa526643c6cea6ccf29302181a615979095d",
+   "skipped": 0,
+   "unitRejected": true,
+   "verdict": "accept"
+  },
+  "pack-one-invalid-member.zip": {
+   "byteLength": 2481,
+   "members": 3,
+   "registrable": 0,
+   "sha256": "4a8f6a46b323971e6112ebeed323e09f223eaf3c391710401cc70d701cf0e1a2",
+   "skipped": 0,
+   "unitRejected": true,
+   "verdict": "accept"
+  },
+  "pack-with-other-files.zip": {
+   "byteLength": 2812,
+   "members": 3,
+   "registrable": 2,
+   "sha256": "898a3e39a853bdc04061a8af999e36d6c28c455a9590c666c07064ef2ab89aef",
+   "skipped": 3,
+   "verdict": "accept"
+  },
+  "zip-01-valid-nested.zip": {
+   "byteLength": 4745,
+   "members": 3,
+   "registrable": 3,
+   "sha256": "78995183d8ca8116c5a761edaad0ed043067c88d208f14eeb23a16151ebe6374",
+   "skipped": 0,
+   "verdict": "accept"
+  },
+  "zip-02-traversal.zip": {
+   "byteLength": 692,
+   "sha256": "acb271cffbc88c1f826499b17e5654a0023b34cff7cddb28f659258a99527831",
+   "verdict": "reject:pathSegment"
+  },
+  "zip-03-absolute-path.zip": {
+   "byteLength": 700,
+   "sha256": "aa60960e810b77c532d9a60f29ab5ac587e20806b88f584719563bb2862b3582",
+   "verdict": "reject:absolutePath"
+  },
+  "zip-04-backslash.zip": {
+   "byteLength": 706,
+   "sha256": "030dad241a009d926b50af1e835ab4ab6376012741a2f25ea4be81e6ab002327",
+   "verdict": "reject:backslash"
+  },
+  "zip-05-drive-path.zip": {
+   "byteLength": 690,
+   "sha256": "d3fa8364f2e21fe8985eff888a5df819607af8432ca4449e93918ce75ee1835b",
+   "verdict": "reject:drivePath"
+  },
+  "zip-06-empty-segment.zip": {
+   "byteLength": 716,
+   "sha256": "e9d72b2422b4ad0f4add7282c911776d137b539ff8eb2593f9ccfb6ee35419de",
+   "verdict": "reject:pathSegment"
+  },
+  "zip-07-exact-duplicate.zip": {
+   "byteLength": 1715,
+   "sha256": "b20b60a0bf8214c90753d75a63d23b99ab4f7bdfd703cae3db490fbb3eb6ad0f",
+   "verdict": "reject:duplicatePath"
+  },
+  "zip-08-case-collision.zip": {
+   "byteLength": 1695,
+   "sha256": "2baf0d95a4500eafb6b93e2b8e236c51284bd2e468160b1e7d64f1c01454ca56",
+   "verdict": "reject:duplicatePath"
+  },
+  "zip-09-nfc-collision.zip": {
+   "byteLength": 1701,
+   "sha256": "f5f55d502e071d4d2ecf0b3c259358291bb54a37bcd1d100b66cb719c129526b",
+   "verdict": "reject:duplicatePath"
+  },
+  "zip-10-symlink.zip": {
+   "byteLength": 130,
+   "sha256": "f2d987c3bdbc9b8d3b9075b1617a1d6580963fe622edf8d207205488782e6c4d",
+   "verdict": "reject:symlink"
+  },
+  "zip-11-oversized-member.zip": {
+   "byteLength": 8288,
+   "sha256": "f5d3920225724a451416f5bff61ed3c9e21ad7577523855085a78bf60e69282f",
+   "verdict": "reject:memberTooLarge"
+  },
+  "zip-12-excessive-count.zip": {
+   "byteLength": 99121,
+   "sha256": "ccd858d7a0c1f6be1d0733d36f2c430342f6552c2657e4602f4aa2984f5e8b02",
+   "verdict": "reject:tooManyEntries"
+  },
+  "zip-13-wrong-extension-only.zip": {
+   "byteLength": 143,
+   "sha256": "b2a40a6a92480a4e027b207f2656e9aa193cc17a851b967892810559eff9a3ac",
+   "verdict": "reject:noXMPMember"
+  },
+  "zip-14-tampered-crc.zip": {
+   "byteLength": 1299,
+   "sha256": "656f1c1add6a239d2309ba6d8667e9c3c37f4819efd0c6347c8c0722d4ad8c3d",
+   "verdict": "reject:checksumMismatch"
+  },
+  "zip-15-lying-declared-size.zip": {
+   "byteLength": 1037,
+   "sha256": "813523f87917d357464dfd5b50878f7930d60473149373c432f77fb4b6900fd4",
+   "verdict": "reject:sizeExceedsDeclared"
+  },
+  "zip-16-truncated.zip": {
+   "byteLength": 662,
+   "sha256": "6f20dca3950639c2901e91df24f1a2ad7a9bfb2075f41efbb2c662e25e980eee",
+   "verdict": "reject:unreadableArchive"
+  },
+  "zip-17-declared-size-bomb.zip": {
+   "byteLength": 16431,
+   "sha256": "556ab033335f9bcd51d97793969e4d7c150090a2d5978814d4f6b036783b9aa8",
+   "verdict": "reject:sizeExceedsDeclared"
+  }
+ },
+ "presets": {
+  "tv-01-exposure-only.xmp": {
+   "applicable": 1,
+   "byteLength": 1181,
+   "corrections": 0,
+   "counts": {
+    "deferred": 0,
+    "invalid": 0,
+    "substituted": 0,
+    "supported": 1,
+    "unknown": 0,
+    "unsupported": 0
+   },
+   "documentClass": "developPreset",
+   "exposureHundredths": 50,
+   "operations": [
+    "exposure"
+   ],
+   "outcome": "fully",
+   "reader": "ok",
+   "sha256": "b8e7434655925f6dd4da01dedbe84779983d441ace0b93c6daf6cdb6506dc949",
+   "status": "ready",
+   "warnings": []
+  },
+  "tv-02-global-color.xmp": {
+   "applicable": 31,
+   "byteLength": 2493,
+   "corrections": 0,
+   "counts": {
+    "deferred": 0,
+    "invalid": 0,
+    "substituted": 0,
+    "supported": 31,
+    "unknown": 0,
+    "unsupported": 0
+   },
+   "documentClass": "developPreset",
+   "exposureHundredths": 25,
+   "operations": [
+    "basicTone",
+    "colorGrade",
+    "colorMixer",
+    "dehaze",
+    "detailBand",
+    "exposure",
+    "grain",
+    "postCropVignette",
+    "presence",
+    "toneCurve"
+   ],
+   "outcome": "fully",
+   "reader": "ok",
+   "sha256": "47066ccb07d6eb053e07523013fdd70095361fe33b19a85c9ea45d3c9558d756",
+   "status": "ready",
+   "warnings": []
+  },
+  "tv-03-global-monochrome.xmp": {
+   "applicable": 7,
+   "byteLength": 1481,
+   "corrections": 0,
+   "counts": {
+    "deferred": 0,
+    "invalid": 0,
+    "substituted": 0,
+    "supported": 7,
+    "unknown": 0,
+    "unsupported": 0
+   },
+   "documentClass": "developPreset",
+   "exposureHundredths": null,
+   "operations": [
+    "basicTone",
+    "colorMixer",
+    "toneCurve"
+   ],
+   "outcome": "fully",
+   "reader": "ok",
+   "sha256": "82b25569c4c2fb995cb3693e6c0c7727deb1653894cab0a8dc3ce79c84db37aa",
+   "status": "ready",
+   "warnings": []
+  },
+  "tv-04-adaptive-only.xmp": {
+   "applicable": 0,
+   "byteLength": 3259,
+   "corrections": 3,
+   "counts": {
+    "deferred": 0,
+    "invalid": 0,
+    "substituted": 0,
+    "supported": 0,
+    "unknown": 0,
+    "unsupported": 0
+   },
+   "documentClass": "developPreset",
+   "exposureHundredths": null,
+   "operations": [],
+   "outcome": "needsAdaptive",
+   "reader": "ok",
+   "sha256": "4b577b169333a99c6a186cc501971a5aad949911d87bbd0afac4f91d8e971fb6",
+   "status": "ready",
+   "warnings": []
+  },
+  "tv-05-adaptive-with-global.xmp": {
+   "applicable": 2,
+   "byteLength": 2658,
+   "corrections": 2,
+   "counts": {
+    "deferred": 0,
+    "invalid": 0,
+    "substituted": 0,
+    "supported": 2,
+    "unknown": 0,
+    "unsupported": 0
+   },
+   "documentClass": "developPreset",
+   "exposureHundredths": -30,
+   "operations": [
+    "basicTone",
+    "exposure"
+   ],
+   "outcome": "needsAdaptive",
+   "reader": "ok",
+   "sha256": "76c24a10ae1f56e53c235f3661e2e11df527edfea123e02dccd7c5fda1d89105",
+   "status": "ready",
+   "warnings": []
+  },
+  "tv-06-manual-local-only.xmp": {
+   "applicable": 0,
+   "byteLength": 1959,
+   "corrections": 1,
+   "counts": {
+    "deferred": 0,
+    "invalid": 0,
+    "substituted": 0,
+    "supported": 0,
+    "unknown": 0,
+    "unsupported": 0
+   },
+   "documentClass": "developPreset",
+   "exposureHundredths": null,
+   "operations": [],
+   "outcome": "partial",
+   "reader": "ok",
+   "sha256": "39899be456cf882496ea2a89e81b2de8585a79bac3f8d485d0dde344d9a386bb",
+   "status": "ready",
+   "warnings": []
+  },
+  "tv-07-process-11.xmp": {
+   "applicable": 1,
+   "byteLength": 1178,
+   "corrections": 0,
+   "counts": {
+    "deferred": 0,
+    "invalid": 0,
+    "substituted": 0,
+    "supported": 1,
+    "unknown": 0,
+    "unsupported": 0
+   },
+   "documentClass": "developPreset",
+   "exposureHundredths": 100,
+   "operations": [
+    "exposure"
+   ],
+   "outcome": "fully",
+   "reader": "ok",
+   "sha256": "7f54bd2570bc4f17cd68528c1605554cfb8e4c864a1be3cc7b83e1c16719a53a",
+   "status": "ready",
+   "warnings": [
+    "processVersionOlder"
+   ]
+  },
+  "tv-08-process-absent.xmp": {
+   "applicable": 1,
+   "byteLength": 1152,
+   "corrections": 0,
+   "counts": {
+    "deferred": 0,
+    "invalid": 0,
+    "substituted": 0,
+    "supported": 1,
+    "unknown": 0,
+    "unsupported": 0
+   },
+   "documentClass": "developPreset",
+   "exposureHundredths": -100,
+   "operations": [
+    "exposure"
+   ],
+   "outcome": "fully",
+   "reader": "ok",
+   "sha256": "1e11ad2b5067e67e48ed45c63d3adbf2aa0f497c296af7c2901ce77217c6caaf",
+   "status": "ready",
+   "warnings": [
+    "processVersionAbsent"
+   ]
+  },
+  "tv-09-process-newer.xmp": {
+   "applicable": 1,
+   "byteLength": 1181,
+   "corrections": 0,
+   "counts": {
+    "deferred": 0,
+    "invalid": 0,
+    "substituted": 0,
+    "supported": 1,
+    "unknown": 0,
+    "unsupported": 0
+   },
+   "documentClass": "developPreset",
+   "exposureHundredths": 20,
+   "operations": [
+    "exposure"
+   ],
+   "outcome": "fully",
+   "reader": "ok",
+   "sha256": "c7c6ecc177d17e29c705178b04bfb2ba5deb04628f25fc3817a09cc577792f74",
+   "status": "ready",
+   "warnings": [
+    "processVersionNewer"
+   ]
+  },
+  "tv-10-process-2010.xmp": {
+   "byteLength": 1178,
+   "documentClass": "developPreset",
+   "outcome": "unsupported",
+   "reader": "ok",
+   "sha256": "44400b7ea9b3d268b21b16feb9e1a1bd557614d5a6f22f2d3fa1098a4aa0237f",
+   "status": "unsupported"
+  },
+  "tv-11-look.xmp": {
+   "byteLength": 1170,
+   "documentClass": "lookProfile",
+   "outcome": "unsupported",
+   "reader": "ok",
+   "sha256": "ab532ace568138004ebf75106591f1ffad682122556bfdd38eb442d7c99df4df",
+   "status": "listedOnly"
+  },
+  "tv-12-no-preset-type.xmp": {
+   "byteLength": 1154,
+   "documentClass": "unknownSettingsFile",
+   "outcome": "unsupported",
+   "reader": "ok",
+   "sha256": "67312bbb5b962be7c628c1bf065ad15680848b05df9f83bfc9c6ce716352aedc",
+   "status": "listedOnly"
+  },
+  "tv-13-rgb-tables.xmp": {
+   "byteLength": 1177,
+   "documentClass": "developPreset",
+   "outcome": "unsupported",
+   "reader": "ok",
+   "sha256": "017c079bb81dbd34e8adedc2720cec5e514931d899c05f27c8d71cc6d646953b",
+   "status": "unsupported"
+  },
+  "tv-14-adobe-standard.xmp": {
+   "applicable": 1,
+   "byteLength": 1221,
+   "corrections": 0,
+   "counts": {
+    "deferred": 0,
+    "invalid": 0,
+    "substituted": 1,
+    "supported": 1,
+    "unknown": 0,
+    "unsupported": 0
+   },
+   "documentClass": "developPreset",
+   "exposureHundredths": 10,
+   "operations": [
+    "exposure"
+   ],
+   "outcome": "fullyWithSubstitutions",
+   "reader": "ok",
+   "sha256": "5c962089bbc28d1e14e631196c0af35053d8cb456ab08f497ea4976accb54165",
+   "status": "ready",
+   "warnings": []
+  },
+  "tv-15-element-form.xmp": {
+   "applicable": 1,
+   "byteLength": 1512,
+   "corrections": 0,
+   "counts": {
+    "deferred": 0,
+    "invalid": 0,
+    "substituted": 0,
+    "supported": 1,
+    "unknown": 0,
+    "unsupported": 0
+   },
+   "documentClass": "developPreset",
+   "exposureHundredths": 50,
+   "operations": [
+    "exposure"
+   ],
+   "outcome": "fully",
+   "reader": "ok",
+   "sha256": "452b15c577ae954d7b62c5a82a05a482247275af2dec3ad7d19c6319ef7b2e95",
+   "status": "ready",
+   "warnings": []
+  },
+  "tv-16-exposure-only-revised.xmp": {
+   "applicable": 1,
+   "byteLength": 1189,
+   "corrections": 0,
+   "counts": {
+    "deferred": 0,
+    "invalid": 0,
+    "substituted": 0,
+    "supported": 1,
+    "unknown": 0,
+    "unsupported": 0
+   },
+   "documentClass": "developPreset",
+   "exposureHundredths": 75,
+   "operations": [
+    "exposure"
+   ],
+   "outcome": "fully",
+   "reader": "ok",
+   "sha256": "fc4ab873599ab24958244a0117e707d424be8d6e1f80914838f69f7c925436ac",
+   "status": "ready",
+   "warnings": []
+  },
+  "tv-17-unknown-field.xmp": {
+   "applicable": 1,
+   "byteLength": 1215,
+   "corrections": 0,
+   "counts": {
+    "deferred": 0,
+    "invalid": 0,
+    "substituted": 0,
+    "supported": 1,
+    "unknown": 1,
+    "unsupported": 0
+   },
+   "documentClass": "developPreset",
+   "exposureHundredths": 50,
+   "operations": [
+    "exposure"
+   ],
+   "outcome": "partial",
+   "reader": "ok",
+   "sha256": "e0cd660a7c33267e662604b5027e063a6fa8944cf9261b3cb35b2025d6fd0243",
+   "status": "ready",
+   "warnings": []
+  },
+  "tv-18-same-name-other-uuid.xmp": {
+   "applicable": 1,
+   "byteLength": 1181,
+   "corrections": 0,
+   "counts": {
+    "deferred": 0,
+    "invalid": 0,
+    "substituted": 0,
+    "supported": 1,
+    "unknown": 0,
+    "unsupported": 0
+   },
+   "documentClass": "developPreset",
+   "exposureHundredths": 40,
+   "operations": [
+    "exposure"
+   ],
+   "outcome": "fully",
+   "reader": "ok",
+   "sha256": "1090b3d1d2dc03636a068dfe0685df31743a6c70892e190389a4538ec6c88bfc",
+   "status": "ready",
+   "warnings": []
+  },
+  "tv-19-camera-restriction.xmp": {
+   "applicable": 1,
+   "byteLength": 1198,
+   "corrections": 0,
+   "counts": {
+    "deferred": 0,
+    "invalid": 0,
+    "substituted": 0,
+    "supported": 1,
+    "unknown": 0,
+    "unsupported": 0
+   },
+   "documentClass": "developPreset",
+   "exposureHundredths": 50,
+   "operations": [
+    "exposure"
+   ],
+   "outcome": "fully",
+   "reader": "ok",
+   "sha256": "1c5985cba368b4fc1fc458e4ec2ab5d1d8b55e96a4b67b6f25ec4284d77fe1f7",
+   "status": "ready",
+   "warnings": []
+  },
+  "tv-20-legacy-and-calibration.xmp": {
+   "applicable": 2,
+   "byteLength": 1393,
+   "corrections": 0,
+   "counts": {
+    "deferred": 0,
+    "invalid": 0,
+    "substituted": 0,
+    "supported": 2,
+    "unknown": 0,
+    "unsupported": 3
+   },
+   "documentClass": "developPreset",
+   "exposureHundredths": -50,
+   "operations": [
+    "exposure",
+    "whiteBalance"
+   ],
+   "outcome": "partial",
+   "reader": "ok",
+   "sha256": "1194896fa53714a3ed3b29dafc8772d8909caa035e56371c91dbcb3277e2f598",
+   "status": "ready",
+   "warnings": []
+  },
+  "tv-21-int3-every-mapping.xmp": {
+   "applicable": 60,
+   "byteLength": 3532,
+   "corrections": 0,
+   "counts": {
+    "deferred": 0,
+    "invalid": 0,
+    "substituted": 0,
+    "supported": 60,
+    "unknown": 0,
+    "unsupported": 0
+   },
+   "documentClass": "developPreset",
+   "exposureHundredths": -15,
+   "operations": [
+    "basicTone",
+    "colorGrade",
+    "colorMixer",
+    "dehaze",
+    "detailBand",
+    "exposure",
+    "grain",
+    "noiseReduction",
+    "perspective",
+    "postCropVignette",
+    "presence",
+    "sharpen",
+    "toneCurve",
+    "whiteBalance"
+   ],
+   "outcome": "fully",
+   "reader": "ok",
+   "sha256": "b6c15f7e140a4c80b215764014bc4b61a5d5b008eeac1011a314f310fe196e94",
+   "status": "ready",
+   "warnings": []
+  },
+  "tv-22-int3-no-counterpart.xmp": {
+   "applicable": 4,
+   "byteLength": 1498,
+   "corrections": 0,
+   "counts": {
+    "deferred": 1,
+    "invalid": 0,
+    "substituted": 0,
+    "supported": 4,
+    "unknown": 0,
+    "unsupported": 4
+   },
+   "documentClass": "developPreset",
+   "exposureHundredths": 40,
+   "operations": [
+    "dehaze",
+    "exposure",
+    "noiseReduction",
+    "postCropVignette"
+   ],
+   "outcome": "partial",
+   "reader": "ok",
+   "sha256": "9ef77cbfaa5285bf844cbfd4eb4e74db3122be70e46ca75c38e389094051bc17",
+   "status": "ready",
+   "warnings": []
+  },
+  "tv-23-int3-transform-crop.xmp": {
+   "applicable": 11,
+   "byteLength": 1458,
+   "corrections": 0,
+   "counts": {
+    "deferred": 0,
+    "invalid": 0,
+    "substituted": 0,
+    "supported": 11,
+    "unknown": 0,
+    "unsupported": 0
+   },
+   "documentClass": "developPreset",
+   "exposureHundredths": null,
+   "operations": [
+    "crop",
+    "perspective"
+   ],
+   "outcome": "fully",
+   "reader": "ok",
+   "sha256": "0c49fbc3aff652d5e9110785662bdd0ee7a738253eb2df50c147eff698946e03",
+   "status": "ready",
+   "warnings": []
+  },
+  "tv-24-int3-upright.xmp": {
+   "applicable": 1,
+   "byteLength": 1275,
+   "corrections": 0,
+   "counts": {
+    "deferred": 0,
+    "invalid": 0,
+    "substituted": 0,
+    "supported": 1,
+    "unknown": 0,
+    "unsupported": 3
+   },
+   "documentClass": "developPreset",
+   "exposureHundredths": 10,
+   "operations": [
+    "exposure"
+   ],
+   "outcome": "partial",
+   "reader": "ok",
+   "sha256": "c06c6bf2dcdda6d66896442f207ceec6007bc1d2367a75ca09ef039f32549621",
+   "status": "ready",
+   "warnings": []
+  },
+  "tv-25-int3-camera-monochrome.xmp": {
+   "applicable": 2,
+   "byteLength": 1227,
+   "corrections": 0,
+   "counts": {
+    "deferred": 0,
+    "invalid": 0,
+    "substituted": 1,
+    "supported": 1,
+    "unknown": 0,
+    "unsupported": 0
+   },
+   "documentClass": "developPreset",
+   "exposureHundredths": 5,
+   "operations": [
+    "colorMixer",
+    "exposure"
+   ],
+   "outcome": "fullyWithSubstitutions",
+   "reader": "ok",
+   "sha256": "457a5d27905cd2a06b7bf968d1236347d15a72e6fdaf2c271ca32fd3d93ec512",
+   "status": "ready",
+   "warnings": []
+  },
+  "tv-26-lens-blur-excluded.xmp": {
+   "applicable": 2,
+   "byteLength": 1327,
+   "corrections": 0,
+   "counts": {
+    "deferred": 0,
+    "invalid": 0,
+    "substituted": 0,
+    "supported": 2,
+    "unknown": 0,
+    "unsupported": 1
+   },
+   "documentClass": "developPreset",
+   "exposureHundredths": 25,
+   "operations": [
+    "basicTone",
+    "exposure"
+   ],
+   "outcome": "partial",
+   "reader": "ok",
+   "sha256": "b20119f2b277d4f653a946a66858149436594b873a70426209ae6cf7d4178290",
+   "status": "ready",
+   "warnings": []
+  }
+ },
+ "schema": 1,
+ "tableVersion": "crs-fields/4"
+}

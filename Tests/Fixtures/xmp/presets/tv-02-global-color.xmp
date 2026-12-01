@@ -1,0 +1,58 @@
+<?xpacket begin="﻿" id="W5M0MpCehiHzreSzNTczkc9d"?>
+<x:xmpmeta xmlns:x="adobe:ns:meta/" x:xmptk="TruongRoom synthetic test vector">
+ <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+  <rdf:Description rdf:about=""
+    xmlns:crs="http://ns.adobe.com/camera-raw-settings/1.0/"
+    crs:PresetType="Normal"
+    crs:Cluster=""
+    crs:UUID="0000000000000000000000000000A002"
+    crs:SupportsAmount="False"
+    crs:SupportsColor="True"
+    crs:SupportsMonochrome="True"
+    crs:SupportsHighDynamicRange="True"
+    crs:SupportsNormalDynamicRange="True"
+    crs:SupportsSceneReferred="True"
+    crs:SupportsOutputReferred="True"
+    crs:RequiresRGBTables="False"
+    crs:CameraModelRestriction=""
+    crs:Copyright="TruongRoom project (MIT). Synthetic test vector; no creative intent."
+    crs:Version="15.4"
+    crs:HasSettings="True"
+    crs:ProcessVersion="15.4"
+    crs:Exposure2012="+0.25"
+    crs:Contrast2012="+10"
+    crs:Highlights2012="-20"
+    crs:Shadows2012="+15"
+    crs:Whites2012="+5"
+    crs:Blacks2012="-5"
+    crs:Texture="+8"
+    crs:Clarity2012="+6"
+    crs:Dehaze="+4"
+    crs:Vibrance="+12"
+    crs:Saturation="-3"
+    crs:HueAdjustmentRed="+2"
+    crs:SaturationAdjustmentOrange="-4"
+    crs:LuminanceAdjustmentBlue="-6"
+    crs:SplitToningShadowHue="220"
+    crs:SplitToningShadowSaturation="5"
+    crs:SplitToningHighlightHue="45"
+    crs:SplitToningHighlightSaturation="6"
+    crs:SplitToningBalance="+10"
+    crs:GrainAmount="10"
+    crs:GrainSize="20"
+    crs:GrainFrequency="40"
+    crs:PostCropVignetteAmount="-5"
+    crs:PostCropVignetteMidpoint="50"
+    crs:PostCropVignetteFeather="70"
+    crs:Treatment="Color"
+    crs:ToneCurveName2012="Custom">
+   <crs:Name><rdf:Alt><rdf:li xml:lang="x-default">TV 02 Global Color Fields</rdf:li></rdf:Alt></crs:Name>
+   <crs:Group><rdf:Alt><rdf:li xml:lang="x-default">TruongRoom Test Vectors</rdf:li></rdf:Alt></crs:Group>
+   <crs:ToneCurvePV2012><rdf:Seq><rdf:li>0, 0</rdf:li><rdf:li>64, 60</rdf:li><rdf:li>192, 196</rdf:li><rdf:li>255, 255</rdf:li></rdf:Seq></crs:ToneCurvePV2012>
+   <crs:ToneCurvePV2012Red><rdf:Seq><rdf:li>0, 0</rdf:li><rdf:li>255, 255</rdf:li></rdf:Seq></crs:ToneCurvePV2012Red>
+   <crs:ToneCurvePV2012Green><rdf:Seq><rdf:li>0, 0</rdf:li><rdf:li>255, 255</rdf:li></rdf:Seq></crs:ToneCurvePV2012Green>
+   <crs:ToneCurvePV2012Blue><rdf:Seq><rdf:li>0, 0</rdf:li><rdf:li>255, 255</rdf:li></rdf:Seq></crs:ToneCurvePV2012Blue>
+  </rdf:Description>
+ </rdf:RDF>
+</x:xmpmeta>
+<?xpacket end="w"?>

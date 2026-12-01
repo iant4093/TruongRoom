@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Synthetic, project-made S17a fuzz seed and test fixture (MIT). All numbers are invented; this is not calibration data. Exercises the less common documented elements. A bare & in a comment is legal. -->
+<lensdatabase version="2">
+    <mount><name>Testmount F</name><name lang="en">Test F</name></mount>
+    <camera>
+        <maker>Test &amp; Co</maker>
+        <maker lang="en">Test and Co</maker>
+        <model><![CDATA[F-100 <Mark II>]]></model>
+        <variant>16:9</variant>
+        <mount>Testmount F</mount>
+        <cropfactor>1.53</cropfactor>
+    </camera>
+    <lens>
+        <maker>Test &amp; Co</maker>
+        <model>Test &#38; Co 10-22mm f/3.5-4.5</model>
+        <mount>Testmount F</mount>
+        <type>fisheye</type>
+        <focal min="10" max="22"/>
+        <aperture min="3.5" max="32"/>
+        <cropfactor>1.53</cropfactor>
+        <aspect-ratio>1.5</aspect-ratio>
+        <center x="0" y="0.004"/>
+        <calibration cropfactor="1.53" aspect-ratio="3:2">
+            <distortion model="poly3" focal="10" k1="-0.02"/>
+            <distortion model="poly3" focal="22" k1="-0.003"/>
+            <tca model="linear" focal="10" kr="1.0006" kb="0.9995"/>
+            <vignetting model="pa" focal="10" aperture="3.5" distance="0.5" k1="-1.1" k2="0.5" k3="-0.1"/>
+            <vignetting model="pa" focal="10" aperture="3.5" distance="1000" k1="-1.0" k2="0.4" k3="-0.08"/>
+            <crop focal="10" mode="crop_rectangle" left="0.01" right="0.99" top="0.01" bottom="0.99"/>
+            <field_of_view focal="10" fov="97.4"/>
+        </calibration>
+    </lens>
+</lensdatabase>

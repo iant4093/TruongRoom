@@ -1,0 +1,157 @@
+name: CI and macOS app release
+
+# Shape of TruongTemplate's ci-cd/apple-native/ci-macos.yml: quality -> logic -> app -> attest -> release.
+# `xcode-27` is GitHub's hosted Xcode 27 (macOS 27) image label, declared in .github/actionlint.yaml.
+# Left out on purpose: SwiftLint (this repository has no lint configuration, and none is invented here) and
+# the Xcode static-analysis warnings gate (not enabled until a Release build is confirmed warning-free).
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  quality:
+    name: Workflow and secret checks
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      security-events: write
+      actions: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: actionlint, shellcheck, zizmor and Gitleaks
+        run: bash Scripts/check-workflows.sh
+      - name: Initialize workflow CodeQL
+        uses: github/codeql-action/init@33d7b85da1a04171e211befe2c739303b9a4c066 # v4
+        with:
+          languages: actions
+          build-mode: none
+      - name: CodeQL workflow analysis
+        uses: github/codeql-action/analyze@33d7b85da1a04171e211befe2c739303b9a4c066 # v4
+        with:
+          category: /language:actions
+
+  logic:
+    name: Dependency rules and PhotoCore tests
+    runs-on: xcode-27
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - name: Toolchain
+        run: |
+          xcodebuild -version
+          xcrun --sdk macosx --show-sdk-version
+      - name: Dependency and import rules
+        run: Scripts/verify-dependencies.sh
+      - name: Core Image kernel library
+        run: |
+          metallib="$(Scripts/compile-metal.sh --output "$RUNNER_TEMP/Metal/PhotoImaging.metallib")"
+          echo "TR_PHOTOIMAGING_METALLIB=$metallib" >> "$GITHUB_ENV"
+      - name: PhotoCore tests (redistributable fixtures only)
+        run: |
+          xcrun swift test --no-parallel --skip PhotoImagingTests \
+            --package-path Packages/PhotoCore \
+            --scratch-path "$RUNNER_TEMP/PhotoCoreSwiftPM" \
+            --force-resolved-versions
+
+  app:
+    name: App build and packaging
+    runs-on: xcode-27
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - name: Verify Xcode and SDK
+        run: xcodebuild -version
+      - name: Release build, ad-hoc signature check, DMG and checksums
+        run: Scripts/package-dmg.sh --marketing-version "0.1.${GITHUB_RUN_NUMBER}" --build-number "${GITHUB_RUN_NUMBER}"
+      - name: Release version
+        run: |
+          mkdir -p build/release-meta
+          base=$(sed -n 's/^MARKETING_VERSION = \([0-9]*\.[0-9]*\).*/\1/p' AppMac/Configuration/App.xcconfig | head -1)
+          printf '%s.%s\n' "$base" "$GITHUB_RUN_NUMBER" > build/release-meta/VERSION
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: release-meta
+          path: build/release-meta/
+          if-no-files-found: error
+          retention-days: 14
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: release-candidate
+          path: dist/
+          if-no-files-found: error
+          retention-days: 14
+
+  attest:
+    name: Build provenance
+    needs: [app]
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    # Isolated OIDC job: runs zero repository scripts.
+    permissions:
+      contents: read
+      id-token: write
+      attestations: write
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: release-candidate
+          path: dist
+      - uses: actions/attest-build-provenance@4d101475d8b20a2381f78447822ac1eab6504dd8 # v4.2.2
+        with:
+          subject-path: dist/*
+
+  release:
+    name: Publish latest build
+    needs: [quality, logic, app, attest]
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: release-candidate
+          path: dist
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: release-meta
+          path: meta
+      - name: Publish verified build
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          cd dist
+          sha256sum --check SHA256SUMS
+          head_sha="$(gh api "repos/$GH_REPO/git/ref/heads/main" --jq .object.sha)"
+          if [ "$head_sha" != "$GITHUB_SHA" ]; then
+            echo 'A newer commit is on main; its successful build will publish instead.'
+            exit 0
+          fi
+          version="$(tr -cd '0-9.' < ../meta/VERSION)"
+          tag="v$version"
+          gh release create "$tag" --draft --target "$GITHUB_SHA" --generate-notes \
+            --title "TruongRoom $version (Beta 1, early)" \
+            --notes "Early, incomplete build from $GITHUB_SHA. See Known gaps in the README. Checksums and build provenance are attached."
+          gh release upload "$tag" TruongRoom-macOS.dmg SHA256SUMS --clobber
+          gh release edit "$tag" --draft=false --latest

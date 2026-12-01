@@ -1,0 +1,12 @@
+{
+  "01-empty.json": "accept",
+  "02-one-preset.json": "accept",
+  "03-versions-tombstone-unicode.json": "accept",
+  "04-pretty-unsorted.json": "accept",
+  "05-duplicate-source.json": "reject:integrity",
+  "06-newer-version.json": "reject:unsupported",
+  "07-unknown-key.json": "reject:malformed",
+  "08-current-version-missing.json": "reject:integrity",
+  "09-sequence-behind.json": "reject:integrity",
+  "10-duplicate-key.json": "reject:malformed"
+}

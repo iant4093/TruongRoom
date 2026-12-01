@@ -1,0 +1,17 @@
+TruongRoom camera looks
+=======================
+
+This copy of TruongRoom bundles no camera look. Apple's native rendering of each RAW file is used,
+labelled "Apple native" with the decoder version.
+
+When a look is bundled (after the Q16 fidelity check and the user's agreement), this notice applies
+to it:
+
+- Camera looks listed in ProfileManifests/camera-looks.json are made by the TruongRoom project and
+  licensed under the MIT license (see TruongRoom-LICENSE).
+- A project-made look is fitted to the output of the named camera (for the first one, a Canon EOS R7:
+  the camera's own embedded JPEG previews). It contains no Canon or Adobe data.
+- TruongRoom is not affiliated with or endorsed by Canon or Adobe. Product names are used only to
+  say which camera a look is for.
+- No absolute color accuracy is claimed for any look, and a look is not any other product's profile
+  of a similar name.

@@ -1,0 +1,202 @@
+{
+ "limit-depth-33.lua": {
+  "bytes": 103,
+  "expect": "limitExceeded"
+ },
+ "limit-long-number.lua": {
+  "bytes": 78,
+  "expect": "limitExceeded"
+ },
+ "reject-bom.lua": {
+  "bytes": 10,
+  "expect": "malformed"
+ },
+ "reject-call.lua": {
+  "bytes": 27,
+  "expect": "unsupported"
+ },
+ "reject-comment.lua": {
+  "bytes": 19,
+  "expect": "unsupported"
+ },
+ "reject-concat.lua": {
+  "bytes": 22,
+  "expect": "malformed"
+ },
+ "reject-decimal-escape-256.lua": {
+  "bytes": 18,
+  "expect": "malformed"
+ },
+ "reject-double-sep.lua": {
+  "bytes": 21,
+  "expect": "malformed"
+ },
+ "reject-dup-implicit-explicit.lua": {
+  "bytes": 20,
+  "expect": "malformed"
+ },
+ "reject-dup-key.lua": {
+  "bytes": 20,
+  "expect": "malformed"
+ },
+ "reject-empty.lua": {
+  "bytes": 0,
+  "expect": "malformed"
+ },
+ "reject-float-key.lua": {
+  "bytes": 17,
+  "expect": "unsupported"
+ },
+ "reject-function.lua": {
+  "bytes": 26,
+  "expect": "unsupported"
+ },
+ "reject-hex-escape.lua": {
+  "bytes": 18,
+  "expect": "unsupported"
+ },
+ "reject-hex.lua": {
+  "bytes": 12,
+  "expect": "unsupported"
+ },
+ "reject-inf.lua": {
+  "bytes": 17,
+  "expect": "malformed"
+ },
+ "reject-int-beyond-2p53.lua": {
+  "bytes": 24,
+  "expect": "unsupported"
+ },
+ "reject-invalid-utf8.lua": {
+  "bytes": 16,
+  "expect": "malformed"
+ },
+ "reject-keyword-key.lua": {
+  "bytes": 15,
+  "expect": "malformed"
+ },
+ "reject-long-string.lua": {
+  "bytes": 17,
+  "expect": "unsupported"
+ },
+ "reject-math-huge.lua": {
+  "bytes": 21,
+  "expect": "unsupported"
+ },
+ "reject-missing-sep.lua": {
+  "bytes": 19,
+  "expect": "malformed"
+ },
+ "reject-nan-name.lua": {
+  "bytes": 15,
+  "expect": "unsupported"
+ },
+ "reject-newline-in-string.lua": {
+  "bytes": 17,
+  "expect": "malformed"
+ },
+ "reject-return.lua": {
+  "bytes": 16,
+  "expect": "unsupported"
+ },
+ "reject-trailing-bytes.lua": {
+  "bytes": 9,
+  "expect": "malformed"
+ },
+ "reject-u-escape.lua": {
+  "bytes": 20,
+  "expect": "unsupported"
+ },
+ "reject-unary-plus.lua": {
+  "bytes": 14,
+  "expect": "malformed"
+ },
+ "reject-unterminated-string.lua": {
+  "bytes": 14,
+  "expect": "malformed"
+ },
+ "reject-unterminated-table.lua": {
+  "bytes": 13,
+  "expect": "malformed"
+ },
+ "valid-bare-table.lua": {
+  "bytes": 15,
+  "expect": "ok"
+ },
+ "valid-bracket-keys.lua": {
+  "bytes": 61,
+  "expect": "ok"
+ },
+ "valid-depth-32.lua": {
+  "bytes": 100,
+  "expect": "ok"
+ },
+ "valid-develop-00.lua": {
+  "bytes": 1347,
+  "expect": "ok"
+ },
+ "valid-develop-01.lua": {
+  "bytes": 460,
+  "expect": "ok"
+ },
+ "valid-develop-02.lua": {
+  "bytes": 461,
+  "expect": "ok"
+ },
+ "valid-develop-03.lua": {
+  "bytes": 1049,
+  "expect": "ok"
+ },
+ "valid-develop-04.lua": {
+  "bytes": 586,
+  "expect": "ok"
+ },
+ "valid-develop-05.lua": {
+  "bytes": 528,
+  "expect": "ok"
+ },
+ "valid-develop-06.lua": {
+  "bytes": 1150,
+  "expect": "ok"
+ },
+ "valid-develop-07.lua": {
+  "bytes": 459,
+  "expect": "ok"
+ },
+ "valid-develop-08.lua": {
+  "bytes": 593,
+  "expect": "ok"
+ },
+ "valid-develop-09.lua": {
+  "bytes": 1052,
+  "expect": "ok"
+ },
+ "valid-develop-10.lua": {
+  "bytes": 528,
+  "expect": "ok"
+ },
+ "valid-develop-11.lua": {
+  "bytes": 464,
+  "expect": "ok"
+ },
+ "valid-escapes.lua": {
+  "bytes": 87,
+  "expect": "ok"
+ },
+ "valid-numbers.lua": {
+  "bytes": 100,
+  "expect": "ok"
+ },
+ "valid-properties-empty.lua": {
+  "bytes": 17,
+  "expect": "ok"
+ },
+ "valid-smart-nested.lua": {
+  "bytes": 195,
+  "expect": "ok"
+ },
+ "valid-utf8.lua": {
+  "bytes": 36,
+  "expect": "ok"
+ }
+}

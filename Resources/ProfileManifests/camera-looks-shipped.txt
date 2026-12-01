@@ -1,0 +1,5 @@
+# Every camera look a release of TruongRoom has shipped, one per line: <id> <version> <sha256>.
+# Append-only (S18 brief section 3.2; C18-5): a catalog names a look by these exact bytes, so a look
+# that was ever shipped must stay in Resources/ProfileManifests/camera-looks.json with the same hash.
+# Scripts/verify-dependencies.sh fails when a line here has no matching manifest row.
+# No look has been shipped (S18a-c ship an empty manifest; S18d adds the first line after Q16).

@@ -1,0 +1,32 @@
+// Project-wide settings shared by every target and configuration (document 25).
+// macOS 27 on Apple Silicon only (ADR-031); Swift 6 language mode with complete
+// strict concurrency checking.
+
+SDKROOT = macosx
+MACOSX_DEPLOYMENT_TARGET = 27.0
+ARCHS = arm64
+SUPPORTED_PLATFORMS = macosx
+
+SWIFT_VERSION = 6.0
+SWIFT_STRICT_CONCURRENCY = complete
+SWIFT_EMIT_LOC_STRINGS = YES
+SWIFT_TREAT_WARNINGS_AS_ERRORS = NO
+
+ALWAYS_SEARCH_USER_PATHS = NO
+CLANG_ENABLE_MODULES = YES
+CLANG_ENABLE_OBJC_ARC = YES
+ENABLE_STRICT_OBJC_MSGSEND = YES
+ENABLE_USER_SCRIPT_SANDBOXING = YES
+DEAD_CODE_STRIPPING = YES
+LOCALIZATION_PREFERS_STRING_CATALOGS = YES
+DEVELOPMENT_LANGUAGE = en
+
+// "Sign to Run Locally" (ad-hoc). No Apple ID or team is required (document 34).
+CODE_SIGN_STYLE = Manual
+CODE_SIGN_IDENTITY = -
+DEVELOPMENT_TEAM =
+
+// Build identity written into the app's Info.plist. Scripts/build.sh and the test
+// scripts pass the real values; IDE builds honestly report "unknown".
+TR_GIT_COMMIT = unknown
+TR_GIT_TREE_STATE = unknown

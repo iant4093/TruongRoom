@@ -1,0 +1,346 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		7A5E0101000000000000A001 /* PhotoDomain in Frameworks */ = {isa = PBXBuildFile; productRef = 7A5E0301000000000000A001 /* PhotoDomain */; };
+		7A5E0101000000000000A002 /* PhotoApplication in Frameworks */ = {isa = PBXBuildFile; productRef = 7A5E0301000000000000A002 /* PhotoApplication */; };
+		7A5E0101000000000000A003 /* PhotoContracts in Frameworks */ = {isa = PBXBuildFile; productRef = 7A5E0301000000000000A003 /* PhotoContracts */; };
+		7A5E0101000000000000A004 /* PhotoFiles in Frameworks */ = {isa = PBXBuildFile; productRef = 7A5E0301000000000000A004 /* PhotoFiles */; };
+		7A5E0101000000000000A005 /* PhotoCatalog in Frameworks */ = {isa = PBXBuildFile; productRef = 7A5E0301000000000000A005 /* PhotoCatalog */; };
+		7A5E0101000000000000A006 /* PhotoImaging in Frameworks */ = {isa = PBXBuildFile; productRef = 7A5E0301000000000000A006 /* PhotoImaging */; };
+		7A5E0101000000000000A007 /* LensDatabase in Resources */ = {isa = PBXBuildFile; fileRef = 7A5E0501000000000000A005 /* LensDatabase */; };
+		7A5E0101000000000000A008 /* Licenses in Resources */ = {isa = PBXBuildFile; fileRef = 7A5E0501000000000000A006 /* Licenses */; };
+		7A5E0101000000000000A009 /* ProfileManifests in Resources */ = {isa = PBXBuildFile; fileRef = 7A5E0501000000000000A007 /* ProfileManifests */; };
+		7A5E0101000000000000A00A /* PhotoInterchange in Frameworks */ = {isa = PBXBuildFile; productRef = 7A5E0301000000000000A007 /* PhotoInterchange */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		7A5E0501000000000000A001 /* TruongRoom.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TruongRoom.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		7A5E0501000000000000A004 /* PhotoCore */ = {isa = PBXFileReference; lastKnownFileType = wrapper; path = Packages/PhotoCore; sourceTree = "<group>"; };
+		7A5E0501000000000000A005 /* LensDatabase */ = {isa = PBXFileReference; lastKnownFileType = folder; name = LensDatabase; path = Resources/LensDatabase; sourceTree = "<group>"; };
+		7A5E0501000000000000A006 /* Licenses */ = {isa = PBXFileReference; lastKnownFileType = folder; name = Licenses; path = Resources/Licenses; sourceTree = "<group>"; };
+		7A5E0501000000000000A007 /* ProfileManifests */ = {isa = PBXFileReference; lastKnownFileType = folder; name = ProfileManifests; path = Resources/ProfileManifests; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		7A5E0601000000000000A001 /* Exceptions for "AppMac" folder in "TruongRoom" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Configuration/App.xcconfig,
+				Configuration/Debug.xcconfig,
+				Configuration/Release.xcconfig,
+				Configuration/Shared.xcconfig,
+				Configuration/TruongRoom.entitlements,
+				Resources/Info.plist,
+			);
+			target = 7A5E0201000000000000A001 /* TruongRoom */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		7A5E0701000000000000A001 /* AppMac */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				7A5E0601000000000000A001 /* Exceptions for "AppMac" folder in "TruongRoom" target */,
+			);
+			path = AppMac;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		7A5E0801000000000000A001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7A5E0101000000000000A001 /* PhotoDomain in Frameworks */,
+				7A5E0101000000000000A002 /* PhotoApplication in Frameworks */,
+				7A5E0101000000000000A003 /* PhotoContracts in Frameworks */,
+				7A5E0101000000000000A004 /* PhotoFiles in Frameworks */,
+				7A5E0101000000000000A005 /* PhotoCatalog in Frameworks */,
+				7A5E0101000000000000A006 /* PhotoImaging in Frameworks */,
+				7A5E0101000000000000A00A /* PhotoInterchange in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		7A5E0901000000000000A001 = {
+			isa = PBXGroup;
+			children = (
+				7A5E0701000000000000A001 /* AppMac */,
+				7A5E0501000000000000A004 /* PhotoCore */,
+				7A5E0901000000000000A004 /* Resources */,
+				7A5E0901000000000000A002 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		7A5E0901000000000000A004 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				7A5E0501000000000000A005 /* LensDatabase */,
+				7A5E0501000000000000A006 /* Licenses */,
+				7A5E0501000000000000A007 /* ProfileManifests */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		7A5E0901000000000000A002 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				7A5E0501000000000000A001 /* TruongRoom.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		7A5E0201000000000000A001 /* TruongRoom */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7A5E0C01000000000000A002 /* Build configuration list for PBXNativeTarget "TruongRoom" */;
+			buildPhases = (
+				7A5E0A01000000000000A001 /* Sources */,
+				7A5E0801000000000000A001 /* Frameworks */,
+				7A5E0B01000000000000A001 /* Resources */,
+				7A5E1001000000000000A001 /* Compile Metal (PhotoImaging.metallib, PhotoImagingCompute.metallib) */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				7A5E0701000000000000A001 /* AppMac */,
+			);
+			name = TruongRoom;
+			packageProductDependencies = (
+				7A5E0301000000000000A001 /* PhotoDomain */,
+				7A5E0301000000000000A002 /* PhotoApplication */,
+				7A5E0301000000000000A003 /* PhotoContracts */,
+				7A5E0301000000000000A004 /* PhotoFiles */,
+				7A5E0301000000000000A005 /* PhotoCatalog */,
+				7A5E0301000000000000A006 /* PhotoImaging */,
+				7A5E0301000000000000A007 /* PhotoInterchange */,
+			);
+			productName = TruongRoom;
+			productReference = 7A5E0501000000000000A001 /* TruongRoom.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		7A5E0001000000000000A001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2700;
+				LastUpgradeCheck = 2700;
+				TargetAttributes = {
+					7A5E0201000000000000A001 = {
+						CreatedOnToolsVersion = 27.0;
+					};
+				};
+			};
+			buildConfigurationList = 7A5E0C01000000000000A001 /* Build configuration list for PBXProject "TruongRoom" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 7A5E0901000000000000A001;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				7A5E0E01000000000000A001 /* XCLocalSwiftPackageReference "Packages/PhotoCore" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 7A5E0901000000000000A002 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				7A5E0201000000000000A001 /* TruongRoom */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		7A5E0B01000000000000A001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7A5E0101000000000000A007 /* LensDatabase in Resources */,
+				7A5E0101000000000000A008 /* Licenses in Resources */,
+				7A5E0101000000000000A009 /* ProfileManifests in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		7A5E1001000000000000A001 /* Compile Metal (PhotoImaging.metallib, PhotoImagingCompute.metallib) */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 0;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"$(SRCROOT)/Scripts/compile-metal.sh",
+				"$(SRCROOT)/Packages/PhotoCore/Sources/PhotoImaging/Shaders/TRKernels.ci.metal",
+				"$(SRCROOT)/Packages/PhotoCore/Sources/PhotoImaging/Shaders/TRCompute.metal",
+				"$(SRCROOT)/Packages/PhotoCore/Sources/PhotoImaging/Shaders/TRDetailKernels.ci.metal",
+				"$(SRCROOT)/Packages/PhotoCore/Sources/PhotoImaging/Shaders/TRDetailBandKernels.ci.metal",
+				"$(SRCROOT)/Packages/PhotoCore/Sources/PhotoImaging/Shaders/TRDetailBandV2Kernels.ci.metal",
+				"$(SRCROOT)/Packages/PhotoCore/Sources/PhotoImaging/Shaders/TRColorKernels.ci.metal",
+				"$(SRCROOT)/Packages/PhotoCore/Sources/PhotoImaging/Shaders/TRCurveKernels.ci.metal",
+				"$(SRCROOT)/Packages/PhotoCore/Sources/PhotoImaging/Shaders/TRGradeKernels.ci.metal",
+				"$(SRCROOT)/Packages/PhotoCore/Sources/PhotoImaging/Shaders/TREffectsKernels.ci.metal",
+				"$(SRCROOT)/Packages/PhotoCore/Sources/PhotoImaging/Shaders/TROpticsKernels.ci.metal",
+				"$(SRCROOT)/Packages/PhotoCore/Sources/PhotoImaging/Shaders/TRLookKernels.ci.metal",
+				"$(SRCROOT)/Packages/PhotoCore/Sources/PhotoImaging/Shaders/TRDefringeKernels.ci.metal",
+				"$(SRCROOT)/Packages/PhotoCore/Sources/PhotoImaging/Shaders/TRSceneKernels.ci.metal",
+				"$(SRCROOT)/Packages/PhotoCore/Sources/PhotoImaging/Shaders/TRCurveV2Kernels.ci.metal",
+				"$(SRCROOT)/Packages/PhotoCore/Sources/PhotoImaging/Shaders/TRPresenceV2Kernels.ci.metal",
+				"$(SRCROOT)/Packages/PhotoCore/Sources/PhotoImaging/Shaders/TRToneT10Kernels.ci.metal",
+				"$(SRCROOT)/Packages/PhotoCore/Sources/PhotoImaging/Shaders/TRGrainV5Kernels.ci.metal",
+				"$(SRCROOT)/Packages/PhotoCore/Sources/PhotoImaging/Shaders/TRColorConstants.table",
+				"$(SRCROOT)/Packages/PhotoCore/Sources/PhotoImaging/Color/ColorConstants.generated.swift",
+				"$(SRCROOT)/Scripts/gen-color-constants.sh",
+			);
+			name = "Compile Metal (PhotoImaging.metallib, PhotoImagingCompute.metallib)";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/TRKernels.air",
+				"$(DERIVED_FILE_DIR)/TRColorConstants.generated.h",
+				"$(TARGET_BUILD_DIR)/$(UNLOCALIZED_RESOURCES_FOLDER_PATH)/PhotoImaging.metallib",
+				"$(DERIVED_FILE_DIR)/TRKernels-compute.air",
+				"$(TARGET_BUILD_DIR)/$(UNLOCALIZED_RESOURCES_FOLDER_PATH)/PhotoImagingCompute.metallib",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/zsh;
+			shellScript = "# Document 25: the single shader build path (Scripts/compile-metal.sh).\nexec \"$SRCROOT/Scripts/compile-metal.sh\" --air \"$DERIVED_FILE_DIR/TRKernels.air\" --output \"$TARGET_BUILD_DIR/$UNLOCALIZED_RESOURCES_FOLDER_PATH/PhotoImaging.metallib\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		7A5E0A01000000000000A001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		7A5E0F01000000000000A001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReferenceAnchor = 7A5E0701000000000000A001 /* AppMac */;
+			baseConfigurationReferenceRelativePath = Configuration/Debug.xcconfig;
+			buildSettings = {
+			};
+			name = Debug;
+		};
+		7A5E0F01000000000000A002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReferenceAnchor = 7A5E0701000000000000A001 /* AppMac */;
+			baseConfigurationReferenceRelativePath = Configuration/Release.xcconfig;
+			buildSettings = {
+			};
+			name = Release;
+		};
+		7A5E0F01000000000000A003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReferenceAnchor = 7A5E0701000000000000A001 /* AppMac */;
+			baseConfigurationReferenceRelativePath = Configuration/App.xcconfig;
+			buildSettings = {
+			};
+			name = Debug;
+		};
+		7A5E0F01000000000000A004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReferenceAnchor = 7A5E0701000000000000A001 /* AppMac */;
+			baseConfigurationReferenceRelativePath = Configuration/App.xcconfig;
+			buildSettings = {
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		7A5E0C01000000000000A001 /* Build configuration list for PBXProject "TruongRoom" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7A5E0F01000000000000A001 /* Debug */,
+				7A5E0F01000000000000A002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7A5E0C01000000000000A002 /* Build configuration list for PBXNativeTarget "TruongRoom" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7A5E0F01000000000000A003 /* Debug */,
+				7A5E0F01000000000000A004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		7A5E0E01000000000000A001 /* XCLocalSwiftPackageReference "Packages/PhotoCore" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/PhotoCore;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		7A5E0301000000000000A001 /* PhotoDomain */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 7A5E0E01000000000000A001 /* XCLocalSwiftPackageReference "Packages/PhotoCore" */;
+			productName = PhotoDomain;
+		};
+		7A5E0301000000000000A002 /* PhotoApplication */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 7A5E0E01000000000000A001 /* XCLocalSwiftPackageReference "Packages/PhotoCore" */;
+			productName = PhotoApplication;
+		};
+		7A5E0301000000000000A003 /* PhotoContracts */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 7A5E0E01000000000000A001 /* XCLocalSwiftPackageReference "Packages/PhotoCore" */;
+			productName = PhotoContracts;
+		};
+		7A5E0301000000000000A004 /* PhotoFiles */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 7A5E0E01000000000000A001 /* XCLocalSwiftPackageReference "Packages/PhotoCore" */;
+			productName = PhotoFiles;
+		};
+		7A5E0301000000000000A005 /* PhotoCatalog */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 7A5E0E01000000000000A001 /* XCLocalSwiftPackageReference "Packages/PhotoCore" */;
+			productName = PhotoCatalog;
+		};
+		7A5E0301000000000000A006 /* PhotoImaging */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 7A5E0E01000000000000A001 /* XCLocalSwiftPackageReference "Packages/PhotoCore" */;
+			productName = PhotoImaging;
+		};
+		7A5E0301000000000000A007 /* PhotoInterchange */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 7A5E0E01000000000000A001 /* XCLocalSwiftPackageReference "Packages/PhotoCore" */;
+			productName = PhotoInterchange;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 7A5E0001000000000000A001 /* Project object */;
+}

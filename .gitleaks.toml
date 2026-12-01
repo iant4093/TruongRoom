@@ -1,0 +1,7 @@
+# Synthetic test fixtures hold content hashes and dictionary keys that look like API keys; they hold no secrets.
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Synthetic test fixtures"
+paths = ['''^Tests/Fixtures/''']

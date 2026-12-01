@@ -1,0 +1,14 @@
+{
+  "h-01-doctype.xmp": "reject:unsupported",
+  "h-06-truncated.xmp": "reject:malformed",
+  "h-09-conflicting-duplicate.xmp": "accept",
+  "h-12-curve-decreasing.xmp": "accept",
+  "h-17-not-xmp-root.xmp": "reject:unsupported",
+  "h-18-identical-duplicate.xmp": "accept",
+  "h-21-instruction-without-data.xmp": "reject:unsupported",
+  "tv-01-exposure-only.xmp": "accept",
+  "tv-02-global-color.xmp": "accept",
+  "tv-05-adaptive-with-global.xmp": "accept",
+  "tv-15-element-form.xmp": "accept",
+  "tv-20-legacy-and-calibration.xmp": "accept"
+}

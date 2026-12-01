@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Synthetic, project-made test profile, not an Adobe profile. S17b fixture (MIT); every number is invented and is not calibration data. Deliberately invalid: a well-formed XMP packet with no photoshop:CameraProfiles. -->
+<x:xmpmeta xmlns:x="adobe:ns:meta/">
+ <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+  <rdf:Description rdf:about=""
+    xmlns:photoshop="http://ns.adobe.com/photoshop/1.0/"
+    xmlns:stCamera="http://ns.adobe.com/photoshop/1.0/camera-profile">
+   <stCamera:Make>Canon</stCamera:Make>
+   <stCamera:Model>Canon EOS R7</stCamera:Model>
+   <stCamera:LensPrettyName>Synthetic lens without profiles</stCamera:LensPrettyName>
+  </rdf:Description>
+ </rdf:RDF>
+</x:xmpmeta>

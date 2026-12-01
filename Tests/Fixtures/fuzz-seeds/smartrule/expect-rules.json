@@ -1,0 +1,19 @@
+{
+ "c01-rating-atleast.lua": "{\"match\":\"all\",\"rules\":[{\"field\":\"rating\",\"op\":\">=\",\"value\":3}],\"v\":1}",
+ "c02-rating-greater.lua": "{\"match\":\"all\",\"rules\":[{\"field\":\"rating\",\"op\":\">=\",\"value\":3}],\"v\":1}",
+ "c03-rating-less.lua": "{\"match\":\"all\",\"rules\":[{\"field\":\"rating\",\"op\":\"<=\",\"value\":1}],\"v\":1}",
+ "c04-rating-not.lua": "{\"match\":\"all\",\"rules\":[{\"group\":{\"match\":\"none\",\"rules\":[{\"field\":\"rating\",\"op\":\"==\",\"value\":0}]}}],\"v\":1}",
+ "c05-pick-rejected.lua": "{\"match\":\"all\",\"rules\":[{\"field\":\"pick\",\"op\":\"==\",\"value\":\"rejected\"}],\"v\":1}",
+ "c06-label-red.lua": "{\"match\":\"all\",\"rules\":[{\"field\":\"colorLabel\",\"op\":\"in\",\"value\":[\"red\"]}],\"v\":1}",
+ "c07-keywords-empty.lua": "{\"match\":\"all\",\"rules\":[{\"field\":\"keyword\",\"op\":\"empty\",\"value\":true}],\"v\":1}",
+ "c08-keywords-any.lua": "{\"match\":\"all\",\"rules\":[{\"group\":{\"match\":\"any\",\"rules\":[{\"field\":\"text\",\"op\":\"contains\",\"value\":{\"scope\":[\"keywords\"],\"text\":\"Kyoto\"}},{\"field\":\"text\",\"op\":\"contains\",\"value\":{\"scope\":[\"keywords\"],\"text\":\"Japan\"}}]}}],\"v\":1}",
+ "c09-filename-begins.lua": "{\"match\":\"all\",\"rules\":[{\"field\":\"text\",\"op\":\"startsWith\",\"value\":{\"scope\":[\"filename\"],\"text\":\"SYN_\"}}],\"v\":1}",
+ "c10-camera-equals.lua": "{\"match\":\"all\",\"rules\":[{\"field\":\"camera\",\"op\":\"==\",\"value\":\"Canon EOS R7\"}],\"v\":1}",
+ "c11-iso-between.lua": "{\"match\":\"all\",\"rules\":[{\"field\":\"iso\",\"op\":\"between\",\"value\":[100,800]}],\"v\":1}",
+ "c12-iso-atleast.lua": "{\"match\":\"all\",\"rules\":[{\"field\":\"iso\",\"op\":\"between\",\"value\":[3200,100000000]}],\"v\":1}",
+ "c13-file-dng.lua": "{\"match\":\"all\",\"rules\":[{\"field\":\"fileType\",\"op\":\"in\",\"value\":[\"DNG\"]}],\"v\":1}",
+ "c14-capture-in.lua": "{\"match\":\"all\",\"rules\":[{\"field\":\"captureTime\",\"op\":\"between\",\"value\":[1767312000000,1769903999999]}],\"v\":1}",
+ "c15-union.lua": "{\"match\":\"any\",\"rules\":[{\"field\":\"rating\",\"op\":\"==\",\"value\":5},{\"field\":\"pick\",\"op\":\"==\",\"value\":\"picked\"}],\"v\":1}",
+ "c16-nested.lua": "{\"match\":\"all\",\"rules\":[{\"field\":\"rating\",\"op\":\">=\",\"value\":3},{\"group\":{\"match\":\"any\",\"rules\":[{\"field\":\"colorLabel\",\"op\":\"in\",\"value\":[\"red\"]},{\"field\":\"keyword\",\"op\":\"empty\",\"value\":true}]}}],\"v\":1}",
+ "c17-exclude.lua": "{\"match\":\"none\",\"rules\":[{\"field\":\"colorLabel\",\"op\":\"in\",\"value\":[\"yellow\"]}],\"v\":1}"
+}

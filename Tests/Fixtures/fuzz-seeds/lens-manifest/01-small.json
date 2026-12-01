@@ -1,0 +1,81 @@
+{
+ "aliases": [
+  {
+   "cameraMount": "Testmount Q",
+   "caveats": [
+    "Vignetting is approximate."
+   ],
+   "evidence": "Invented evidence for the test alias.",
+   "id": "testlens-30-on-q",
+   "kind": "otherMount-sameOptics",
+   "lensMaker": "Testlens",
+   "lensModel": "Testlens 30mm F1.4 DN | Sample 01",
+   "requiresConfirmation": true,
+   "source": "lensfun-test"
+  }
+ ],
+ "disputes": [
+  {
+   "component": "distortion",
+   "id": "testlens-20-60-distortion",
+   "lensMaker": "Testlens",
+   "lensModel": "Testlens 20-60mm F2.8 Q",
+   "measurements": [
+    {
+     "source": "A",
+     "value": "+1%"
+    },
+    {
+     "source": "B",
+     "value": "+2%"
+    }
+   ],
+   "resolution": "Open (test).",
+   "source": "lensfun-test",
+   "summary": "Two invented measurements disagree."
+  }
+ ],
+ "qualification": [
+  {
+   "apertureRange": [
+    2.8,
+    8
+   ],
+   "body": "Testmaker Q1",
+   "component": "vignetting",
+   "distanceRange": null,
+   "evidenceRow": "TEST-ROW-1",
+   "focalRange": [
+    20,
+    60
+   ],
+   "lensMaker": "Testlens",
+   "lensModel": "Testlens 20-60mm F2.8 Q",
+   "residuals": {
+    "flatFieldEV": 0.1
+   },
+   "source": "lensfun-test",
+   "status": "qualified"
+  }
+ ],
+ "schemaVersion": 1,
+ "sources": [
+  {
+   "attribution": "Licenses/Test.txt",
+   "directory": "LensDatabase/lensfun-test",
+   "files": [
+    {
+     "bytes": 0,
+     "path": "02-small.xml",
+     "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+    }
+   ],
+   "id": "lensfun-test",
+   "kind": "lensfun",
+   "license": "MIT",
+   "origin": "project-made test data",
+   "version": "0000000000000000000000000000000000000000"
+  }
+ ],
+ "unqualifiedLabel": "unqualified (no controlled captures)"
+}

@@ -1,0 +1,173 @@
+{
+ "base": {
+  "Y": 0.18,
+  "logFloor": 0.000244140625,
+  "n": 1024,
+  "seedPairs": [
+   [
+    11,
+    22
+   ],
+   [
+    33,
+    44
+   ],
+   [
+    55,
+    66
+   ],
+   [
+    77,
+    88
+   ]
+  ]
+ },
+ "metric": "sigma = std(G); centroid = Hann-windowed radial PSD centroid (cycles/pixel), G = log2(Y'/Y)",
+ "rows": [
+  {
+   "amount": 10,
+   "centroid": 0.1925918594943511,
+   "centroidSpread": 0.0007803449923499187,
+   "roughness": 50,
+   "sigma": 0.04311224429232085,
+   "sigmaSpread": 0.000520017922898569,
+   "size": 25
+  },
+  {
+   "amount": 25,
+   "centroid": 0.19260570404341895,
+   "centroidSpread": 0.0007940782230736691,
+   "roughness": 50,
+   "sigma": 0.10551911721642279,
+   "sigmaSpread": 0.0005226666339866979,
+   "size": 25
+  },
+  {
+   "amount": 50,
+   "centroid": 0.19264580184032726,
+   "centroidSpread": 0.0008149098002998464,
+   "roughness": 50,
+   "sigma": 0.20817503304450882,
+   "sigmaSpread": 0.000531156325730296,
+   "size": 25
+  },
+  {
+   "amount": 75,
+   "centroid": 0.19270800688115047,
+   "centroidSpread": 0.0008332986540206473,
+   "roughness": 50,
+   "sigma": 0.31078699036089463,
+   "sigmaSpread": 0.0005447267120129471,
+   "size": 25
+  },
+  {
+   "amount": 100,
+   "centroid": 0.19279447525087925,
+   "centroidSpread": 0.0008490906781915151,
+   "roughness": 50,
+   "sigma": 0.4144560280445,
+   "sigmaSpread": 0.0005636370428299951,
+   "size": 25
+  },
+  {
+   "amount": 50,
+   "centroid": 0.43081831405396476,
+   "centroidSpread": 0.0004113556073113202,
+   "roughness": 50,
+   "sigma": 0.6420365265044169,
+   "sigmaSpread": 7.419545115836086e-05,
+   "size": 0
+  },
+  {
+   "amount": 50,
+   "centroid": 0.34337576429415295,
+   "centroidSpread": 0.0009300009865373645,
+   "roughness": 50,
+   "sigma": 0.3587692765863794,
+   "sigmaSpread": 0.0005697923992518787,
+   "size": 10
+  },
+  {
+   "amount": 50,
+   "centroid": 0.12395681274654342,
+   "centroidSpread": 0.0013619209574234183,
+   "roughness": 50,
+   "sigma": 0.18348231244427168,
+   "sigmaSpread": 0.0010068027749736328,
+   "size": 50
+  },
+  {
+   "amount": 50,
+   "centroid": 0.09301725120419929,
+   "centroidSpread": 0.00445247846129843,
+   "roughness": 50,
+   "sigma": 0.17831483983071159,
+   "sigmaSpread": 0.0013750645530986353,
+   "size": 75
+  },
+  {
+   "amount": 50,
+   "centroid": 0.08219064286953622,
+   "centroidSpread": 0.006176740591169955,
+   "roughness": 50,
+   "sigma": 0.21088443961634556,
+   "sigmaSpread": 0.0015329424654967354,
+   "size": 100
+  },
+  {
+   "amount": 50,
+   "centroid": 0.25359248006817403,
+   "centroidSpread": 0.0018721748748198777,
+   "roughness": 0,
+   "sigma": 0.3225401689626616,
+   "sigmaSpread": 0.00018312290617084737,
+   "size": 25
+  },
+  {
+   "amount": 50,
+   "centroid": 0.23577142124960895,
+   "centroidSpread": 0.0014538828816023142,
+   "roughness": 25,
+   "sigma": 0.2400379072980153,
+   "sigmaSpread": 0.0004773670409033688,
+   "size": 25
+  },
+  {
+   "amount": 50,
+   "centroid": 0.14980414482464036,
+   "centroidSpread": 0.001937293505487758,
+   "roughness": 75,
+   "sigma": 0.23495949511793987,
+   "sigmaSpread": 0.0003425759731986684,
+   "size": 25
+  },
+  {
+   "amount": 50,
+   "centroid": 0.13235857524508216,
+   "centroidSpread": 0.002594806052968395,
+   "roughness": 100,
+   "sigma": 0.27955160240814203,
+   "sigmaSpread": 0.0002668024033654848,
+   "size": 25
+  },
+  {
+   "amount": 100,
+   "centroid": 0.059077512652436326,
+   "centroidSpread": 0.005198716076115151,
+   "roughness": 100,
+   "sigma": 0.5719264411030109,
+   "sigmaSpread": 0.0010105555756713634,
+   "size": 100
+  },
+  {
+   "amount": 25,
+   "centroid": 0.448471825030574,
+   "centroidSpread": 0.0006856101457753044,
+   "roughness": 0,
+   "sigma": 0.494476146961863,
+   "sigmaSpread": 5.480983417491751e-05,
+   "size": 0
+  }
+ ],
+ "source": "E-FX card 3 grain v4 reference (fx3_grain.py field4/blur1/G_of), frozen ae6bc45c8d1b95e069f71c009b9f3b0ff8760ac7c5ddc399ec3d08be6ed2cc08"
+}
