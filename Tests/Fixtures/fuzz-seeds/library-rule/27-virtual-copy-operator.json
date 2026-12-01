@@ -1,0 +1,1 @@
+{"match":"all","rules":[{"field":"virtualCopy","op":"in","value":[true]}],"v":1}

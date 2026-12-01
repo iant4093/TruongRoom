@@ -1,0 +1,265 @@
+{
+ "asset": "0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0",
+ "recipes": [
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"crop\",\"params\":{\"angle\":0,\"aspect\":\"free\",\"bottom\":0.8,\"constrain\":false,\"flipH\":false,\"left\":0.1,\"quarterTurns\":0,\"right\":0.9,\"top\":0.2},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "crop": {
+    "angleHundredths": 0,
+    "aspect": "free",
+    "bottom": 800000,
+    "constrain": false,
+    "flipH": false,
+    "left": 100000,
+    "quarterTurns": 0,
+    "renderIdentity": false,
+    "right": 900000,
+    "top": 200000
+   },
+   "exposureHundredths": 0,
+   "name": "crop-rect-only",
+   "note": "",
+   "operation": "{\"id\":\"crop\",\"params\":{\"angle\":0,\"aspect\":\"free\",\"bottom\":0.8,\"constrain\":false,\"flipH\":false,\"left\":0.1,\"quarterTurns\":0,\"right\":0.9,\"top\":0.2},\"version\":1}",
+   "withTone": false
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"crop\",\"params\":{\"angle\":1.72,\"aspect\":\"original\",\"bottom\":0.978664,\"constrain\":true,\"flipH\":false,\"left\":0.021336,\"quarterTurns\":0,\"right\":0.978664,\"top\":0.021336},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "crop": {
+    "angleHundredths": 172,
+    "aspect": "original",
+    "bottom": 978664,
+    "constrain": true,
+    "flipH": false,
+    "left": 21336,
+    "quarterTurns": 0,
+    "renderIdentity": false,
+    "right": 978664,
+    "top": 21336
+   },
+   "exposureHundredths": 0,
+   "name": "crop-straighten-constrained",
+   "note": "the R7 3:2 inscribed rectangle at 1.72 degrees, edges rounded inward",
+   "operation": "{\"id\":\"crop\",\"params\":{\"angle\":1.72,\"aspect\":\"original\",\"bottom\":0.978664,\"constrain\":true,\"flipH\":false,\"left\":0.021336,\"quarterTurns\":0,\"right\":0.978664,\"top\":0.021336},\"version\":1}",
+   "withTone": false
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"crop\",\"params\":{\"angle\":0,\"aspect\":\"original\",\"bottom\":1,\"constrain\":false,\"flipH\":false,\"left\":0,\"quarterTurns\":1,\"right\":1,\"top\":0},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "crop": {
+    "angleHundredths": 0,
+    "aspect": "original",
+    "bottom": 1000000,
+    "constrain": false,
+    "flipH": false,
+    "left": 0,
+    "quarterTurns": 1,
+    "renderIdentity": false,
+    "right": 1000000,
+    "top": 0
+   },
+   "exposureHundredths": 0,
+   "name": "crop-turn-only",
+   "note": "",
+   "operation": "{\"id\":\"crop\",\"params\":{\"angle\":0,\"aspect\":\"original\",\"bottom\":1,\"constrain\":false,\"flipH\":false,\"left\":0,\"quarterTurns\":1,\"right\":1,\"top\":0},\"version\":1}",
+   "withTone": false
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"crop\",\"params\":{\"angle\":0,\"aspect\":\"original\",\"bottom\":1,\"constrain\":false,\"flipH\":true,\"left\":0,\"quarterTurns\":0,\"right\":1,\"top\":0},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "crop": {
+    "angleHundredths": 0,
+    "aspect": "original",
+    "bottom": 1000000,
+    "constrain": false,
+    "flipH": true,
+    "left": 0,
+    "quarterTurns": 0,
+    "renderIdentity": false,
+    "right": 1000000,
+    "top": 0
+   },
+   "exposureHundredths": 0,
+   "name": "crop-flip-only",
+   "note": "",
+   "operation": "{\"id\":\"crop\",\"params\":{\"angle\":0,\"aspect\":\"original\",\"bottom\":1,\"constrain\":false,\"flipH\":true,\"left\":0,\"quarterTurns\":0,\"right\":1,\"top\":0},\"version\":1}",
+   "withTone": false
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"crop\",\"params\":{\"angle\":0,\"aspect\":\"original\",\"bottom\":1,\"constrain\":false,\"flipH\":true,\"left\":0,\"quarterTurns\":2,\"right\":1,\"top\":0},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "crop": {
+    "angleHundredths": 0,
+    "aspect": "original",
+    "bottom": 1000000,
+    "constrain": false,
+    "flipH": true,
+    "left": 0,
+    "quarterTurns": 2,
+    "renderIdentity": false,
+    "right": 1000000,
+    "top": 0
+   },
+   "exposureHundredths": 0,
+   "name": "crop-vertical-flip",
+   "note": "a vertical flip in canonical form",
+   "operation": "{\"id\":\"crop\",\"params\":{\"angle\":0,\"aspect\":\"original\",\"bottom\":1,\"constrain\":false,\"flipH\":true,\"left\":0,\"quarterTurns\":2,\"right\":1,\"top\":0},\"version\":1}",
+   "withTone": false
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"crop\",\"params\":{\"angle\":0,\"aspect\":{\"h\":5,\"w\":4},\"bottom\":1,\"constrain\":false,\"flipH\":false,\"left\":0,\"quarterTurns\":0,\"right\":1,\"top\":0},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "crop": {
+    "angleHundredths": 0,
+    "aspect": "4x5",
+    "bottom": 1000000,
+    "constrain": false,
+    "flipH": false,
+    "left": 0,
+    "quarterTurns": 0,
+    "renderIdentity": true,
+    "right": 1000000,
+    "top": 0
+   },
+   "exposureHundredths": 0,
+   "name": "crop-aspect-only",
+   "note": "tool state only: written, but no geometry node",
+   "operation": "{\"id\":\"crop\",\"params\":{\"angle\":0,\"aspect\":{\"h\":5,\"w\":4},\"bottom\":1,\"constrain\":false,\"flipH\":false,\"left\":0,\"quarterTurns\":0,\"right\":1,\"top\":0},\"version\":1}",
+   "withTone": false
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"crop\",\"params\":{\"angle\":0,\"aspect\":\"original\",\"bottom\":1,\"constrain\":true,\"flipH\":false,\"left\":0,\"quarterTurns\":0,\"right\":1,\"top\":0},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "crop": {
+    "angleHundredths": 0,
+    "aspect": "original",
+    "bottom": 1000000,
+    "constrain": true,
+    "flipH": false,
+    "left": 0,
+    "quarterTurns": 0,
+    "renderIdentity": true,
+    "right": 1000000,
+    "top": 0
+   },
+   "exposureHundredths": 0,
+   "name": "crop-constrain-on-only",
+   "note": "tool state only (ADR-067: the default is off)",
+   "operation": "{\"id\":\"crop\",\"params\":{\"angle\":0,\"aspect\":\"original\",\"bottom\":1,\"constrain\":true,\"flipH\":false,\"left\":0,\"quarterTurns\":0,\"right\":1,\"top\":0},\"version\":1}",
+   "withTone": false
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"crop\",\"params\":{\"angle\":-13,\"aspect\":{\"h\":2,\"w\":3},\"bottom\":0.75,\"constrain\":false,\"flipH\":true,\"left\":0.2,\"quarterTurns\":3,\"right\":0.8,\"top\":0.15},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "crop": {
+    "angleHundredths": -1300,
+    "aspect": "3x2",
+    "bottom": 750000,
+    "constrain": false,
+    "flipH": true,
+    "left": 200000,
+    "quarterTurns": 3,
+    "renderIdentity": false,
+    "right": 800000,
+    "top": 150000
+   },
+   "exposureHundredths": 0,
+   "name": "crop-everything",
+   "note": "",
+   "operation": "{\"id\":\"crop\",\"params\":{\"angle\":-13,\"aspect\":{\"h\":2,\"w\":3},\"bottom\":0.75,\"constrain\":false,\"flipH\":true,\"left\":0.2,\"quarterTurns\":3,\"right\":0.8,\"top\":0.15},\"version\":1}",
+   "withTone": false
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"exposure\",\"params\":{\"ev\":0.37},\"version\":1},{\"id\":\"basicTone\",\"params\":{\"blacks\":0,\"contrast\":12,\"highlights\":0,\"shadows\":0,\"whites\":0},\"version\":1},{\"id\":\"crop\",\"params\":{\"angle\":0.5,\"aspect\":\"original\",\"bottom\":0.95,\"constrain\":false,\"flipH\":false,\"left\":0.05,\"quarterTurns\":0,\"right\":0.95,\"top\":0.05},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "crop": {
+    "angleHundredths": 50,
+    "aspect": "original",
+    "bottom": 950000,
+    "constrain": false,
+    "flipH": false,
+    "left": 50000,
+    "quarterTurns": 0,
+    "renderIdentity": false,
+    "right": 950000,
+    "top": 50000
+   },
+   "exposureHundredths": 37,
+   "name": "crop-after-exposure-and-tone",
+   "note": "canonical order: exposure, basicTone, crop",
+   "operation": "{\"id\":\"crop\",\"params\":{\"angle\":0.5,\"aspect\":\"original\",\"bottom\":0.95,\"constrain\":false,\"flipH\":false,\"left\":0.05,\"quarterTurns\":0,\"right\":0.95,\"top\":0.05},\"version\":1}",
+   "withTone": true
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"crop\",\"params\":{\"angle\":0,\"aspect\":\"free\",\"bottom\":1,\"constrain\":false,\"flipH\":false,\"left\":1e-06,\"quarterTurns\":0,\"right\":0.999999,\"top\":0},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "crop": {
+    "angleHundredths": 0,
+    "aspect": "free",
+    "bottom": 1000000,
+    "constrain": false,
+    "flipH": false,
+    "left": 1,
+    "quarterTurns": 0,
+    "renderIdentity": false,
+    "right": 999999,
+    "top": 0
+   },
+   "exposureHundredths": 0,
+   "name": "crop-tiny-edges",
+   "note": "the smallest edge: the encoders must agree on its exponent form",
+   "operation": "{\"id\":\"crop\",\"params\":{\"angle\":0,\"aspect\":\"free\",\"bottom\":1,\"constrain\":false,\"flipH\":false,\"left\":1e-06,\"quarterTurns\":0,\"right\":0.999999,\"top\":0},\"version\":1}",
+   "withTone": false
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"crop\",\"params\":{\"angle\":45,\"aspect\":\"original\",\"bottom\":1,\"constrain\":false,\"flipH\":false,\"left\":0,\"quarterTurns\":0,\"right\":1,\"top\":0},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "crop": {
+    "angleHundredths": 4500,
+    "aspect": "original",
+    "bottom": 1000000,
+    "constrain": false,
+    "flipH": false,
+    "left": 0,
+    "quarterTurns": 0,
+    "renderIdentity": false,
+    "right": 1000000,
+    "top": 0
+   },
+   "exposureHundredths": 0,
+   "name": "crop-angle-plus-45",
+   "note": "",
+   "operation": "{\"id\":\"crop\",\"params\":{\"angle\":45,\"aspect\":\"original\",\"bottom\":1,\"constrain\":false,\"flipH\":false,\"left\":0,\"quarterTurns\":0,\"right\":1,\"top\":0},\"version\":1}",
+   "withTone": false
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"crop\",\"params\":{\"angle\":-45,\"aspect\":\"original\",\"bottom\":1,\"constrain\":false,\"flipH\":false,\"left\":0,\"quarterTurns\":0,\"right\":1,\"top\":0},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "crop": {
+    "angleHundredths": -4500,
+    "aspect": "original",
+    "bottom": 1000000,
+    "constrain": false,
+    "flipH": false,
+    "left": 0,
+    "quarterTurns": 0,
+    "renderIdentity": false,
+    "right": 1000000,
+    "top": 0
+   },
+   "exposureHundredths": 0,
+   "name": "crop-angle-minus-45",
+   "note": "",
+   "operation": "{\"id\":\"crop\",\"params\":{\"angle\":-45,\"aspect\":\"original\",\"bottom\":1,\"constrain\":false,\"flipH\":false,\"left\":0,\"quarterTurns\":0,\"right\":1,\"top\":0},\"version\":1}",
+   "withTone": false
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"crop\",\"params\":{\"angle\":0.01,\"aspect\":\"original\",\"bottom\":1,\"constrain\":false,\"flipH\":false,\"left\":0,\"quarterTurns\":0,\"right\":1,\"top\":0},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "crop": {
+    "angleHundredths": 1,
+    "aspect": "original",
+    "bottom": 1000000,
+    "constrain": false,
+    "flipH": false,
+    "left": 0,
+    "quarterTurns": 0,
+    "renderIdentity": false,
+    "right": 1000000,
+    "top": 0
+   },
+   "exposureHundredths": 0,
+   "name": "crop-hundredth",
+   "note": "",
+   "operation": "{\"id\":\"crop\",\"params\":{\"angle\":0.01,\"aspect\":\"original\",\"bottom\":1,\"constrain\":false,\"flipH\":false,\"left\":0,\"quarterTurns\":0,\"right\":1,\"top\":0},\"version\":1}",
+   "withTone": false
+  }
+ ]
+}

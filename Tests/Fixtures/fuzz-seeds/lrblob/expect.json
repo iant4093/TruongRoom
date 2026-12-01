@@ -1,0 +1,62 @@
+{
+ "reject-bad-adler32.bin": {
+  "bytes": 646,
+  "expect": "integrity"
+ },
+ "reject-bad-zlib-header.bin": {
+  "bytes": 646,
+  "expect": "integrity"
+ },
+ "reject-bomb-8MiB-declared.bin": {
+  "bytes": 16320,
+  "expect": "limitExceeded"
+ },
+ "reject-declared-over-cap.bin": {
+  "bytes": 646,
+  "expect": "limitExceeded"
+ },
+ "reject-declared-too-large.bin": {
+  "bytes": 646,
+  "expect": "malformed"
+ },
+ "reject-declared-too-small.bin": {
+  "bytes": 646,
+  "expect": "limitExceeded"
+ },
+ "reject-declared-zero.bin": {
+  "bytes": 646,
+  "expect": "limitExceeded"
+ },
+ "reject-missing-trailer.bin": {
+  "bytes": 642,
+  "expect": "malformed"
+ },
+ "reject-short.bin": {
+  "bytes": 5,
+  "expect": "malformed"
+ },
+ "reject-trailing-bytes.bin": {
+  "bytes": 647,
+  "expect": "malformed"
+ },
+ "reject-truncated-stream.bin": {
+  "bytes": 637,
+  "expect": "malformed"
+ },
+ "reject-unframed-text.bin": {
+  "bytes": 1350,
+  "expect": "limitExceeded"
+ },
+ "valid-develop.bin": {
+  "bytes": 646,
+  "expect": "ok"
+ },
+ "valid-not-lua.bin": {
+  "bytes": 24,
+  "expect": "malformed"
+ },
+ "valid-smart.bin": {
+  "bytes": 124,
+  "expect": "ok"
+ }
+}

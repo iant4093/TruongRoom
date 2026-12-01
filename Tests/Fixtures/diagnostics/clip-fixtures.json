@@ -1,0 +1,1765 @@
+{
+ "identityCases": [
+  {
+   "expected": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "flags": [
+    false,
+    false,
+    false
+   ],
+   "name": "boundary float highlight r=0.9999999403953552",
+   "precision": "float",
+   "rgb": [
+    0.9999999403953552,
+    0.5,
+    0.5
+   ],
+   "shadow": false
+  },
+  {
+   "expected": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "flags": [
+    true,
+    false,
+    false
+   ],
+   "name": "boundary float highlight r=1.0",
+   "precision": "float",
+   "rgb": [
+    1.0,
+    0.5,
+    0.5
+   ],
+   "shadow": false
+  },
+  {
+   "expected": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "flags": [
+    true,
+    false,
+    false
+   ],
+   "name": "boundary float highlight r=1.0000001192092896",
+   "precision": "float",
+   "rgb": [
+    1.0000001192092896,
+    0.5,
+    0.5
+   ],
+   "shadow": false
+  },
+  {
+   "expected": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "flags": [
+    false,
+    false,
+    false
+   ],
+   "name": "boundary float highlight r=-1.1754943508222875e-38",
+   "precision": "float",
+   "rgb": [
+    -1.1754943508222875e-38,
+    0.5,
+    0.5
+   ],
+   "shadow": false
+  },
+  {
+   "expected": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "flags": [
+    false,
+    false,
+    false
+   ],
+   "name": "boundary float highlight r=-0.0",
+   "precision": "float",
+   "rgb": [
+    -0.0,
+    0.5,
+    0.5
+   ],
+   "shadow": false
+  },
+  {
+   "expected": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "flags": [
+    false,
+    false,
+    false
+   ],
+   "name": "boundary float highlight r=0.0",
+   "precision": "float",
+   "rgb": [
+    0.0,
+    0.5,
+    0.5
+   ],
+   "shadow": false
+  },
+  {
+   "expected": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "flags": [
+    false,
+    false,
+    false
+   ],
+   "name": "boundary float highlight r=1.1754943508222875e-38",
+   "precision": "float",
+   "rgb": [
+    1.1754943508222875e-38,
+    0.5,
+    0.5
+   ],
+   "shadow": false
+  },
+  {
+   "expected": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "flags": [
+    false,
+    false,
+    false
+   ],
+   "name": "boundary float shadow r=0.9999999403953552",
+   "precision": "float",
+   "rgb": [
+    0.9999999403953552,
+    0.5,
+    0.5
+   ],
+   "shadow": true
+  },
+  {
+   "expected": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "flags": [
+    false,
+    false,
+    false
+   ],
+   "name": "boundary float shadow r=1.0",
+   "precision": "float",
+   "rgb": [
+    1.0,
+    0.5,
+    0.5
+   ],
+   "shadow": true
+  },
+  {
+   "expected": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "flags": [
+    false,
+    false,
+    false
+   ],
+   "name": "boundary float shadow r=1.0000001192092896",
+   "precision": "float",
+   "rgb": [
+    1.0000001192092896,
+    0.5,
+    0.5
+   ],
+   "shadow": true
+  },
+  {
+   "expected": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "flags": [
+    true,
+    false,
+    false
+   ],
+   "name": "boundary float shadow r=-1.1754943508222875e-38",
+   "precision": "float",
+   "rgb": [
+    -1.1754943508222875e-38,
+    0.5,
+    0.5
+   ],
+   "shadow": true
+  },
+  {
+   "expected": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "flags": [
+    true,
+    false,
+    false
+   ],
+   "name": "boundary float shadow r=-0.0",
+   "precision": "float",
+   "rgb": [
+    -0.0,
+    0.5,
+    0.5
+   ],
+   "shadow": true
+  },
+  {
+   "expected": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "flags": [
+    true,
+    false,
+    false
+   ],
+   "name": "boundary float shadow r=0.0",
+   "precision": "float",
+   "rgb": [
+    0.0,
+    0.5,
+    0.5
+   ],
+   "shadow": true
+  },
+  {
+   "expected": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "flags": [
+    false,
+    false,
+    false
+   ],
+   "name": "boundary float shadow r=1.1754943508222875e-38",
+   "precision": "float",
+   "rgb": [
+    1.1754943508222875e-38,
+    0.5,
+    0.5
+   ],
+   "shadow": true
+  },
+  {
+   "expected": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "flags": [
+    false,
+    false,
+    false
+   ],
+   "name": "boundary half highlight r=0.99951171875",
+   "precision": "half",
+   "rgb": [
+    0.99951171875,
+    0.5,
+    0.5
+   ],
+   "shadow": false
+  },
+  {
+   "expected": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "flags": [
+    true,
+    false,
+    false
+   ],
+   "name": "boundary half highlight r=1.0",
+   "precision": "half",
+   "rgb": [
+    1.0,
+    0.5,
+    0.5
+   ],
+   "shadow": false
+  },
+  {
+   "expected": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "flags": [
+    true,
+    false,
+    false
+   ],
+   "name": "boundary half highlight r=1.0009765625",
+   "precision": "half",
+   "rgb": [
+    1.0009765625,
+    0.5,
+    0.5
+   ],
+   "shadow": false
+  },
+  {
+   "expected": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "flags": [
+    false,
+    false,
+    false
+   ],
+   "name": "boundary half highlight r=-6.103515625e-05",
+   "precision": "half",
+   "rgb": [
+    -6.103515625e-05,
+    0.5,
+    0.5
+   ],
+   "shadow": false
+  },
+  {
+   "expected": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "flags": [
+    false,
+    false,
+    false
+   ],
+   "name": "boundary half highlight r=-0.0",
+   "precision": "half",
+   "rgb": [
+    -0.0,
+    0.5,
+    0.5
+   ],
+   "shadow": false
+  },
+  {
+   "expected": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "flags": [
+    false,
+    false,
+    false
+   ],
+   "name": "boundary half highlight r=0.0",
+   "precision": "half",
+   "rgb": [
+    0.0,
+    0.5,
+    0.5
+   ],
+   "shadow": false
+  },
+  {
+   "expected": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "flags": [
+    false,
+    false,
+    false
+   ],
+   "name": "boundary half highlight r=6.103515625e-05",
+   "precision": "half",
+   "rgb": [
+    6.103515625e-05,
+    0.5,
+    0.5
+   ],
+   "shadow": false
+  },
+  {
+   "expected": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "flags": [
+    false,
+    false,
+    false
+   ],
+   "name": "boundary half shadow r=0.99951171875",
+   "precision": "half",
+   "rgb": [
+    0.99951171875,
+    0.5,
+    0.5
+   ],
+   "shadow": true
+  },
+  {
+   "expected": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "flags": [
+    false,
+    false,
+    false
+   ],
+   "name": "boundary half shadow r=1.0",
+   "precision": "half",
+   "rgb": [
+    1.0,
+    0.5,
+    0.5
+   ],
+   "shadow": true
+  },
+  {
+   "expected": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "flags": [
+    false,
+    false,
+    false
+   ],
+   "name": "boundary half shadow r=1.0009765625",
+   "precision": "half",
+   "rgb": [
+    1.0009765625,
+    0.5,
+    0.5
+   ],
+   "shadow": true
+  },
+  {
+   "expected": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "flags": [
+    true,
+    false,
+    false
+   ],
+   "name": "boundary half shadow r=-6.103515625e-05",
+   "precision": "half",
+   "rgb": [
+    -6.103515625e-05,
+    0.5,
+    0.5
+   ],
+   "shadow": true
+  },
+  {
+   "expected": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "flags": [
+    true,
+    false,
+    false
+   ],
+   "name": "boundary half shadow r=-0.0",
+   "precision": "half",
+   "rgb": [
+    -0.0,
+    0.5,
+    0.5
+   ],
+   "shadow": true
+  },
+  {
+   "expected": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "flags": [
+    true,
+    false,
+    false
+   ],
+   "name": "boundary half shadow r=0.0",
+   "precision": "half",
+   "rgb": [
+    0.0,
+    0.5,
+    0.5
+   ],
+   "shadow": true
+  },
+  {
+   "expected": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "flags": [
+    false,
+    false,
+    false
+   ],
+   "name": "boundary half shadow r=6.103515625e-05",
+   "precision": "half",
+   "rgb": [
+    6.103515625e-05,
+    0.5,
+    0.5
+   ],
+   "shadow": true
+  },
+  {
+   "expected": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "flags": [
+    false,
+    false,
+    false
+   ],
+   "name": "combination highlight 000",
+   "precision": "float",
+   "rgb": [
+    0.5,
+    0.5,
+    0.5
+   ],
+   "shadow": false
+  },
+  {
+   "expected": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "flags": [
+    true,
+    false,
+    false
+   ],
+   "name": "combination highlight 001",
+   "precision": "float",
+   "rgb": [
+    1.5,
+    0.5,
+    0.5
+   ],
+   "shadow": false
+  },
+  {
+   "expected": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "flags": [
+    false,
+    true,
+    false
+   ],
+   "name": "combination highlight 010",
+   "precision": "float",
+   "rgb": [
+    0.5,
+    1.5,
+    0.5
+   ],
+   "shadow": false
+  },
+  {
+   "expected": [
+    1.0,
+    1.0,
+    0.0
+   ],
+   "flags": [
+    true,
+    true,
+    false
+   ],
+   "name": "combination highlight 011",
+   "precision": "float",
+   "rgb": [
+    1.5,
+    1.5,
+    0.5
+   ],
+   "shadow": false
+  },
+  {
+   "expected": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "flags": [
+    false,
+    false,
+    true
+   ],
+   "name": "combination highlight 100",
+   "precision": "float",
+   "rgb": [
+    0.5,
+    0.5,
+    1.5
+   ],
+   "shadow": false
+  },
+  {
+   "expected": [
+    1.0,
+    0.0,
+    1.0
+   ],
+   "flags": [
+    true,
+    false,
+    true
+   ],
+   "name": "combination highlight 101",
+   "precision": "float",
+   "rgb": [
+    1.5,
+    0.5,
+    1.5
+   ],
+   "shadow": false
+  },
+  {
+   "expected": [
+    0.0,
+    1.0,
+    1.0
+   ],
+   "flags": [
+    false,
+    true,
+    true
+   ],
+   "name": "combination highlight 110",
+   "precision": "float",
+   "rgb": [
+    0.5,
+    1.5,
+    1.5
+   ],
+   "shadow": false
+  },
+  {
+   "expected": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "flags": [
+    true,
+    true,
+    true
+   ],
+   "name": "combination highlight 111",
+   "precision": "float",
+   "rgb": [
+    1.5,
+    1.5,
+    1.5
+   ],
+   "shadow": false
+  },
+  {
+   "expected": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "flags": [
+    false,
+    false,
+    false
+   ],
+   "name": "combination shadow 000",
+   "precision": "float",
+   "rgb": [
+    0.5,
+    0.5,
+    0.5
+   ],
+   "shadow": true
+  },
+  {
+   "expected": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "flags": [
+    true,
+    false,
+    false
+   ],
+   "name": "combination shadow 001",
+   "precision": "float",
+   "rgb": [
+    -0.25,
+    0.5,
+    0.5
+   ],
+   "shadow": true
+  },
+  {
+   "expected": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "flags": [
+    false,
+    true,
+    false
+   ],
+   "name": "combination shadow 010",
+   "precision": "float",
+   "rgb": [
+    0.5,
+    -0.25,
+    0.5
+   ],
+   "shadow": true
+  },
+  {
+   "expected": [
+    1.0,
+    1.0,
+    0.0
+   ],
+   "flags": [
+    true,
+    true,
+    false
+   ],
+   "name": "combination shadow 011",
+   "precision": "float",
+   "rgb": [
+    -0.25,
+    -0.25,
+    0.5
+   ],
+   "shadow": true
+  },
+  {
+   "expected": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "flags": [
+    false,
+    false,
+    true
+   ],
+   "name": "combination shadow 100",
+   "precision": "float",
+   "rgb": [
+    0.5,
+    0.5,
+    -0.25
+   ],
+   "shadow": true
+  },
+  {
+   "expected": [
+    1.0,
+    0.0,
+    1.0
+   ],
+   "flags": [
+    true,
+    false,
+    true
+   ],
+   "name": "combination shadow 101",
+   "precision": "float",
+   "rgb": [
+    -0.25,
+    0.5,
+    -0.25
+   ],
+   "shadow": true
+  },
+  {
+   "expected": [
+    0.0,
+    1.0,
+    1.0
+   ],
+   "flags": [
+    false,
+    true,
+    true
+   ],
+   "name": "combination shadow 110",
+   "precision": "float",
+   "rgb": [
+    0.5,
+    -0.25,
+    -0.25
+   ],
+   "shadow": true
+  },
+  {
+   "expected": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "flags": [
+    true,
+    true,
+    true
+   ],
+   "name": "combination shadow 111",
+   "precision": "float",
+   "rgb": [
+    -0.25,
+    -0.25,
+    -0.25
+   ],
+   "shadow": true
+  },
+  {
+   "expected": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "flags": [
+    false,
+    false,
+    true
+   ],
+   "name": "extended highlight [-3.0, 0.2, 40.0]",
+   "precision": "float",
+   "rgb": [
+    -3.0,
+    0.2,
+    40.0
+   ],
+   "shadow": false
+  },
+  {
+   "expected": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "flags": [
+    true,
+    false,
+    false
+   ],
+   "name": "extended shadow [-3.0, 0.2, 40.0]",
+   "precision": "float",
+   "rgb": [
+    -3.0,
+    0.2,
+    40.0
+   ],
+   "shadow": true
+  },
+  {
+   "expected": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "flags": [
+    true,
+    false,
+    false
+   ],
+   "name": "extended highlight [2047.0, -0.001, 0.999]",
+   "precision": "float",
+   "rgb": [
+    2047.0,
+    -0.001,
+    0.999
+   ],
+   "shadow": false
+  },
+  {
+   "expected": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "flags": [
+    false,
+    true,
+    false
+   ],
+   "name": "extended shadow [2047.0, -0.001, 0.999]",
+   "precision": "float",
+   "rgb": [
+    2047.0,
+    -0.001,
+    0.999
+   ],
+   "shadow": true
+  },
+  {
+   "expected": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "flags": [
+    false,
+    false,
+    false
+   ],
+   "name": "extended highlight [-0.5, -0.5, -0.5]",
+   "precision": "float",
+   "rgb": [
+    -0.5,
+    -0.5,
+    -0.5
+   ],
+   "shadow": false
+  },
+  {
+   "expected": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "flags": [
+    true,
+    true,
+    true
+   ],
+   "name": "extended shadow [-0.5, -0.5, -0.5]",
+   "precision": "float",
+   "rgb": [
+    -0.5,
+    -0.5,
+    -0.5
+   ],
+   "shadow": true
+  },
+  {
+   "expected": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "flags": [
+    true,
+    true,
+    true
+   ],
+   "name": "extended highlight [8.0, 8.0, 8.0]",
+   "precision": "float",
+   "rgb": [
+    8.0,
+    8.0,
+    8.0
+   ],
+   "shadow": false
+  },
+  {
+   "expected": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "flags": [
+    false,
+    false,
+    false
+   ],
+   "name": "extended shadow [8.0, 8.0, 8.0]",
+   "precision": "float",
+   "rgb": [
+    8.0,
+    8.0,
+    8.0
+   ],
+   "shadow": true
+  }
+ ],
+ "matrixCases": [
+  {
+   "expected": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "flags": [
+    false,
+    false,
+    false
+   ],
+   "linearSRGB": [
+    0.18000000000000002,
+    0.18000000000000002,
+    0.18
+   ],
+   "name": "rec2020 highlight [0.18, 0.18, 0.18]",
+   "precision": "float",
+   "rgb": [
+    0.18,
+    0.18,
+    0.18
+   ],
+   "shadow": false
+  },
+  {
+   "expected": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "flags": [
+    false,
+    false,
+    false
+   ],
+   "linearSRGB": [
+    0.18000000000000002,
+    0.18000000000000002,
+    0.18
+   ],
+   "name": "rec2020 shadow [0.18, 0.18, 0.18]",
+   "precision": "float",
+   "rgb": [
+    0.18,
+    0.18,
+    0.18
+   ],
+   "shadow": true
+  },
+  {
+   "expected": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "flags": [
+    false,
+    false,
+    false
+   ],
+   "linearSRGB": [
+    0.9,
+    0.9,
+    0.9000000000000001
+   ],
+   "name": "rec2020 highlight [0.9, 0.9, 0.9]",
+   "precision": "float",
+   "rgb": [
+    0.9,
+    0.9,
+    0.9
+   ],
+   "shadow": false
+  },
+  {
+   "expected": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "flags": [
+    false,
+    false,
+    false
+   ],
+   "linearSRGB": [
+    0.9,
+    0.9,
+    0.9000000000000001
+   ],
+   "name": "rec2020 shadow [0.9, 0.9, 0.9]",
+   "precision": "float",
+   "rgb": [
+    0.9,
+    0.9,
+    0.9
+   ],
+   "shadow": true
+  },
+  {
+   "expected": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "flags": [
+    true,
+    true,
+    true
+   ],
+   "linearSRGB": [
+    1.2,
+    1.2,
+    1.2
+   ],
+   "name": "rec2020 highlight [1.2, 1.2, 1.2]",
+   "precision": "float",
+   "rgb": [
+    1.2,
+    1.2,
+    1.2
+   ],
+   "shadow": false
+  },
+  {
+   "expected": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "flags": [
+    false,
+    false,
+    false
+   ],
+   "linearSRGB": [
+    1.2,
+    1.2,
+    1.2
+   ],
+   "name": "rec2020 shadow [1.2, 1.2, 1.2]",
+   "precision": "float",
+   "rgb": [
+    1.2,
+    1.2,
+    1.2
+   ],
+   "shadow": true
+  },
+  {
+   "expected": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "flags": [
+    true,
+    false,
+    false
+   ],
+   "linearSRGB": [
+    1.594441901897591,
+    -0.012095427069431654,
+    0.08366431298058523
+   ],
+   "name": "rec2020 highlight [1.0, 0.1, 0.1]",
+   "precision": "float",
+   "rgb": [
+    1.0,
+    0.1,
+    0.1
+   ],
+   "shadow": false
+  },
+  {
+   "expected": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "flags": [
+    false,
+    true,
+    false
+   ],
+   "linearSRGB": [
+    1.594441901897591,
+    -0.012095427069431654,
+    0.08366431298058523
+   ],
+   "name": "rec2020 shadow [1.0, 0.1, 0.1]",
+   "precision": "float",
+   "rgb": [
+    1.0,
+    0.1,
+    0.1
+   ],
+   "shadow": true
+  },
+  {
+   "expected": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "flags": [
+    false,
+    true,
+    false
+   ],
+   "linearSRGB": [
+    -0.42887702490969454,
+    1.1196099074133643,
+    0.009478991792793358
+   ],
+   "name": "rec2020 highlight [0.1, 1.0, 0.1]",
+   "precision": "float",
+   "rgb": [
+    0.1,
+    1.0,
+    0.1
+   ],
+   "shadow": false
+  },
+  {
+   "expected": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "flags": [
+    true,
+    false,
+    false
+   ],
+   "linearSRGB": [
+    -0.42887702490969454,
+    1.1196099074133643,
+    0.009478991792793358
+   ],
+   "name": "rec2020 shadow [0.1, 1.0, 0.1]",
+   "precision": "float",
+   "rgb": [
+    0.1,
+    1.0,
+    0.1
+   ],
+   "shadow": true
+  },
+  {
+   "expected": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "flags": [
+    false,
+    false,
+    true
+   ],
+   "linearSRGB": [
+    0.03443512301210362,
+    0.09248551965606748,
+    1.1068566952266214
+   ],
+   "name": "rec2020 highlight [0.1, 0.1, 1.0]",
+   "precision": "float",
+   "rgb": [
+    0.1,
+    0.1,
+    1.0
+   ],
+   "shadow": false
+  },
+  {
+   "expected": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "flags": [
+    false,
+    false,
+    false
+   ],
+   "linearSRGB": [
+    0.03443512301210362,
+    0.09248551965606748,
+    1.1068566952266214
+   ],
+   "name": "rec2020 shadow [0.1, 0.1, 1.0]",
+   "precision": "float",
+   "rgb": [
+    0.1,
+    0.1,
+    1.0
+   ],
+   "shadow": true
+  },
+  {
+   "expected": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "flags": [
+    true,
+    false,
+    false
+   ],
+   "linearSRGB": [
+    1.0046373974899137,
+    0.9562620669532771,
+    0.1109527539778155
+   ],
+   "name": "rec2020 highlight [0.95, 0.95, 0.2]",
+   "precision": "float",
+   "rgb": [
+    0.95,
+    0.95,
+    0.2
+   ],
+   "shadow": false
+  },
+  {
+   "expected": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "flags": [
+    false,
+    false,
+    false
+   ],
+   "linearSRGB": [
+    1.0046373974899137,
+    0.9562620669532771,
+    0.1109527539778155
+   ],
+   "name": "rec2020 shadow [0.95, 0.95, 0.2]",
+   "precision": "float",
+   "rgb": [
+    0.95,
+    0.95,
+    0.2
+   ],
+   "shadow": true
+  },
+  {
+   "expected": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "flags": [
+    false,
+    false,
+    false
+   ],
+   "linearSRGB": [
+    -0.2970356810120485,
+    0.5597842277703636,
+    0.5087123664103546
+   ],
+   "name": "rec2020 highlight [0.02, 0.5, 0.5]",
+   "precision": "float",
+   "rgb": [
+    0.02,
+    0.5,
+    0.5
+   ],
+   "shadow": false
+  },
+  {
+   "expected": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "flags": [
+    true,
+    false,
+    false
+   ],
+   "linearSRGB": [
+    -0.2970356810120485,
+    0.5597842277703636,
+    0.5087123664103546
+   ],
+   "name": "rec2020 shadow [0.02, 0.5, 0.5]",
+   "precision": "float",
+   "rgb": [
+    0.02,
+    0.5,
+    0.5
+   ],
+   "shadow": true
+  },
+  {
+   "expected": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "flags": [
+    false,
+    false,
+    false
+   ],
+   "linearSRGB": [
+    0.9232026263337022,
+    -0.02309494341927811,
+    0.655318393904404
+   ],
+   "name": "rec2020 highlight [0.6, 0.05, 0.6]",
+   "precision": "float",
+   "rgb": [
+    0.6,
+    0.05,
+    0.6
+   ],
+   "shadow": false
+  },
+  {
+   "expected": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "flags": [
+    false,
+    true,
+    false
+   ],
+   "linearSRGB": [
+    0.9232026263337022,
+    -0.02309494341927811,
+    0.655318393904404
+   ],
+   "name": "rec2020 shadow [0.6, 0.05, 0.6]",
+   "precision": "float",
+   "rgb": [
+    0.6,
+    0.05,
+    0.6
+   ],
+   "shadow": true
+  },
+  {
+   "expected": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "flags": [
+    false,
+    false,
+    false
+   ],
+   "linearSRGB": [
+    0.32039796172956775,
+    0.30233783832922345,
+    -0.01324430518161555
+   ],
+   "name": "rec2020 highlight [0.3, 0.3, 0.02]",
+   "precision": "float",
+   "rgb": [
+    0.3,
+    0.3,
+    0.02
+   ],
+   "shadow": false
+  },
+  {
+   "expected": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "flags": [
+    false,
+    false,
+    true
+   ],
+   "linearSRGB": [
+    0.32039796172956775,
+    0.30233783832922345,
+    -0.01324430518161555
+   ],
+   "name": "rec2020 shadow [0.3, 0.3, 0.02]",
+   "precision": "float",
+   "rgb": [
+    0.3,
+    0.3,
+    0.02
+   ],
+   "shadow": true
+  },
+  {
+   "expected": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "flags": [
+    true,
+    false,
+    false
+   ],
+   "linearSRGB": [
+    3.005306475826629,
+    0.3148441727384878,
+    0.24902792269505952
+   ],
+   "name": "rec2020 highlight [2.0, 0.5, 0.3]",
+   "precision": "float",
+   "rgb": [
+    2.0,
+    0.5,
+    0.3
+   ],
+   "shadow": false
+  },
+  {
+   "expected": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "flags": [
+    false,
+    false,
+    false
+   ],
+   "linearSRGB": [
+    3.005306475826629,
+    0.3148441727384878,
+    0.24902792269505952
+   ],
+   "name": "rec2020 shadow [2.0, 0.5, 0.3]",
+   "precision": "float",
+   "rgb": [
+    2.0,
+    0.5,
+    0.3
+   ],
+   "shadow": true
+  },
+  {
+   "expected": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "flags": [
+    false,
+    false,
+    false
+   ],
+   "linearSRGB": [
+    0.0010000000000000002,
+    0.001,
+    0.001
+   ],
+   "name": "rec2020 highlight [0.001, 0.001, 0.001]",
+   "precision": "float",
+   "rgb": [
+    0.001,
+    0.001,
+    0.001
+   ],
+   "shadow": false
+  },
+  {
+   "expected": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "flags": [
+    false,
+    false,
+    false
+   ],
+   "linearSRGB": [
+    0.0010000000000000002,
+    0.001,
+    0.001
+   ],
+   "name": "rec2020 shadow [0.001, 0.001, 0.001]",
+   "precision": "float",
+   "rgb": [
+    0.001,
+    0.001,
+    0.001
+   ],
+   "shadow": true
+  },
+  {
+   "expected": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "flags": [
+    false,
+    false,
+    false
+   ],
+   "linearSRGB": [
+    -0.4302455010542172,
+    0.4622752372607954,
+    0.40907538167745267
+   ],
+   "name": "rec2020 highlight [-0.1, 0.4, 0.4]",
+   "precision": "float",
+   "rgb": [
+    -0.1,
+    0.4,
+    0.4
+   ],
+   "shadow": false
+  },
+  {
+   "expected": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "flags": [
+    true,
+    false,
+    false
+   ],
+   "linearSRGB": [
+    -0.4302455010542172,
+    0.4622752372607954,
+    0.40907538167745267
+   ],
+   "name": "rec2020 shadow [-0.1, 0.4, 0.4]",
+   "precision": "float",
+   "rgb": [
+    -0.1,
+    0.4,
+    0.4
+   ],
+   "shadow": true
+  },
+  {
+   "expected": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "flags": [
+    false,
+    false,
+    true
+   ],
+   "linearSRGB": [
+    0.8223391822189127,
+    0.6825352989852193,
+    1.3694227204822573
+   ],
+   "name": "rec2020 highlight [0.8, 0.7, 1.3]",
+   "precision": "float",
+   "rgb": [
+    0.8,
+    0.7,
+    1.3
+   ],
+   "shadow": false
+  },
+  {
+   "expected": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "flags": [
+    false,
+    false,
+    false
+   ],
+   "linearSRGB": [
+    0.8223391822189127,
+    0.6825352989852193,
+    1.3694227204822573
+   ],
+   "name": "rec2020 shadow [0.8, 0.7, 1.3]",
+   "precision": "float",
+   "rgb": [
+    0.8,
+    0.7,
+    1.3
+   ],
+   "shadow": true
+  }
+ ],
+ "matrixRec2020ToLinearSRGB": [
+  [
+   1.6604910021084345,
+   -0.5876411387885495,
+   -0.07284986331988488
+  ],
+  [
+   -0.12455047452159074,
+   1.1328998971259603,
+   -0.008349422604369477
+  ],
+  [
+   -0.018150763354905303,
+   -0.10057889800800739,
+   1.1187296613629127
+  ]
+ ],
+ "schemaVersion": 1,
+ "tool": "Tests/Fixtures/diagnostics/make_clip_fixtures.py"
+}

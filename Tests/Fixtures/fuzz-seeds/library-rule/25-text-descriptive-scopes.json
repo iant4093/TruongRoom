@@ -1,0 +1,1 @@
+{"match":"all","rules":[{"field":"text","op":"contains","value":{"scope":["camera","caption","filename","keywords","lens","title"],"text":"Kyoto"}}],"v":1}

@@ -1,0 +1,22 @@
+<x:xmpmeta xmlns:x="adobe:ns:meta/">
+ <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+  <rdf:Description rdf:about=""
+    xmlns:crs="http://ns.adobe.com/camera-raw-settings/1.0/"
+    crs:Exposure2012="+0.37"
+    crs:HasSettings="True"
+    crs:PresetType="Normal"
+    crs:ProcessVersion="15.4"
+    crs:UUID="0123456789ABCDEF0123456789ABCDEF">
+   <crs:Group>
+    <rdf:Alt>
+     <rdf:li xml:lang="x-default">TV Export Group</rdf:li>
+    </rdf:Alt>
+   </crs:Group>
+   <crs:Name>
+    <rdf:Alt>
+     <rdf:li xml:lang="x-default">TV Export Exposure</rdf:li>
+    </rdf:Alt>
+   </crs:Name>
+  </rdf:Description>
+ </rdf:RDF>
+</x:xmpmeta>

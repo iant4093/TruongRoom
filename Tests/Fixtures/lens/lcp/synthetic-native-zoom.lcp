@@ -1,0 +1,854 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Synthetic, project-made test profile, not an Adobe profile. S17b fixture (MIT); every number is invented and is not calibration data. Native R7 zoom, element form, no chromatic models. -->
+<x:xmpmeta xmlns:x="adobe:ns:meta/">
+ <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+  <rdf:Description rdf:about=""
+    xmlns:photoshop="http://ns.adobe.com/photoshop/1.0/"
+    xmlns:stCamera="http://ns.adobe.com/photoshop/1.0/camera-profile">
+   <photoshop:CameraProfiles>
+    <rdf:Seq>
+     <rdf:li rdf:parseType="Resource">
+      <stCamera:Make>Canon</stCamera:Make>
+      <stCamera:Model>Canon EOS R7</stCamera:Model>
+      <stCamera:Lens>Synthetic RF 24-70mm</stCamera:Lens>
+      <stCamera:LensPrettyName>Synthetic RF 24-70mm F2.8 (project-made)</stCamera:LensPrettyName>
+      <stCamera:CameraPrettyName>Canon EOS R7</stCamera:CameraPrettyName>
+      <stCamera:ImageWidth>6960</stCamera:ImageWidth>
+      <stCamera:ImageLength>4640</stCamera:ImageLength>
+      <stCamera:FocalLength>24</stCamera:FocalLength>
+      <stCamera:ApertureValue>2.970854</stCamera:ApertureValue>
+      <stCamera:CameraRawProfile>True</stCamera:CameraRawProfile>
+      <stCamera:FocusDistance>20</stCamera:FocusDistance>
+      <stCamera:SensorFormatFactor>1.613</stCamera:SensorFormatFactor>
+      <stCamera:PerspectiveModel rdf:parseType="Resource">
+       <stCamera:Version>2</stCamera:Version>
+       <stCamera:FocalLengthX>1.076233</stCamera:FocalLengthX>
+       <stCamera:FocalLengthY>1.076233</stCamera:FocalLengthY>
+       <stCamera:ImageXCenter>0.4994</stCamera:ImageXCenter>
+       <stCamera:ImageYCenter>0.5021</stCamera:ImageYCenter>
+       <stCamera:RadialDistortParam1>-0.090909</stCamera:RadialDistortParam1>
+       <stCamera:RadialDistortParam2>0.05</stCamera:RadialDistortParam2>
+       <stCamera:RadialDistortParam3>-0.01</stCamera:RadialDistortParam3>
+       <stCamera:TangentialDistortParam1>0.0003</stCamera:TangentialDistortParam1>
+       <stCamera:TangentialDistortParam2>-0.0002</stCamera:TangentialDistortParam2>
+       <stCamera:VignetteModel rdf:parseType="Resource">
+        <stCamera:FocalLengthX>1.076233</stCamera:FocalLengthX>
+        <stCamera:FocalLengthY>1.076233</stCamera:FocalLengthY>
+        <stCamera:ImageXCenter>0.4996</stCamera:ImageXCenter>
+        <stCamera:ImageYCenter>0.5017</stCamera:ImageYCenter>
+        <stCamera:VignetteModelParam1>-0.743498</stCamera:VignetteModelParam1>
+        <stCamera:VignetteModelParam2>0.210874</stCamera:VignetteModelParam2>
+        <stCamera:VignetteModelParam3>-0.042175</stCamera:VignetteModelParam3>
+       </stCamera:VignetteModel>
+      </stCamera:PerspectiveModel>
+     </rdf:li>
+     <rdf:li rdf:parseType="Resource">
+      <stCamera:Make>Canon</stCamera:Make>
+      <stCamera:Model>Canon EOS R7</stCamera:Model>
+      <stCamera:Lens>Synthetic RF 24-70mm</stCamera:Lens>
+      <stCamera:LensPrettyName>Synthetic RF 24-70mm F2.8 (project-made)</stCamera:LensPrettyName>
+      <stCamera:CameraPrettyName>Canon EOS R7</stCamera:CameraPrettyName>
+      <stCamera:ImageWidth>6960</stCamera:ImageWidth>
+      <stCamera:ImageLength>4640</stCamera:ImageLength>
+      <stCamera:FocalLength>24</stCamera:FocalLength>
+      <stCamera:ApertureValue>4</stCamera:ApertureValue>
+      <stCamera:CameraRawProfile>True</stCamera:CameraRawProfile>
+      <stCamera:FocusDistance>20</stCamera:FocusDistance>
+      <stCamera:SensorFormatFactor>1.613</stCamera:SensorFormatFactor>
+      <stCamera:PerspectiveModel rdf:parseType="Resource">
+       <stCamera:Version>2</stCamera:Version>
+       <stCamera:FocalLengthX>1.076233</stCamera:FocalLengthX>
+       <stCamera:FocalLengthY>1.076233</stCamera:FocalLengthY>
+       <stCamera:ImageXCenter>0.4994</stCamera:ImageXCenter>
+       <stCamera:ImageYCenter>0.5021</stCamera:ImageYCenter>
+       <stCamera:RadialDistortParam1>-0.0906</stCamera:RadialDistortParam1>
+       <stCamera:RadialDistortParam2>0.05</stCamera:RadialDistortParam2>
+       <stCamera:RadialDistortParam3>-0.01</stCamera:RadialDistortParam3>
+       <stCamera:TangentialDistortParam1>0.0003</stCamera:TangentialDistortParam1>
+       <stCamera:TangentialDistortParam2>-0.0002</stCamera:TangentialDistortParam2>
+       <stCamera:VignetteModel rdf:parseType="Resource">
+        <stCamera:FocalLengthX>1.076233</stCamera:FocalLengthX>
+        <stCamera:FocalLengthY>1.076233</stCamera:FocalLengthY>
+        <stCamera:ImageXCenter>0.4996</stCamera:ImageXCenter>
+        <stCamera:ImageYCenter>0.5017</stCamera:ImageYCenter>
+        <stCamera:VignetteModelParam1>-0.62</stCamera:VignetteModelParam1>
+        <stCamera:VignetteModelParam2>0.18</stCamera:VignetteModelParam2>
+        <stCamera:VignetteModelParam3>-0.036</stCamera:VignetteModelParam3>
+       </stCamera:VignetteModel>
+      </stCamera:PerspectiveModel>
+     </rdf:li>
+     <rdf:li rdf:parseType="Resource">
+      <stCamera:Make>Canon</stCamera:Make>
+      <stCamera:Model>Canon EOS R7</stCamera:Model>
+      <stCamera:Lens>Synthetic RF 24-70mm</stCamera:Lens>
+      <stCamera:LensPrettyName>Synthetic RF 24-70mm F2.8 (project-made)</stCamera:LensPrettyName>
+      <stCamera:CameraPrettyName>Canon EOS R7</stCamera:CameraPrettyName>
+      <stCamera:ImageWidth>6960</stCamera:ImageWidth>
+      <stCamera:ImageLength>4640</stCamera:ImageLength>
+      <stCamera:FocalLength>24</stCamera:FocalLength>
+      <stCamera:ApertureValue>6</stCamera:ApertureValue>
+      <stCamera:CameraRawProfile>True</stCamera:CameraRawProfile>
+      <stCamera:FocusDistance>20</stCamera:FocusDistance>
+      <stCamera:SensorFormatFactor>1.613</stCamera:SensorFormatFactor>
+      <stCamera:PerspectiveModel rdf:parseType="Resource">
+       <stCamera:Version>2</stCamera:Version>
+       <stCamera:FocalLengthX>1.076233</stCamera:FocalLengthX>
+       <stCamera:FocalLengthY>1.076233</stCamera:FocalLengthY>
+       <stCamera:ImageXCenter>0.4994</stCamera:ImageXCenter>
+       <stCamera:ImageYCenter>0.5021</stCamera:ImageYCenter>
+       <stCamera:RadialDistortParam1>-0.09</stCamera:RadialDistortParam1>
+       <stCamera:RadialDistortParam2>0.05</stCamera:RadialDistortParam2>
+       <stCamera:RadialDistortParam3>-0.01</stCamera:RadialDistortParam3>
+       <stCamera:TangentialDistortParam1>0.0003</stCamera:TangentialDistortParam1>
+       <stCamera:TangentialDistortParam2>-0.0002</stCamera:TangentialDistortParam2>
+       <stCamera:VignetteModel rdf:parseType="Resource">
+        <stCamera:FocalLengthX>1.076233</stCamera:FocalLengthX>
+        <stCamera:FocalLengthY>1.076233</stCamera:FocalLengthY>
+        <stCamera:ImageXCenter>0.4996</stCamera:ImageXCenter>
+        <stCamera:ImageYCenter>0.5017</stCamera:ImageYCenter>
+        <stCamera:VignetteModelParam1>-0.38</stCamera:VignetteModelParam1>
+        <stCamera:VignetteModelParam2>0.12</stCamera:VignetteModelParam2>
+        <stCamera:VignetteModelParam3>-0.024</stCamera:VignetteModelParam3>
+       </stCamera:VignetteModel>
+      </stCamera:PerspectiveModel>
+     </rdf:li>
+     <rdf:li rdf:parseType="Resource">
+      <stCamera:Make>Canon</stCamera:Make>
+      <stCamera:Model>Canon EOS R7</stCamera:Model>
+      <stCamera:Lens>Synthetic RF 24-70mm</stCamera:Lens>
+      <stCamera:LensPrettyName>Synthetic RF 24-70mm F2.8 (project-made)</stCamera:LensPrettyName>
+      <stCamera:CameraPrettyName>Canon EOS R7</stCamera:CameraPrettyName>
+      <stCamera:ImageWidth>6960</stCamera:ImageWidth>
+      <stCamera:ImageLength>4640</stCamera:ImageLength>
+      <stCamera:FocalLength>24</stCamera:FocalLength>
+      <stCamera:ApertureValue>2.970854</stCamera:ApertureValue>
+      <stCamera:CameraRawProfile>True</stCamera:CameraRawProfile>
+      <stCamera:FocusDistance>0.8</stCamera:FocusDistance>
+      <stCamera:SensorFormatFactor>1.613</stCamera:SensorFormatFactor>
+      <stCamera:PerspectiveModel rdf:parseType="Resource">
+       <stCamera:Version>2</stCamera:Version>
+       <stCamera:FocalLengthX>1.086996</stCamera:FocalLengthX>
+       <stCamera:FocalLengthY>1.086996</stCamera:FocalLengthY>
+       <stCamera:ImageXCenter>0.4994</stCamera:ImageXCenter>
+       <stCamera:ImageYCenter>0.5021</stCamera:ImageYCenter>
+       <stCamera:RadialDistortParam1>-0.086909</stCamera:RadialDistortParam1>
+       <stCamera:RadialDistortParam2>0.05</stCamera:RadialDistortParam2>
+       <stCamera:RadialDistortParam3>-0.01</stCamera:RadialDistortParam3>
+       <stCamera:TangentialDistortParam1>0.0003</stCamera:TangentialDistortParam1>
+       <stCamera:TangentialDistortParam2>-0.0002</stCamera:TangentialDistortParam2>
+       <stCamera:VignetteModel rdf:parseType="Resource">
+        <stCamera:FocalLengthX>1.086996</stCamera:FocalLengthX>
+        <stCamera:FocalLengthY>1.086996</stCamera:FocalLengthY>
+        <stCamera:ImageXCenter>0.4996</stCamera:ImageXCenter>
+        <stCamera:ImageYCenter>0.5017</stCamera:ImageYCenter>
+        <stCamera:VignetteModelParam1>-0.780672</stCamera:VignetteModelParam1>
+        <stCamera:VignetteModelParam2>0.221418</stCamera:VignetteModelParam2>
+        <stCamera:VignetteModelParam3>-0.044284</stCamera:VignetteModelParam3>
+       </stCamera:VignetteModel>
+      </stCamera:PerspectiveModel>
+     </rdf:li>
+     <rdf:li rdf:parseType="Resource">
+      <stCamera:Make>Canon</stCamera:Make>
+      <stCamera:Model>Canon EOS R7</stCamera:Model>
+      <stCamera:Lens>Synthetic RF 24-70mm</stCamera:Lens>
+      <stCamera:LensPrettyName>Synthetic RF 24-70mm F2.8 (project-made)</stCamera:LensPrettyName>
+      <stCamera:CameraPrettyName>Canon EOS R7</stCamera:CameraPrettyName>
+      <stCamera:ImageWidth>6960</stCamera:ImageWidth>
+      <stCamera:ImageLength>4640</stCamera:ImageLength>
+      <stCamera:FocalLength>24</stCamera:FocalLength>
+      <stCamera:ApertureValue>4</stCamera:ApertureValue>
+      <stCamera:CameraRawProfile>True</stCamera:CameraRawProfile>
+      <stCamera:FocusDistance>0.8</stCamera:FocusDistance>
+      <stCamera:SensorFormatFactor>1.613</stCamera:SensorFormatFactor>
+      <stCamera:PerspectiveModel rdf:parseType="Resource">
+       <stCamera:Version>2</stCamera:Version>
+       <stCamera:FocalLengthX>1.086996</stCamera:FocalLengthX>
+       <stCamera:FocalLengthY>1.086996</stCamera:FocalLengthY>
+       <stCamera:ImageXCenter>0.4994</stCamera:ImageXCenter>
+       <stCamera:ImageYCenter>0.5021</stCamera:ImageYCenter>
+       <stCamera:RadialDistortParam1>-0.0866</stCamera:RadialDistortParam1>
+       <stCamera:RadialDistortParam2>0.05</stCamera:RadialDistortParam2>
+       <stCamera:RadialDistortParam3>-0.01</stCamera:RadialDistortParam3>
+       <stCamera:TangentialDistortParam1>0.0003</stCamera:TangentialDistortParam1>
+       <stCamera:TangentialDistortParam2>-0.0002</stCamera:TangentialDistortParam2>
+       <stCamera:VignetteModel rdf:parseType="Resource">
+        <stCamera:FocalLengthX>1.086996</stCamera:FocalLengthX>
+        <stCamera:FocalLengthY>1.086996</stCamera:FocalLengthY>
+        <stCamera:ImageXCenter>0.4996</stCamera:ImageXCenter>
+        <stCamera:ImageYCenter>0.5017</stCamera:ImageYCenter>
+        <stCamera:VignetteModelParam1>-0.651</stCamera:VignetteModelParam1>
+        <stCamera:VignetteModelParam2>0.189</stCamera:VignetteModelParam2>
+        <stCamera:VignetteModelParam3>-0.0378</stCamera:VignetteModelParam3>
+       </stCamera:VignetteModel>
+      </stCamera:PerspectiveModel>
+     </rdf:li>
+     <rdf:li rdf:parseType="Resource">
+      <stCamera:Make>Canon</stCamera:Make>
+      <stCamera:Model>Canon EOS R7</stCamera:Model>
+      <stCamera:Lens>Synthetic RF 24-70mm</stCamera:Lens>
+      <stCamera:LensPrettyName>Synthetic RF 24-70mm F2.8 (project-made)</stCamera:LensPrettyName>
+      <stCamera:CameraPrettyName>Canon EOS R7</stCamera:CameraPrettyName>
+      <stCamera:ImageWidth>6960</stCamera:ImageWidth>
+      <stCamera:ImageLength>4640</stCamera:ImageLength>
+      <stCamera:FocalLength>24</stCamera:FocalLength>
+      <stCamera:ApertureValue>6</stCamera:ApertureValue>
+      <stCamera:CameraRawProfile>True</stCamera:CameraRawProfile>
+      <stCamera:FocusDistance>0.8</stCamera:FocusDistance>
+      <stCamera:SensorFormatFactor>1.613</stCamera:SensorFormatFactor>
+      <stCamera:PerspectiveModel rdf:parseType="Resource">
+       <stCamera:Version>2</stCamera:Version>
+       <stCamera:FocalLengthX>1.086996</stCamera:FocalLengthX>
+       <stCamera:FocalLengthY>1.086996</stCamera:FocalLengthY>
+       <stCamera:ImageXCenter>0.4994</stCamera:ImageXCenter>
+       <stCamera:ImageYCenter>0.5021</stCamera:ImageYCenter>
+       <stCamera:RadialDistortParam1>-0.086</stCamera:RadialDistortParam1>
+       <stCamera:RadialDistortParam2>0.05</stCamera:RadialDistortParam2>
+       <stCamera:RadialDistortParam3>-0.01</stCamera:RadialDistortParam3>
+       <stCamera:TangentialDistortParam1>0.0003</stCamera:TangentialDistortParam1>
+       <stCamera:TangentialDistortParam2>-0.0002</stCamera:TangentialDistortParam2>
+       <stCamera:VignetteModel rdf:parseType="Resource">
+        <stCamera:FocalLengthX>1.086996</stCamera:FocalLengthX>
+        <stCamera:FocalLengthY>1.086996</stCamera:FocalLengthY>
+        <stCamera:ImageXCenter>0.4996</stCamera:ImageXCenter>
+        <stCamera:ImageYCenter>0.5017</stCamera:ImageYCenter>
+        <stCamera:VignetteModelParam1>-0.399</stCamera:VignetteModelParam1>
+        <stCamera:VignetteModelParam2>0.126</stCamera:VignetteModelParam2>
+        <stCamera:VignetteModelParam3>-0.0252</stCamera:VignetteModelParam3>
+       </stCamera:VignetteModel>
+      </stCamera:PerspectiveModel>
+     </rdf:li>
+     <rdf:li rdf:parseType="Resource">
+      <stCamera:Make>Canon</stCamera:Make>
+      <stCamera:Model>Canon EOS R7</stCamera:Model>
+      <stCamera:Lens>Synthetic RF 24-70mm</stCamera:Lens>
+      <stCamera:LensPrettyName>Synthetic RF 24-70mm F2.8 (project-made)</stCamera:LensPrettyName>
+      <stCamera:CameraPrettyName>Canon EOS R7</stCamera:CameraPrettyName>
+      <stCamera:ImageWidth>6960</stCamera:ImageWidth>
+      <stCamera:ImageLength>4640</stCamera:ImageLength>
+      <stCamera:FocalLength>35</stCamera:FocalLength>
+      <stCamera:ApertureValue>2.970854</stCamera:ApertureValue>
+      <stCamera:CameraRawProfile>True</stCamera:CameraRawProfile>
+      <stCamera:FocusDistance>20</stCamera:FocusDistance>
+      <stCamera:SensorFormatFactor>1.613</stCamera:SensorFormatFactor>
+      <stCamera:PerspectiveModel rdf:parseType="Resource">
+       <stCamera:Version>2</stCamera:Version>
+       <stCamera:FocalLengthX>1.569507</stCamera:FocalLengthX>
+       <stCamera:FocalLengthY>1.569507</stCamera:FocalLengthY>
+       <stCamera:ImageXCenter>0.4994</stCamera:ImageXCenter>
+       <stCamera:ImageYCenter>0.5021</stCamera:ImageYCenter>
+       <stCamera:RadialDistortParam1>-0.064604</stCamera:RadialDistortParam1>
+       <stCamera:RadialDistortParam2>0.040435</stCamera:RadialDistortParam2>
+       <stCamera:RadialDistortParam3>-0.008804</stCamera:RadialDistortParam3>
+       <stCamera:TangentialDistortParam1>0.000252</stCamera:TangentialDistortParam1>
+       <stCamera:TangentialDistortParam2>-0.000176</stCamera:TangentialDistortParam2>
+       <stCamera:VignetteModel rdf:parseType="Resource">
+        <stCamera:FocalLengthX>1.569507</stCamera:FocalLengthX>
+        <stCamera:FocalLengthY>1.569507</stCamera:FocalLengthY>
+        <stCamera:ImageXCenter>0.4996</stCamera:ImageXCenter>
+        <stCamera:ImageYCenter>0.5017</stCamera:ImageYCenter>
+        <stCamera:VignetteModelParam1>-0.68127</stCamera:VignetteModelParam1>
+        <stCamera:VignetteModelParam2>0.210874</stCamera:VignetteModelParam2>
+        <stCamera:VignetteModelParam3>-0.042175</stCamera:VignetteModelParam3>
+       </stCamera:VignetteModel>
+      </stCamera:PerspectiveModel>
+     </rdf:li>
+     <rdf:li rdf:parseType="Resource">
+      <stCamera:Make>Canon</stCamera:Make>
+      <stCamera:Model>Canon EOS R7</stCamera:Model>
+      <stCamera:Lens>Synthetic RF 24-70mm</stCamera:Lens>
+      <stCamera:LensPrettyName>Synthetic RF 24-70mm F2.8 (project-made)</stCamera:LensPrettyName>
+      <stCamera:CameraPrettyName>Canon EOS R7</stCamera:CameraPrettyName>
+      <stCamera:ImageWidth>6960</stCamera:ImageWidth>
+      <stCamera:ImageLength>4640</stCamera:ImageLength>
+      <stCamera:FocalLength>35</stCamera:FocalLength>
+      <stCamera:ApertureValue>4</stCamera:ApertureValue>
+      <stCamera:CameraRawProfile>True</stCamera:CameraRawProfile>
+      <stCamera:FocusDistance>20</stCamera:FocusDistance>
+      <stCamera:SensorFormatFactor>1.613</stCamera:SensorFormatFactor>
+      <stCamera:PerspectiveModel rdf:parseType="Resource">
+       <stCamera:Version>2</stCamera:Version>
+       <stCamera:FocalLengthX>1.569507</stCamera:FocalLengthX>
+       <stCamera:FocalLengthY>1.569507</stCamera:FocalLengthY>
+       <stCamera:ImageXCenter>0.4994</stCamera:ImageXCenter>
+       <stCamera:ImageYCenter>0.5021</stCamera:ImageYCenter>
+       <stCamera:RadialDistortParam1>-0.064296</stCamera:RadialDistortParam1>
+       <stCamera:RadialDistortParam2>0.040435</stCamera:RadialDistortParam2>
+       <stCamera:RadialDistortParam3>-0.008804</stCamera:RadialDistortParam3>
+       <stCamera:TangentialDistortParam1>0.000252</stCamera:TangentialDistortParam1>
+       <stCamera:TangentialDistortParam2>-0.000176</stCamera:TangentialDistortParam2>
+       <stCamera:VignetteModel rdf:parseType="Resource">
+        <stCamera:FocalLengthX>1.569507</stCamera:FocalLengthX>
+        <stCamera:FocalLengthY>1.569507</stCamera:FocalLengthY>
+        <stCamera:ImageXCenter>0.4996</stCamera:ImageXCenter>
+        <stCamera:ImageYCenter>0.5017</stCamera:ImageYCenter>
+        <stCamera:VignetteModelParam1>-0.568109</stCamera:VignetteModelParam1>
+        <stCamera:VignetteModelParam2>0.18</stCamera:VignetteModelParam2>
+        <stCamera:VignetteModelParam3>-0.036</stCamera:VignetteModelParam3>
+       </stCamera:VignetteModel>
+      </stCamera:PerspectiveModel>
+     </rdf:li>
+     <rdf:li rdf:parseType="Resource">
+      <stCamera:Make>Canon</stCamera:Make>
+      <stCamera:Model>Canon EOS R7</stCamera:Model>
+      <stCamera:Lens>Synthetic RF 24-70mm</stCamera:Lens>
+      <stCamera:LensPrettyName>Synthetic RF 24-70mm F2.8 (project-made)</stCamera:LensPrettyName>
+      <stCamera:CameraPrettyName>Canon EOS R7</stCamera:CameraPrettyName>
+      <stCamera:ImageWidth>6960</stCamera:ImageWidth>
+      <stCamera:ImageLength>4640</stCamera:ImageLength>
+      <stCamera:FocalLength>35</stCamera:FocalLength>
+      <stCamera:ApertureValue>6</stCamera:ApertureValue>
+      <stCamera:CameraRawProfile>True</stCamera:CameraRawProfile>
+      <stCamera:FocusDistance>20</stCamera:FocusDistance>
+      <stCamera:SensorFormatFactor>1.613</stCamera:SensorFormatFactor>
+      <stCamera:PerspectiveModel rdf:parseType="Resource">
+       <stCamera:Version>2</stCamera:Version>
+       <stCamera:FocalLengthX>1.569507</stCamera:FocalLengthX>
+       <stCamera:FocalLengthY>1.569507</stCamera:FocalLengthY>
+       <stCamera:ImageXCenter>0.4994</stCamera:ImageXCenter>
+       <stCamera:ImageYCenter>0.5021</stCamera:ImageYCenter>
+       <stCamera:RadialDistortParam1>-0.063696</stCamera:RadialDistortParam1>
+       <stCamera:RadialDistortParam2>0.040435</stCamera:RadialDistortParam2>
+       <stCamera:RadialDistortParam3>-0.008804</stCamera:RadialDistortParam3>
+       <stCamera:TangentialDistortParam1>0.000252</stCamera:TangentialDistortParam1>
+       <stCamera:TangentialDistortParam2>-0.000176</stCamera:TangentialDistortParam2>
+       <stCamera:VignetteModel rdf:parseType="Resource">
+        <stCamera:FocalLengthX>1.569507</stCamera:FocalLengthX>
+        <stCamera:FocalLengthY>1.569507</stCamera:FocalLengthY>
+        <stCamera:ImageXCenter>0.4996</stCamera:ImageXCenter>
+        <stCamera:ImageYCenter>0.5017</stCamera:ImageYCenter>
+        <stCamera:VignetteModelParam1>-0.348196</stCamera:VignetteModelParam1>
+        <stCamera:VignetteModelParam2>0.12</stCamera:VignetteModelParam2>
+        <stCamera:VignetteModelParam3>-0.024</stCamera:VignetteModelParam3>
+       </stCamera:VignetteModel>
+      </stCamera:PerspectiveModel>
+     </rdf:li>
+     <rdf:li rdf:parseType="Resource">
+      <stCamera:Make>Canon</stCamera:Make>
+      <stCamera:Model>Canon EOS R7</stCamera:Model>
+      <stCamera:Lens>Synthetic RF 24-70mm</stCamera:Lens>
+      <stCamera:LensPrettyName>Synthetic RF 24-70mm F2.8 (project-made)</stCamera:LensPrettyName>
+      <stCamera:CameraPrettyName>Canon EOS R7</stCamera:CameraPrettyName>
+      <stCamera:ImageWidth>6960</stCamera:ImageWidth>
+      <stCamera:ImageLength>4640</stCamera:ImageLength>
+      <stCamera:FocalLength>35</stCamera:FocalLength>
+      <stCamera:ApertureValue>2.970854</stCamera:ApertureValue>
+      <stCamera:CameraRawProfile>True</stCamera:CameraRawProfile>
+      <stCamera:FocusDistance>0.8</stCamera:FocusDistance>
+      <stCamera:SensorFormatFactor>1.613</stCamera:SensorFormatFactor>
+      <stCamera:PerspectiveModel rdf:parseType="Resource">
+       <stCamera:Version>2</stCamera:Version>
+       <stCamera:FocalLengthX>1.585202</stCamera:FocalLengthX>
+       <stCamera:FocalLengthY>1.585202</stCamera:FocalLengthY>
+       <stCamera:ImageXCenter>0.4994</stCamera:ImageXCenter>
+       <stCamera:ImageYCenter>0.5021</stCamera:ImageYCenter>
+       <stCamera:RadialDistortParam1>-0.060604</stCamera:RadialDistortParam1>
+       <stCamera:RadialDistortParam2>0.040435</stCamera:RadialDistortParam2>
+       <stCamera:RadialDistortParam3>-0.008804</stCamera:RadialDistortParam3>
+       <stCamera:TangentialDistortParam1>0.000252</stCamera:TangentialDistortParam1>
+       <stCamera:TangentialDistortParam2>-0.000176</stCamera:TangentialDistortParam2>
+       <stCamera:VignetteModel rdf:parseType="Resource">
+        <stCamera:FocalLengthX>1.585202</stCamera:FocalLengthX>
+        <stCamera:FocalLengthY>1.585202</stCamera:FocalLengthY>
+        <stCamera:ImageXCenter>0.4996</stCamera:ImageXCenter>
+        <stCamera:ImageYCenter>0.5017</stCamera:ImageYCenter>
+        <stCamera:VignetteModelParam1>-0.715334</stCamera:VignetteModelParam1>
+        <stCamera:VignetteModelParam2>0.221418</stCamera:VignetteModelParam2>
+        <stCamera:VignetteModelParam3>-0.044284</stCamera:VignetteModelParam3>
+       </stCamera:VignetteModel>
+      </stCamera:PerspectiveModel>
+     </rdf:li>
+     <rdf:li rdf:parseType="Resource">
+      <stCamera:Make>Canon</stCamera:Make>
+      <stCamera:Model>Canon EOS R7</stCamera:Model>
+      <stCamera:Lens>Synthetic RF 24-70mm</stCamera:Lens>
+      <stCamera:LensPrettyName>Synthetic RF 24-70mm F2.8 (project-made)</stCamera:LensPrettyName>
+      <stCamera:CameraPrettyName>Canon EOS R7</stCamera:CameraPrettyName>
+      <stCamera:ImageWidth>6960</stCamera:ImageWidth>
+      <stCamera:ImageLength>4640</stCamera:ImageLength>
+      <stCamera:FocalLength>35</stCamera:FocalLength>
+      <stCamera:ApertureValue>4</stCamera:ApertureValue>
+      <stCamera:CameraRawProfile>True</stCamera:CameraRawProfile>
+      <stCamera:FocusDistance>0.8</stCamera:FocusDistance>
+      <stCamera:SensorFormatFactor>1.613</stCamera:SensorFormatFactor>
+      <stCamera:PerspectiveModel rdf:parseType="Resource">
+       <stCamera:Version>2</stCamera:Version>
+       <stCamera:FocalLengthX>1.585202</stCamera:FocalLengthX>
+       <stCamera:FocalLengthY>1.585202</stCamera:FocalLengthY>
+       <stCamera:ImageXCenter>0.4994</stCamera:ImageXCenter>
+       <stCamera:ImageYCenter>0.5021</stCamera:ImageYCenter>
+       <stCamera:RadialDistortParam1>-0.060296</stCamera:RadialDistortParam1>
+       <stCamera:RadialDistortParam2>0.040435</stCamera:RadialDistortParam2>
+       <stCamera:RadialDistortParam3>-0.008804</stCamera:RadialDistortParam3>
+       <stCamera:TangentialDistortParam1>0.000252</stCamera:TangentialDistortParam1>
+       <stCamera:TangentialDistortParam2>-0.000176</stCamera:TangentialDistortParam2>
+       <stCamera:VignetteModel rdf:parseType="Resource">
+        <stCamera:FocalLengthX>1.585202</stCamera:FocalLengthX>
+        <stCamera:FocalLengthY>1.585202</stCamera:FocalLengthY>
+        <stCamera:ImageXCenter>0.4996</stCamera:ImageXCenter>
+        <stCamera:ImageYCenter>0.5017</stCamera:ImageYCenter>
+        <stCamera:VignetteModelParam1>-0.596514</stCamera:VignetteModelParam1>
+        <stCamera:VignetteModelParam2>0.189</stCamera:VignetteModelParam2>
+        <stCamera:VignetteModelParam3>-0.0378</stCamera:VignetteModelParam3>
+       </stCamera:VignetteModel>
+      </stCamera:PerspectiveModel>
+     </rdf:li>
+     <rdf:li rdf:parseType="Resource">
+      <stCamera:Make>Canon</stCamera:Make>
+      <stCamera:Model>Canon EOS R7</stCamera:Model>
+      <stCamera:Lens>Synthetic RF 24-70mm</stCamera:Lens>
+      <stCamera:LensPrettyName>Synthetic RF 24-70mm F2.8 (project-made)</stCamera:LensPrettyName>
+      <stCamera:CameraPrettyName>Canon EOS R7</stCamera:CameraPrettyName>
+      <stCamera:ImageWidth>6960</stCamera:ImageWidth>
+      <stCamera:ImageLength>4640</stCamera:ImageLength>
+      <stCamera:FocalLength>35</stCamera:FocalLength>
+      <stCamera:ApertureValue>6</stCamera:ApertureValue>
+      <stCamera:CameraRawProfile>True</stCamera:CameraRawProfile>
+      <stCamera:FocusDistance>0.8</stCamera:FocusDistance>
+      <stCamera:SensorFormatFactor>1.613</stCamera:SensorFormatFactor>
+      <stCamera:PerspectiveModel rdf:parseType="Resource">
+       <stCamera:Version>2</stCamera:Version>
+       <stCamera:FocalLengthX>1.585202</stCamera:FocalLengthX>
+       <stCamera:FocalLengthY>1.585202</stCamera:FocalLengthY>
+       <stCamera:ImageXCenter>0.4994</stCamera:ImageXCenter>
+       <stCamera:ImageYCenter>0.5021</stCamera:ImageYCenter>
+       <stCamera:RadialDistortParam1>-0.059696</stCamera:RadialDistortParam1>
+       <stCamera:RadialDistortParam2>0.040435</stCamera:RadialDistortParam2>
+       <stCamera:RadialDistortParam3>-0.008804</stCamera:RadialDistortParam3>
+       <stCamera:TangentialDistortParam1>0.000252</stCamera:TangentialDistortParam1>
+       <stCamera:TangentialDistortParam2>-0.000176</stCamera:TangentialDistortParam2>
+       <stCamera:VignetteModel rdf:parseType="Resource">
+        <stCamera:FocalLengthX>1.585202</stCamera:FocalLengthX>
+        <stCamera:FocalLengthY>1.585202</stCamera:FocalLengthY>
+        <stCamera:ImageXCenter>0.4996</stCamera:ImageXCenter>
+        <stCamera:ImageYCenter>0.5017</stCamera:ImageYCenter>
+        <stCamera:VignetteModelParam1>-0.365605</stCamera:VignetteModelParam1>
+        <stCamera:VignetteModelParam2>0.126</stCamera:VignetteModelParam2>
+        <stCamera:VignetteModelParam3>-0.0252</stCamera:VignetteModelParam3>
+       </stCamera:VignetteModel>
+      </stCamera:PerspectiveModel>
+     </rdf:li>
+     <rdf:li rdf:parseType="Resource">
+      <stCamera:Make>Canon</stCamera:Make>
+      <stCamera:Model>Canon EOS R7</stCamera:Model>
+      <stCamera:Lens>Synthetic RF 24-70mm</stCamera:Lens>
+      <stCamera:LensPrettyName>Synthetic RF 24-70mm F2.8 (project-made)</stCamera:LensPrettyName>
+      <stCamera:CameraPrettyName>Canon EOS R7</stCamera:CameraPrettyName>
+      <stCamera:ImageWidth>6960</stCamera:ImageWidth>
+      <stCamera:ImageLength>4640</stCamera:ImageLength>
+      <stCamera:FocalLength>50</stCamera:FocalLength>
+      <stCamera:ApertureValue>2.970854</stCamera:ApertureValue>
+      <stCamera:CameraRawProfile>True</stCamera:CameraRawProfile>
+      <stCamera:FocusDistance>20</stCamera:FocusDistance>
+      <stCamera:SensorFormatFactor>1.613</stCamera:SensorFormatFactor>
+      <stCamera:PerspectiveModel rdf:parseType="Resource">
+       <stCamera:Version>2</stCamera:Version>
+       <stCamera:FocalLengthX>2.242152</stCamera:FocalLengthX>
+       <stCamera:FocalLengthY>2.242152</stCamera:FocalLengthY>
+       <stCamera:ImageXCenter>0.4994</stCamera:ImageXCenter>
+       <stCamera:ImageYCenter>0.5021</stCamera:ImageYCenter>
+       <stCamera:RadialDistortParam1>-0.028735</stCamera:RadialDistortParam1>
+       <stCamera:RadialDistortParam2>0.027391</stCamera:RadialDistortParam2>
+       <stCamera:RadialDistortParam3>-0.007174</stCamera:RadialDistortParam3>
+       <stCamera:TangentialDistortParam1>0.000187</stCamera:TangentialDistortParam1>
+       <stCamera:TangentialDistortParam2>-0.000143</stCamera:TangentialDistortParam2>
+       <stCamera:VignetteModel rdf:parseType="Resource">
+        <stCamera:FocalLengthX>2.242152</stCamera:FocalLengthX>
+        <stCamera:FocalLengthY>2.242152</stCamera:FocalLengthY>
+        <stCamera:ImageXCenter>0.4996</stCamera:ImageXCenter>
+        <stCamera:ImageYCenter>0.5017</stCamera:ImageYCenter>
+        <stCamera:VignetteModelParam1>-0.596414</stCamera:VignetteModelParam1>
+        <stCamera:VignetteModelParam2>0.210874</stCamera:VignetteModelParam2>
+        <stCamera:VignetteModelParam3>-0.042175</stCamera:VignetteModelParam3>
+       </stCamera:VignetteModel>
+      </stCamera:PerspectiveModel>
+     </rdf:li>
+     <rdf:li rdf:parseType="Resource">
+      <stCamera:Make>Canon</stCamera:Make>
+      <stCamera:Model>Canon EOS R7</stCamera:Model>
+      <stCamera:Lens>Synthetic RF 24-70mm</stCamera:Lens>
+      <stCamera:LensPrettyName>Synthetic RF 24-70mm F2.8 (project-made)</stCamera:LensPrettyName>
+      <stCamera:CameraPrettyName>Canon EOS R7</stCamera:CameraPrettyName>
+      <stCamera:ImageWidth>6960</stCamera:ImageWidth>
+      <stCamera:ImageLength>4640</stCamera:ImageLength>
+      <stCamera:FocalLength>50</stCamera:FocalLength>
+      <stCamera:ApertureValue>4</stCamera:ApertureValue>
+      <stCamera:CameraRawProfile>True</stCamera:CameraRawProfile>
+      <stCamera:FocusDistance>20</stCamera:FocusDistance>
+      <stCamera:SensorFormatFactor>1.613</stCamera:SensorFormatFactor>
+      <stCamera:PerspectiveModel rdf:parseType="Resource">
+       <stCamera:Version>2</stCamera:Version>
+       <stCamera:FocalLengthX>2.242152</stCamera:FocalLengthX>
+       <stCamera:FocalLengthY>2.242152</stCamera:FocalLengthY>
+       <stCamera:ImageXCenter>0.4994</stCamera:ImageXCenter>
+       <stCamera:ImageYCenter>0.5021</stCamera:ImageYCenter>
+       <stCamera:RadialDistortParam1>-0.028426</stCamera:RadialDistortParam1>
+       <stCamera:RadialDistortParam2>0.027391</stCamera:RadialDistortParam2>
+       <stCamera:RadialDistortParam3>-0.007174</stCamera:RadialDistortParam3>
+       <stCamera:TangentialDistortParam1>0.000187</stCamera:TangentialDistortParam1>
+       <stCamera:TangentialDistortParam2>-0.000143</stCamera:TangentialDistortParam2>
+       <stCamera:VignetteModel rdf:parseType="Resource">
+        <stCamera:FocalLengthX>2.242152</stCamera:FocalLengthX>
+        <stCamera:FocalLengthY>2.242152</stCamera:FocalLengthY>
+        <stCamera:ImageXCenter>0.4996</stCamera:ImageXCenter>
+        <stCamera:ImageYCenter>0.5017</stCamera:ImageYCenter>
+        <stCamera:VignetteModelParam1>-0.497348</stCamera:VignetteModelParam1>
+        <stCamera:VignetteModelParam2>0.18</stCamera:VignetteModelParam2>
+        <stCamera:VignetteModelParam3>-0.036</stCamera:VignetteModelParam3>
+       </stCamera:VignetteModel>
+      </stCamera:PerspectiveModel>
+     </rdf:li>
+     <rdf:li rdf:parseType="Resource">
+      <stCamera:Make>Canon</stCamera:Make>
+      <stCamera:Model>Canon EOS R7</stCamera:Model>
+      <stCamera:Lens>Synthetic RF 24-70mm</stCamera:Lens>
+      <stCamera:LensPrettyName>Synthetic RF 24-70mm F2.8 (project-made)</stCamera:LensPrettyName>
+      <stCamera:CameraPrettyName>Canon EOS R7</stCamera:CameraPrettyName>
+      <stCamera:ImageWidth>6960</stCamera:ImageWidth>
+      <stCamera:ImageLength>4640</stCamera:ImageLength>
+      <stCamera:FocalLength>50</stCamera:FocalLength>
+      <stCamera:ApertureValue>6</stCamera:ApertureValue>
+      <stCamera:CameraRawProfile>True</stCamera:CameraRawProfile>
+      <stCamera:FocusDistance>20</stCamera:FocusDistance>
+      <stCamera:SensorFormatFactor>1.613</stCamera:SensorFormatFactor>
+      <stCamera:PerspectiveModel rdf:parseType="Resource">
+       <stCamera:Version>2</stCamera:Version>
+       <stCamera:FocalLengthX>2.242152</stCamera:FocalLengthX>
+       <stCamera:FocalLengthY>2.242152</stCamera:FocalLengthY>
+       <stCamera:ImageXCenter>0.4994</stCamera:ImageXCenter>
+       <stCamera:ImageYCenter>0.5021</stCamera:ImageYCenter>
+       <stCamera:RadialDistortParam1>-0.027826</stCamera:RadialDistortParam1>
+       <stCamera:RadialDistortParam2>0.027391</stCamera:RadialDistortParam2>
+       <stCamera:RadialDistortParam3>-0.007174</stCamera:RadialDistortParam3>
+       <stCamera:TangentialDistortParam1>0.000187</stCamera:TangentialDistortParam1>
+       <stCamera:TangentialDistortParam2>-0.000143</stCamera:TangentialDistortParam2>
+       <stCamera:VignetteModel rdf:parseType="Resource">
+        <stCamera:FocalLengthX>2.242152</stCamera:FocalLengthX>
+        <stCamera:FocalLengthY>2.242152</stCamera:FocalLengthY>
+        <stCamera:ImageXCenter>0.4996</stCamera:ImageXCenter>
+        <stCamera:ImageYCenter>0.5017</stCamera:ImageYCenter>
+        <stCamera:VignetteModelParam1>-0.304826</stCamera:VignetteModelParam1>
+        <stCamera:VignetteModelParam2>0.12</stCamera:VignetteModelParam2>
+        <stCamera:VignetteModelParam3>-0.024</stCamera:VignetteModelParam3>
+       </stCamera:VignetteModel>
+      </stCamera:PerspectiveModel>
+     </rdf:li>
+     <rdf:li rdf:parseType="Resource">
+      <stCamera:Make>Canon</stCamera:Make>
+      <stCamera:Model>Canon EOS R7</stCamera:Model>
+      <stCamera:Lens>Synthetic RF 24-70mm</stCamera:Lens>
+      <stCamera:LensPrettyName>Synthetic RF 24-70mm F2.8 (project-made)</stCamera:LensPrettyName>
+      <stCamera:CameraPrettyName>Canon EOS R7</stCamera:CameraPrettyName>
+      <stCamera:ImageWidth>6960</stCamera:ImageWidth>
+      <stCamera:ImageLength>4640</stCamera:ImageLength>
+      <stCamera:FocalLength>50</stCamera:FocalLength>
+      <stCamera:ApertureValue>2.970854</stCamera:ApertureValue>
+      <stCamera:CameraRawProfile>True</stCamera:CameraRawProfile>
+      <stCamera:FocusDistance>0.8</stCamera:FocusDistance>
+      <stCamera:SensorFormatFactor>1.613</stCamera:SensorFormatFactor>
+      <stCamera:PerspectiveModel rdf:parseType="Resource">
+       <stCamera:Version>2</stCamera:Version>
+       <stCamera:FocalLengthX>2.264574</stCamera:FocalLengthX>
+       <stCamera:FocalLengthY>2.264574</stCamera:FocalLengthY>
+       <stCamera:ImageXCenter>0.4994</stCamera:ImageXCenter>
+       <stCamera:ImageYCenter>0.5021</stCamera:ImageYCenter>
+       <stCamera:RadialDistortParam1>-0.024735</stCamera:RadialDistortParam1>
+       <stCamera:RadialDistortParam2>0.027391</stCamera:RadialDistortParam2>
+       <stCamera:RadialDistortParam3>-0.007174</stCamera:RadialDistortParam3>
+       <stCamera:TangentialDistortParam1>0.000187</stCamera:TangentialDistortParam1>
+       <stCamera:TangentialDistortParam2>-0.000143</stCamera:TangentialDistortParam2>
+       <stCamera:VignetteModel rdf:parseType="Resource">
+        <stCamera:FocalLengthX>2.264574</stCamera:FocalLengthX>
+        <stCamera:FocalLengthY>2.264574</stCamera:FocalLengthY>
+        <stCamera:ImageXCenter>0.4996</stCamera:ImageXCenter>
+        <stCamera:ImageYCenter>0.5017</stCamera:ImageYCenter>
+        <stCamera:VignetteModelParam1>-0.626235</stCamera:VignetteModelParam1>
+        <stCamera:VignetteModelParam2>0.221418</stCamera:VignetteModelParam2>
+        <stCamera:VignetteModelParam3>-0.044284</stCamera:VignetteModelParam3>
+       </stCamera:VignetteModel>
+      </stCamera:PerspectiveModel>
+     </rdf:li>
+     <rdf:li rdf:parseType="Resource">
+      <stCamera:Make>Canon</stCamera:Make>
+      <stCamera:Model>Canon EOS R7</stCamera:Model>
+      <stCamera:Lens>Synthetic RF 24-70mm</stCamera:Lens>
+      <stCamera:LensPrettyName>Synthetic RF 24-70mm F2.8 (project-made)</stCamera:LensPrettyName>
+      <stCamera:CameraPrettyName>Canon EOS R7</stCamera:CameraPrettyName>
+      <stCamera:ImageWidth>6960</stCamera:ImageWidth>
+      <stCamera:ImageLength>4640</stCamera:ImageLength>
+      <stCamera:FocalLength>50</stCamera:FocalLength>
+      <stCamera:ApertureValue>4</stCamera:ApertureValue>
+      <stCamera:CameraRawProfile>True</stCamera:CameraRawProfile>
+      <stCamera:FocusDistance>0.8</stCamera:FocusDistance>
+      <stCamera:SensorFormatFactor>1.613</stCamera:SensorFormatFactor>
+      <stCamera:PerspectiveModel rdf:parseType="Resource">
+       <stCamera:Version>2</stCamera:Version>
+       <stCamera:FocalLengthX>2.264574</stCamera:FocalLengthX>
+       <stCamera:FocalLengthY>2.264574</stCamera:FocalLengthY>
+       <stCamera:ImageXCenter>0.4994</stCamera:ImageXCenter>
+       <stCamera:ImageYCenter>0.5021</stCamera:ImageYCenter>
+       <stCamera:RadialDistortParam1>-0.024426</stCamera:RadialDistortParam1>
+       <stCamera:RadialDistortParam2>0.027391</stCamera:RadialDistortParam2>
+       <stCamera:RadialDistortParam3>-0.007174</stCamera:RadialDistortParam3>
+       <stCamera:TangentialDistortParam1>0.000187</stCamera:TangentialDistortParam1>
+       <stCamera:TangentialDistortParam2>-0.000143</stCamera:TangentialDistortParam2>
+       <stCamera:VignetteModel rdf:parseType="Resource">
+        <stCamera:FocalLengthX>2.264574</stCamera:FocalLengthX>
+        <stCamera:FocalLengthY>2.264574</stCamera:FocalLengthY>
+        <stCamera:ImageXCenter>0.4996</stCamera:ImageXCenter>
+        <stCamera:ImageYCenter>0.5017</stCamera:ImageYCenter>
+        <stCamera:VignetteModelParam1>-0.522215</stCamera:VignetteModelParam1>
+        <stCamera:VignetteModelParam2>0.189</stCamera:VignetteModelParam2>
+        <stCamera:VignetteModelParam3>-0.0378</stCamera:VignetteModelParam3>
+       </stCamera:VignetteModel>
+      </stCamera:PerspectiveModel>
+     </rdf:li>
+     <rdf:li rdf:parseType="Resource">
+      <stCamera:Make>Canon</stCamera:Make>
+      <stCamera:Model>Canon EOS R7</stCamera:Model>
+      <stCamera:Lens>Synthetic RF 24-70mm</stCamera:Lens>
+      <stCamera:LensPrettyName>Synthetic RF 24-70mm F2.8 (project-made)</stCamera:LensPrettyName>
+      <stCamera:CameraPrettyName>Canon EOS R7</stCamera:CameraPrettyName>
+      <stCamera:ImageWidth>6960</stCamera:ImageWidth>
+      <stCamera:ImageLength>4640</stCamera:ImageLength>
+      <stCamera:FocalLength>50</stCamera:FocalLength>
+      <stCamera:ApertureValue>6</stCamera:ApertureValue>
+      <stCamera:CameraRawProfile>True</stCamera:CameraRawProfile>
+      <stCamera:FocusDistance>0.8</stCamera:FocusDistance>
+      <stCamera:SensorFormatFactor>1.613</stCamera:SensorFormatFactor>
+      <stCamera:PerspectiveModel rdf:parseType="Resource">
+       <stCamera:Version>2</stCamera:Version>
+       <stCamera:FocalLengthX>2.264574</stCamera:FocalLengthX>
+       <stCamera:FocalLengthY>2.264574</stCamera:FocalLengthY>
+       <stCamera:ImageXCenter>0.4994</stCamera:ImageXCenter>
+       <stCamera:ImageYCenter>0.5021</stCamera:ImageYCenter>
+       <stCamera:RadialDistortParam1>-0.023826</stCamera:RadialDistortParam1>
+       <stCamera:RadialDistortParam2>0.027391</stCamera:RadialDistortParam2>
+       <stCamera:RadialDistortParam3>-0.007174</stCamera:RadialDistortParam3>
+       <stCamera:TangentialDistortParam1>0.000187</stCamera:TangentialDistortParam1>
+       <stCamera:TangentialDistortParam2>-0.000143</stCamera:TangentialDistortParam2>
+       <stCamera:VignetteModel rdf:parseType="Resource">
+        <stCamera:FocalLengthX>2.264574</stCamera:FocalLengthX>
+        <stCamera:FocalLengthY>2.264574</stCamera:FocalLengthY>
+        <stCamera:ImageXCenter>0.4996</stCamera:ImageXCenter>
+        <stCamera:ImageYCenter>0.5017</stCamera:ImageYCenter>
+        <stCamera:VignetteModelParam1>-0.320067</stCamera:VignetteModelParam1>
+        <stCamera:VignetteModelParam2>0.126</stCamera:VignetteModelParam2>
+        <stCamera:VignetteModelParam3>-0.0252</stCamera:VignetteModelParam3>
+       </stCamera:VignetteModel>
+      </stCamera:PerspectiveModel>
+     </rdf:li>
+     <rdf:li rdf:parseType="Resource">
+      <stCamera:Make>Canon</stCamera:Make>
+      <stCamera:Model>Canon EOS R7</stCamera:Model>
+      <stCamera:Lens>Synthetic RF 24-70mm</stCamera:Lens>
+      <stCamera:LensPrettyName>Synthetic RF 24-70mm F2.8 (project-made)</stCamera:LensPrettyName>
+      <stCamera:CameraPrettyName>Canon EOS R7</stCamera:CameraPrettyName>
+      <stCamera:ImageWidth>6960</stCamera:ImageWidth>
+      <stCamera:ImageLength>4640</stCamera:ImageLength>
+      <stCamera:FocalLength>70</stCamera:FocalLength>
+      <stCamera:ApertureValue>2.970854</stCamera:ApertureValue>
+      <stCamera:CameraRawProfile>True</stCamera:CameraRawProfile>
+      <stCamera:FocusDistance>20</stCamera:FocusDistance>
+      <stCamera:SensorFormatFactor>1.613</stCamera:SensorFormatFactor>
+      <stCamera:PerspectiveModel rdf:parseType="Resource">
+       <stCamera:Version>2</stCamera:Version>
+       <stCamera:FocalLengthX>3.139013</stCamera:FocalLengthX>
+       <stCamera:FocalLengthY>3.139013</stCamera:FocalLengthY>
+       <stCamera:ImageXCenter>0.4994</stCamera:ImageXCenter>
+       <stCamera:ImageYCenter>0.5021</stCamera:ImageYCenter>
+       <stCamera:RadialDistortParam1>0.019091</stCamera:RadialDistortParam1>
+       <stCamera:RadialDistortParam2>0.01</stCamera:RadialDistortParam2>
+       <stCamera:RadialDistortParam3>-0.005</stCamera:RadialDistortParam3>
+       <stCamera:TangentialDistortParam1>0.0001</stCamera:TangentialDistortParam1>
+       <stCamera:TangentialDistortParam2>-0.0001</stCamera:TangentialDistortParam2>
+       <stCamera:VignetteModel rdf:parseType="Resource">
+        <stCamera:FocalLengthX>3.139013</stCamera:FocalLengthX>
+        <stCamera:FocalLengthY>3.139013</stCamera:FocalLengthY>
+        <stCamera:ImageXCenter>0.4996</stCamera:ImageXCenter>
+        <stCamera:ImageYCenter>0.5017</stCamera:ImageYCenter>
+        <stCamera:VignetteModelParam1>-0.483273</stCamera:VignetteModelParam1>
+        <stCamera:VignetteModelParam2>0.210874</stCamera:VignetteModelParam2>
+        <stCamera:VignetteModelParam3>-0.042175</stCamera:VignetteModelParam3>
+       </stCamera:VignetteModel>
+      </stCamera:PerspectiveModel>
+     </rdf:li>
+     <rdf:li rdf:parseType="Resource">
+      <stCamera:Make>Canon</stCamera:Make>
+      <stCamera:Model>Canon EOS R7</stCamera:Model>
+      <stCamera:Lens>Synthetic RF 24-70mm</stCamera:Lens>
+      <stCamera:LensPrettyName>Synthetic RF 24-70mm F2.8 (project-made)</stCamera:LensPrettyName>
+      <stCamera:CameraPrettyName>Canon EOS R7</stCamera:CameraPrettyName>
+      <stCamera:ImageWidth>6960</stCamera:ImageWidth>
+      <stCamera:ImageLength>4640</stCamera:ImageLength>
+      <stCamera:FocalLength>70</stCamera:FocalLength>
+      <stCamera:ApertureValue>4</stCamera:ApertureValue>
+      <stCamera:CameraRawProfile>True</stCamera:CameraRawProfile>
+      <stCamera:FocusDistance>20</stCamera:FocusDistance>
+      <stCamera:SensorFormatFactor>1.613</stCamera:SensorFormatFactor>
+      <stCamera:PerspectiveModel rdf:parseType="Resource">
+       <stCamera:Version>2</stCamera:Version>
+       <stCamera:FocalLengthX>3.139013</stCamera:FocalLengthX>
+       <stCamera:FocalLengthY>3.139013</stCamera:FocalLengthY>
+       <stCamera:ImageXCenter>0.4994</stCamera:ImageXCenter>
+       <stCamera:ImageYCenter>0.5021</stCamera:ImageYCenter>
+       <stCamera:RadialDistortParam1>0.0194</stCamera:RadialDistortParam1>
+       <stCamera:RadialDistortParam2>0.01</stCamera:RadialDistortParam2>
+       <stCamera:RadialDistortParam3>-0.005</stCamera:RadialDistortParam3>
+       <stCamera:TangentialDistortParam1>0.0001</stCamera:TangentialDistortParam1>
+       <stCamera:TangentialDistortParam2>-0.0001</stCamera:TangentialDistortParam2>
+       <stCamera:VignetteModel rdf:parseType="Resource">
+        <stCamera:FocalLengthX>3.139013</stCamera:FocalLengthX>
+        <stCamera:FocalLengthY>3.139013</stCamera:FocalLengthY>
+        <stCamera:ImageXCenter>0.4996</stCamera:ImageXCenter>
+        <stCamera:ImageYCenter>0.5017</stCamera:ImageYCenter>
+        <stCamera:VignetteModelParam1>-0.403</stCamera:VignetteModelParam1>
+        <stCamera:VignetteModelParam2>0.18</stCamera:VignetteModelParam2>
+        <stCamera:VignetteModelParam3>-0.036</stCamera:VignetteModelParam3>
+       </stCamera:VignetteModel>
+      </stCamera:PerspectiveModel>
+     </rdf:li>
+     <rdf:li rdf:parseType="Resource">
+      <stCamera:Make>Canon</stCamera:Make>
+      <stCamera:Model>Canon EOS R7</stCamera:Model>
+      <stCamera:Lens>Synthetic RF 24-70mm</stCamera:Lens>
+      <stCamera:LensPrettyName>Synthetic RF 24-70mm F2.8 (project-made)</stCamera:LensPrettyName>
+      <stCamera:CameraPrettyName>Canon EOS R7</stCamera:CameraPrettyName>
+      <stCamera:ImageWidth>6960</stCamera:ImageWidth>
+      <stCamera:ImageLength>4640</stCamera:ImageLength>
+      <stCamera:FocalLength>70</stCamera:FocalLength>
+      <stCamera:ApertureValue>6</stCamera:ApertureValue>
+      <stCamera:CameraRawProfile>True</stCamera:CameraRawProfile>
+      <stCamera:FocusDistance>20</stCamera:FocusDistance>
+      <stCamera:SensorFormatFactor>1.613</stCamera:SensorFormatFactor>
+      <stCamera:PerspectiveModel rdf:parseType="Resource">
+       <stCamera:Version>2</stCamera:Version>
+       <stCamera:FocalLengthX>3.139013</stCamera:FocalLengthX>
+       <stCamera:FocalLengthY>3.139013</stCamera:FocalLengthY>
+       <stCamera:ImageXCenter>0.4994</stCamera:ImageXCenter>
+       <stCamera:ImageYCenter>0.5021</stCamera:ImageYCenter>
+       <stCamera:RadialDistortParam1>0.02</stCamera:RadialDistortParam1>
+       <stCamera:RadialDistortParam2>0.01</stCamera:RadialDistortParam2>
+       <stCamera:RadialDistortParam3>-0.005</stCamera:RadialDistortParam3>
+       <stCamera:TangentialDistortParam1>0.0001</stCamera:TangentialDistortParam1>
+       <stCamera:TangentialDistortParam2>-0.0001</stCamera:TangentialDistortParam2>
+       <stCamera:VignetteModel rdf:parseType="Resource">
+        <stCamera:FocalLengthX>3.139013</stCamera:FocalLengthX>
+        <stCamera:FocalLengthY>3.139013</stCamera:FocalLengthY>
+        <stCamera:ImageXCenter>0.4996</stCamera:ImageXCenter>
+        <stCamera:ImageYCenter>0.5017</stCamera:ImageYCenter>
+        <stCamera:VignetteModelParam1>-0.247</stCamera:VignetteModelParam1>
+        <stCamera:VignetteModelParam2>0.12</stCamera:VignetteModelParam2>
+        <stCamera:VignetteModelParam3>-0.024</stCamera:VignetteModelParam3>
+       </stCamera:VignetteModel>
+      </stCamera:PerspectiveModel>
+     </rdf:li>
+     <rdf:li rdf:parseType="Resource">
+      <stCamera:Make>Canon</stCamera:Make>
+      <stCamera:Model>Canon EOS R7</stCamera:Model>
+      <stCamera:Lens>Synthetic RF 24-70mm</stCamera:Lens>
+      <stCamera:LensPrettyName>Synthetic RF 24-70mm F2.8 (project-made)</stCamera:LensPrettyName>
+      <stCamera:CameraPrettyName>Canon EOS R7</stCamera:CameraPrettyName>
+      <stCamera:ImageWidth>6960</stCamera:ImageWidth>
+      <stCamera:ImageLength>4640</stCamera:ImageLength>
+      <stCamera:FocalLength>70</stCamera:FocalLength>
+      <stCamera:ApertureValue>2.970854</stCamera:ApertureValue>
+      <stCamera:CameraRawProfile>True</stCamera:CameraRawProfile>
+      <stCamera:FocusDistance>0.8</stCamera:FocusDistance>
+      <stCamera:SensorFormatFactor>1.613</stCamera:SensorFormatFactor>
+      <stCamera:PerspectiveModel rdf:parseType="Resource">
+       <stCamera:Version>2</stCamera:Version>
+       <stCamera:FocalLengthX>3.170404</stCamera:FocalLengthX>
+       <stCamera:FocalLengthY>3.170404</stCamera:FocalLengthY>
+       <stCamera:ImageXCenter>0.4994</stCamera:ImageXCenter>
+       <stCamera:ImageYCenter>0.5021</stCamera:ImageYCenter>
+       <stCamera:RadialDistortParam1>0.023091</stCamera:RadialDistortParam1>
+       <stCamera:RadialDistortParam2>0.01</stCamera:RadialDistortParam2>
+       <stCamera:RadialDistortParam3>-0.005</stCamera:RadialDistortParam3>
+       <stCamera:TangentialDistortParam1>0.0001</stCamera:TangentialDistortParam1>
+       <stCamera:TangentialDistortParam2>-0.0001</stCamera:TangentialDistortParam2>
+       <stCamera:VignetteModel rdf:parseType="Resource">
+        <stCamera:FocalLengthX>3.170404</stCamera:FocalLengthX>
+        <stCamera:FocalLengthY>3.170404</stCamera:FocalLengthY>
+        <stCamera:ImageXCenter>0.4996</stCamera:ImageXCenter>
+        <stCamera:ImageYCenter>0.5017</stCamera:ImageYCenter>
+        <stCamera:VignetteModelParam1>-0.507437</stCamera:VignetteModelParam1>
+        <stCamera:VignetteModelParam2>0.221418</stCamera:VignetteModelParam2>
+        <stCamera:VignetteModelParam3>-0.044284</stCamera:VignetteModelParam3>
+       </stCamera:VignetteModel>
+      </stCamera:PerspectiveModel>
+     </rdf:li>
+     <rdf:li rdf:parseType="Resource">
+      <stCamera:Make>Canon</stCamera:Make>
+      <stCamera:Model>Canon EOS R7</stCamera:Model>
+      <stCamera:Lens>Synthetic RF 24-70mm</stCamera:Lens>
+      <stCamera:LensPrettyName>Synthetic RF 24-70mm F2.8 (project-made)</stCamera:LensPrettyName>
+      <stCamera:CameraPrettyName>Canon EOS R7</stCamera:CameraPrettyName>
+      <stCamera:ImageWidth>6960</stCamera:ImageWidth>
+      <stCamera:ImageLength>4640</stCamera:ImageLength>
+      <stCamera:FocalLength>70</stCamera:FocalLength>
+      <stCamera:ApertureValue>4</stCamera:ApertureValue>
+      <stCamera:CameraRawProfile>True</stCamera:CameraRawProfile>
+      <stCamera:FocusDistance>0.8</stCamera:FocusDistance>
+      <stCamera:SensorFormatFactor>1.613</stCamera:SensorFormatFactor>
+      <stCamera:PerspectiveModel rdf:parseType="Resource">
+       <stCamera:Version>2</stCamera:Version>
+       <stCamera:FocalLengthX>3.170404</stCamera:FocalLengthX>
+       <stCamera:FocalLengthY>3.170404</stCamera:FocalLengthY>
+       <stCamera:ImageXCenter>0.4994</stCamera:ImageXCenter>
+       <stCamera:ImageYCenter>0.5021</stCamera:ImageYCenter>
+       <stCamera:RadialDistortParam1>0.0234</stCamera:RadialDistortParam1>
+       <stCamera:RadialDistortParam2>0.01</stCamera:RadialDistortParam2>
+       <stCamera:RadialDistortParam3>-0.005</stCamera:RadialDistortParam3>
+       <stCamera:TangentialDistortParam1>0.0001</stCamera:TangentialDistortParam1>
+       <stCamera:TangentialDistortParam2>-0.0001</stCamera:TangentialDistortParam2>
+       <stCamera:VignetteModel rdf:parseType="Resource">
+        <stCamera:FocalLengthX>3.170404</stCamera:FocalLengthX>
+        <stCamera:FocalLengthY>3.170404</stCamera:FocalLengthY>
+        <stCamera:ImageXCenter>0.4996</stCamera:ImageXCenter>
+        <stCamera:ImageYCenter>0.5017</stCamera:ImageYCenter>
+        <stCamera:VignetteModelParam1>-0.42315</stCamera:VignetteModelParam1>
+        <stCamera:VignetteModelParam2>0.189</stCamera:VignetteModelParam2>
+        <stCamera:VignetteModelParam3>-0.0378</stCamera:VignetteModelParam3>
+       </stCamera:VignetteModel>
+      </stCamera:PerspectiveModel>
+     </rdf:li>
+     <rdf:li rdf:parseType="Resource">
+      <stCamera:Make>Canon</stCamera:Make>
+      <stCamera:Model>Canon EOS R7</stCamera:Model>
+      <stCamera:Lens>Synthetic RF 24-70mm</stCamera:Lens>
+      <stCamera:LensPrettyName>Synthetic RF 24-70mm F2.8 (project-made)</stCamera:LensPrettyName>
+      <stCamera:CameraPrettyName>Canon EOS R7</stCamera:CameraPrettyName>
+      <stCamera:ImageWidth>6960</stCamera:ImageWidth>
+      <stCamera:ImageLength>4640</stCamera:ImageLength>
+      <stCamera:FocalLength>70</stCamera:FocalLength>
+      <stCamera:ApertureValue>6</stCamera:ApertureValue>
+      <stCamera:CameraRawProfile>True</stCamera:CameraRawProfile>
+      <stCamera:FocusDistance>0.8</stCamera:FocusDistance>
+      <stCamera:SensorFormatFactor>1.613</stCamera:SensorFormatFactor>
+      <stCamera:PerspectiveModel rdf:parseType="Resource">
+       <stCamera:Version>2</stCamera:Version>
+       <stCamera:FocalLengthX>3.170404</stCamera:FocalLengthX>
+       <stCamera:FocalLengthY>3.170404</stCamera:FocalLengthY>
+       <stCamera:ImageXCenter>0.4994</stCamera:ImageXCenter>
+       <stCamera:ImageYCenter>0.5021</stCamera:ImageYCenter>
+       <stCamera:RadialDistortParam1>0.024</stCamera:RadialDistortParam1>
+       <stCamera:RadialDistortParam2>0.01</stCamera:RadialDistortParam2>
+       <stCamera:RadialDistortParam3>-0.005</stCamera:RadialDistortParam3>
+       <stCamera:TangentialDistortParam1>0.0001</stCamera:TangentialDistortParam1>
+       <stCamera:TangentialDistortParam2>-0.0001</stCamera:TangentialDistortParam2>
+       <stCamera:VignetteModel rdf:parseType="Resource">
+        <stCamera:FocalLengthX>3.170404</stCamera:FocalLengthX>
+        <stCamera:FocalLengthY>3.170404</stCamera:FocalLengthY>
+        <stCamera:ImageXCenter>0.4996</stCamera:ImageXCenter>
+        <stCamera:ImageYCenter>0.5017</stCamera:ImageYCenter>
+        <stCamera:VignetteModelParam1>-0.25935</stCamera:VignetteModelParam1>
+        <stCamera:VignetteModelParam2>0.126</stCamera:VignetteModelParam2>
+        <stCamera:VignetteModelParam3>-0.0252</stCamera:VignetteModelParam3>
+       </stCamera:VignetteModel>
+      </stCamera:PerspectiveModel>
+     </rdf:li>
+    </rdf:Seq>
+   </photoshop:CameraProfiles>
+  </rdf:Description>
+ </rdf:RDF>
+</x:xmpmeta>

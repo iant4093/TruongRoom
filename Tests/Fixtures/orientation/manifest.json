@@ -1,0 +1,43 @@
+{
+  "files": {
+    "expected.json": {
+      "bytes": 9703,
+      "sha256": "c8bcfdfcf5898b5379017882fc242f65bb57083f00b9573b72cdb29331090f5a"
+    },
+    "orientation-1.dng": {
+      "bytes": 295504,
+      "sha256": "952580cb31f1425fdcfe6b1df27c01f8d620fff5e9f7d5ecb45dc2dbf15edbca"
+    },
+    "orientation-2.dng": {
+      "bytes": 295504,
+      "sha256": "935b3a29edb8b8638ab9391904e0106188fa706be78a75b577e1d1848ed8cefb"
+    },
+    "orientation-3.dng": {
+      "bytes": 295504,
+      "sha256": "b7c4dd8a79f6cca7ee5f8b5e32c47792158eae1d7537b56fe3d76d927f512854"
+    },
+    "orientation-4.dng": {
+      "bytes": 295504,
+      "sha256": "7295d3e749e4b9eae333a606ffb55c8ccc5f80531bf2a9d1761ae48c88ee504a"
+    },
+    "orientation-5.dng": {
+      "bytes": 295504,
+      "sha256": "c3f990a95990ffa5d3b31862b4477249619179c7ea1c6409bddcf41c2254f7df"
+    },
+    "orientation-6.dng": {
+      "bytes": 295504,
+      "sha256": "8f3f647a2fff121aa9a607debfe59633901fd7380b68fdfa77e39b7bea45570a"
+    },
+    "orientation-7.dng": {
+      "bytes": 295504,
+      "sha256": "99ca77b0a15967da14d7e74498f36bbe07d156bc7b6926c0482385a19450fe61"
+    },
+    "orientation-8.dng": {
+      "bytes": 295504,
+      "sha256": "685ab3054a1613f0b0cf0690ad7f80d4c5f884c41649f7e64902669b26a54c34"
+    }
+  },
+  "generator": "make_orientation_dngs.py write",
+  "license": "MIT (project-made; see LICENSE)",
+  "schemaVersion": 1
+}

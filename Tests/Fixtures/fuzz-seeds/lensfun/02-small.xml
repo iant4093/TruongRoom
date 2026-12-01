@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE lensdatabase SYSTEM "lensfun-database.dtd">
+<!-- Synthetic, project-made S17a fuzz seed and test fixture (MIT). All numbers are invented; this is not calibration data. -->
+<lensdatabase version="2">
+    <mount>
+        <name>Testmount Q</name>
+        <compat>Testmount Legacy</compat>
+    </mount>
+    <mount>
+        <name>Testmount Z</name>
+    </mount>
+    <camera>
+        <maker>Testmaker</maker>
+        <model>Testmaker Q1</model>
+        <model lang="en">Q1</model>
+        <mount>Testmount Q</mount>
+        <cropfactor>1.6</cropfactor>
+    </camera>
+    <camera>
+        <maker>Testmaker</maker>
+        <model>Testmaker Z5</model>
+        <mount>Testmount Z</mount>
+        <cropfactor>1.0</cropfactor>
+    </camera>
+    <lens>
+        <maker>Testlens</maker>
+        <model>Testlens 20-60mm F2.8 Q</model>
+        <mount>Testmount Q</mount>
+        <cropfactor>1.6</cropfactor>
+        <aspect-ratio>3:2</aspect-ratio>
+        <calibration>
+            <distortion model="ptlens" focal="20" a="0.012" b="-0.036" c="0.018"/>
+            <distortion model="ptlens" focal="35" a="0.005" b="-0.012" c="0.006"/>
+            <distortion model="ptlens" focal="60" a="0.0" b="0.008" c="-0.003"/>
+            <tca model="poly3" focal="20" vr="1.00025" vb="0.99975" br="-0.00002" bb="0.00003"/>
+            <tca model="poly3" focal="60" vr="1.0001" vb="0.9999"/>
+            <vignetting model="pa" focal="20" aperture="2.8" distance="1000" k1="-0.6" k2="0.12" k3="-0.03"/>
+            <vignetting model="pa" focal="20" aperture="8" distance="1000" k1="-0.25" k2="0.03" k3="0"/>
+            <vignetting model="pa" focal="60" aperture="2.8" distance="1000" k1="-0.35" k2="0.06" k3="-0.01"/>
+        </calibration>
+    </lens>
+    <lens>
+        <maker>Testlens</maker>
+        <model>Testlens 50mm f/1.8</model>
+        <model lang="de">Testlens 50 mm f/1,8</model>
+        <mount>Testmount Legacy</mount>
+        <cropfactor>1.0</cropfactor>
+        <focal value="50"/>
+        <aperture min="1.8" max="22"/>
+        <center x="0.01" y="-0.02"/>
+        <calibration>
+            <distortion model="poly3" focal="50" k1="-0.004"/>
+            <tca model="linear" focal="50" kr="1.0004" kb="0.9996"/>
+        </calibration>
+    </lens>
+    <lens>
+        <maker>Testlens</maker>
+        <model>Testlens 8mm Fish</model>
+        <mount>Testmount Q</mount>
+        <type>equisolid</type>
+        <cropfactor>1.6</cropfactor>
+        <calibration>
+            <distortion model="poly5" focal="8" k1="-0.03" k2="0.004" real-focal="8.2"/>
+        </calibration>
+    </lens>
+    <lens>
+        <maker>Testlens</maker>
+        <model>Testlens 30mm F1.4 DN | Sample 01</model>
+        <mount>Testmount Z</mount>
+        <cropfactor>1.5</cropfactor>
+        <calibration>
+            <distortion model="ptlens" focal="30" a="0.003" b="-0.011" c="0.004"/>
+            <tca model="poly3" focal="30" vr="1.0002" vb="0.9998"/>
+            <vignetting model="pa" focal="30" aperture="1.4" distance="1000" k1="-0.9" k2="0.3" k3="-0.05"/>
+            <vignetting model="pa" focal="30" aperture="4" distance="1000" k1="-0.3" k2="0.05" k3="0"/>
+        </calibration>
+    </lens>
+    <lens>
+        <maker>Testlens</maker>
+        <model>Testlens 85mm F1.8 Z</model>
+        <mount>Testmount Z</mount>
+        <cropfactor>2.0</cropfactor>
+        <calibration>
+            <distortion model="poly3" focal="85" k1="0.002"/>
+        </calibration>
+    </lens>
+</lensdatabase>

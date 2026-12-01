@@ -1,0 +1,63 @@
+# --- OS & Editor ---
+.DS_Store
+._*
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+
+# --- Local Agent Artifacts, Temp Work & Non-CI Scratch ---
+# Keep README.md as the only tracked doc; keep planning/agent/temp files local.
+PLAN.md
+TODO.md
+NOTES.md
+SCRATCH.md
+START_HERE.md
+AGENTS.md
+.claude/
+.scratch/
+scratch/
+tmp/
+temp/
+local-tests/
+non-ci/
+Evidence/
+TestWork/
+ThirdParty/
+*.local.sh
+*.local.py
+*.log
+*.part
+
+# --- Secrets & Signing Keys ---
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.mobileprovision
+
+# --- Swift / Xcode ---
+build/
+.build/
+.swiftpm/
+DerivedData/
+BUILD-PRODUCTS-LOCATION.txt
+/Packages/PhotoCore/Binaries/
+*.xcarchive
+*.ipa
+*.dSYM.zip
+xcuserdata/
+*.xcuserstate
+*.air
+*.metallib
+dist/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/

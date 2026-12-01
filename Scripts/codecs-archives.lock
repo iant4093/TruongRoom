@@ -1,0 +1,10 @@
+# SHA-256 of the pinned source archives (Scripts/build-codecs.sh; document 25; ADR-038).
+# libjxl: the v0.12.0 tag archive, hashed 2026-09-30 by the Q17 lab and again on 2026-10-02.
+# highway, brotli, skcms: UNRECORDED until the first approved fetch (U21-12). That fetch runs
+# `Scripts/build-codecs.sh --record-hashes`, which accepts an archive only when the content digest
+# of its build inputs equals the value pinned in the script, then writes its SHA-256 here.
+# After that a different hash is always refused.
+libjxl 03e9be69a30be4011f559da75328b6d7cea8ad921fabfbd551ce10bf45cdc992
+highway 5124b0501c98d9930dbb065bfa1a5bbbd59ce0f12facb7e1e33aaef01a5f1f1a
+brotli 0afe09a53c8bad9861c8dd1fc1284308d54f19d2979ba3541cfdcc9b05fe360f
+skcms 9bb4b5bba0b7c04f6c2bce9ff713d61e23c9a20c4945161ae16290498ad74627

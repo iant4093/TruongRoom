@@ -1,0 +1,167 @@
+{
+ "bytes": {
+  "embedded-exif-only.jpg": 3164,
+  "embedded-iptc.jpg": 4567,
+  "embedded-none.jpg": 3070,
+  "extended-xmp.jpg": 6077,
+  "multi-app13.jpg": 3398
+ },
+ "files": {
+  "embedded-exif-only.jpg": {
+   "carriers": {
+    "exif": [
+     "creator",
+     "copyright"
+    ],
+    "iim": [],
+    "xmp": []
+   },
+   "declared": {
+    "copyright": "© Fixture Rights",
+    "creator": "Fixture Author"
+   }
+  },
+  "embedded-iptc.jpg": {
+   "carriers": {
+    "exif": [
+     "creator",
+     "copyright"
+    ],
+    "iim": [
+     "caption",
+     "city",
+     "copyright",
+     "country",
+     "creator",
+     "keywords",
+     "state",
+     "sublocation",
+     "title"
+    ],
+    "xmp": [
+     "caption",
+     "city",
+     "copyright",
+     "country",
+     "creator",
+     "keywords",
+     "state",
+     "sublocation",
+     "title"
+    ]
+   },
+   "declared": {
+    "caption": "Embedded caption\nsecond line",
+    "city": "Fixture City",
+    "copyright": "© Fixture Rights",
+    "country": "Fixtureland",
+    "creator": "Fixture Author",
+    "keywords": [
+     "fixture-keyword",
+     "桜"
+    ],
+    "state": "Fixture State",
+    "sublocation": "Fixture Quarter",
+    "title": "Embedded title — 京都"
+   }
+  },
+  "embedded-none.jpg": {
+   "carriers": {
+    "exif": [],
+    "iim": [],
+    "xmp": []
+   },
+   "declared": {}
+  }
+ },
+ "generator": "Tests/Fixtures/export-descriptive/make_descriptive_fixtures.py",
+ "height": 32,
+ "readerFixtures": {
+  "extended-xmp.jpg": {
+   "extendedBytes": 2142,
+   "guid": "D16A81B4E40DDD0A3086FB60C8FBDDCC",
+   "hierarchical": [
+    "Fixture|Group 0|extended-keyword-00-京都",
+    "Fixture|Group 1|extended-keyword-01-京都",
+    "Fixture|Group 2|extended-keyword-02-京都",
+    "Fixture|Group 0|extended-keyword-03-京都",
+    "Fixture|Group 1|extended-keyword-04-京都",
+    "Fixture|Group 2|extended-keyword-05-京都",
+    "Fixture|Group 0|extended-keyword-06-京都",
+    "Fixture|Group 1|extended-keyword-07-京都",
+    "Fixture|Group 2|extended-keyword-08-京都",
+    "Fixture|Group 0|extended-keyword-09-京都",
+    "Fixture|Group 1|extended-keyword-10-京都",
+    "Fixture|Group 2|extended-keyword-11-京都"
+   ],
+   "keywords": [
+    "extended-keyword-00-京都",
+    "extended-keyword-01-京都",
+    "extended-keyword-02-京都",
+    "extended-keyword-03-京都",
+    "extended-keyword-04-京都",
+    "extended-keyword-05-京都",
+    "extended-keyword-06-京都",
+    "extended-keyword-07-京都",
+    "extended-keyword-08-京都",
+    "extended-keyword-09-京都",
+    "extended-keyword-10-京都",
+    "extended-keyword-11-京都",
+    "extended-keyword-12-京都",
+    "extended-keyword-13-京都",
+    "extended-keyword-14-京都",
+    "extended-keyword-15-京都",
+    "extended-keyword-16-京都",
+    "extended-keyword-17-京都",
+    "extended-keyword-18-京都",
+    "extended-keyword-19-京都",
+    "extended-keyword-20-京都",
+    "extended-keyword-21-京都",
+    "extended-keyword-22-京都",
+    "extended-keyword-23-京都"
+   ],
+   "portions": 4,
+   "title": "Extended XMP title"
+  },
+  "multi-app13.jpg": {
+   "keywords": [
+    "split-keyword-00",
+    "split-keyword-01",
+    "split-keyword-02",
+    "split-keyword-03",
+    "split-keyword-04",
+    "split-keyword-05",
+    "split-keyword-06",
+    "split-keyword-07",
+    "split-keyword-08",
+    "split-keyword-09",
+    "split-keyword-10",
+    "split-keyword-11"
+   ],
+   "segments": 2,
+   "title": "Split IIM title"
+  }
+ },
+ "sha256": {
+  "embedded-exif-only.jpg": "53b898174c230a5759dcc15f2bd6b760323a6ce3932e55e37e3601ce15298bb6",
+  "embedded-iptc.jpg": "88dd9fc357d114e8e0bd1ec0978388d677e8babddee01fa23db18f7b3a8f12a4",
+  "embedded-none.jpg": "060ebe969b11d2087fc3da6428cd8aa8ffa1ac52862dee8babede9a542ec09ef",
+  "extended-xmp.jpg": "1550c9c4084aeccf0cbf4347219edbae47b04fe9cb5ffae83b699addfb684e9a",
+  "multi-app13.jpg": "96b5a71c006cd936050a407902cfb1e7c581697179400944dc8daa0a8510e24b"
+ },
+ "values": {
+  "caption": "Embedded caption\nsecond line",
+  "city": "Fixture City",
+  "copyright": "© Fixture Rights",
+  "country": "Fixtureland",
+  "creator": "Fixture Author",
+  "keywords": [
+   "fixture-keyword",
+   "桜"
+  ],
+  "state": "Fixture State",
+  "sublocation": "Fixture Quarter",
+  "title": "Embedded title — 京都"
+ },
+ "width": 64
+}

@@ -1,0 +1,959 @@
+{
+ "asset": "0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0",
+ "flags": [
+  "focusDistanceAssumed",
+  "distortionOutsideCalibratedRange",
+  "chromaticAberrationOutsideCalibratedRange",
+  "vignettingOutsideCalibratedRange",
+  "vignettingNoNearbySample",
+  "noFocalLength",
+  "noAperture",
+  "unsupportedModel",
+  "lcpConventionUnverified",
+  "lcpSensorUnknown",
+  "focalFromProfile"
+ ],
+ "recipes": [
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"lensProfile\",\"params\":{\"enable\":true,\"profile\":{\"calibAspect\":1.5,\"calibCrop\":1.6,\"key\":\"Synthetic|17-40-like ptlens\",\"mountRelation\":\"native\",\"name\":\"17-40-like ptlens\",\"source\":\"lensfun\",\"sourceVersion\":\"0000000000000000000000000000000000000000\"},\"resolved\":{\"center\":[0,0],\"distortion\":{\"model\":\"ptlens\",\"terms\":[-0.003,0.02,-0.001]},\"flags\":[\"focusDistanceAssumed\"],\"imageCrop\":1.613,\"orientation\":1,\"realFocal\":40,\"tca\":null,\"vignetting\":{\"model\":\"pa\",\"terms\":[-0.8,0.3,-0.1]}},\"scales\":{\"distortion\":100,\"tca\":100,\"vignetting\":100},\"selection\":{\"mode\":\"auto\",\"ruleID\":null},\"shot\":{\"apertureSource\":\"exif\",\"distanceM\":null,\"fNumber\":5.6,\"focalMM\":40,\"focalSource\":\"exif\"}},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "exposureHundredths": 0,
+   "kinds": [
+    "lensProfile"
+   ],
+   "lensManual": null,
+   "lensProfile": {
+    "enable": true,
+    "profile": {
+     "calibAspect": 1.5,
+     "calibCrop": 1.6,
+     "key": "Synthetic|17-40-like ptlens",
+     "mountRelation": "native",
+     "name": "17-40-like ptlens",
+     "source": "lensfun",
+     "sourceVersion": "0000000000000000000000000000000000000000"
+    },
+    "resolved": {
+     "center": [
+      0,
+      0
+     ],
+     "distortion": {
+      "model": "ptlens",
+      "terms": [
+       -0.003,
+       0.02,
+       -0.001
+      ]
+     },
+     "flags": [
+      "focusDistanceAssumed"
+     ],
+     "imageCrop": 1.613,
+     "orientation": 1,
+     "realFocal": 40,
+     "tca": null,
+     "vignetting": {
+      "model": "pa",
+      "terms": [
+       -0.8,
+       0.3,
+       -0.1
+      ]
+     }
+    },
+    "scales": {
+     "distortion": 100,
+     "tca": 100,
+     "vignetting": 100
+    },
+    "selection": {
+     "mode": "auto",
+     "ruleID": null
+    },
+    "shot": {
+     "apertureSource": "exif",
+     "distanceM": null,
+     "fNumber": 5.6,
+     "focalMM": 40,
+     "focalSource": "exif"
+    }
+   },
+   "manualRenders": false,
+   "name": "lensfun-ptlens-pa-auto",
+   "note": "an exact native Lensfun match (Auto), ptlens distortion and pa vignetting",
+   "profileOperation": "{\"id\":\"lensProfile\",\"params\":{\"enable\":true,\"profile\":{\"calibAspect\":1.5,\"calibCrop\":1.6,\"key\":\"Synthetic|17-40-like ptlens\",\"mountRelation\":\"native\",\"name\":\"17-40-like ptlens\",\"source\":\"lensfun\",\"sourceVersion\":\"0000000000000000000000000000000000000000\"},\"resolved\":{\"center\":[0,0],\"distortion\":{\"model\":\"ptlens\",\"terms\":[-0.003,0.02,-0.001]},\"flags\":[\"focusDistanceAssumed\"],\"imageCrop\":1.613,\"orientation\":1,\"realFocal\":40,\"tca\":null,\"vignetting\":{\"model\":\"pa\",\"terms\":[-0.8,0.3,-0.1]}},\"scales\":{\"distortion\":100,\"tca\":100,\"vignetting\":100},\"selection\":{\"mode\":\"auto\",\"ruleID\":null},\"shot\":{\"apertureSource\":\"exif\",\"distanceM\":null,\"fNumber\":5.6,\"focalMM\":40,\"focalSource\":\"exif\"}},\"version\":1}",
+   "profileRenders": [
+    "distortion",
+    "vignetting"
+   ],
+   "withCrop": false,
+   "withPerspective": false,
+   "withTone": false
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"lensProfile\",\"params\":{\"enable\":true,\"profile\":{\"calibAspect\":1.5,\"calibCrop\":1.6,\"key\":\"Synthetic|tca linear\",\"mountRelation\":\"native\",\"name\":\"tca linear\",\"source\":\"lensfun\",\"sourceVersion\":\"0000000000000000000000000000000000000000\"},\"resolved\":{\"center\":[0,0],\"distortion\":{\"model\":\"poly3\",\"terms\":[-0.01]},\"flags\":[],\"imageCrop\":1.613,\"orientation\":1,\"realFocal\":30,\"tca\":{\"model\":\"linear\",\"terms\":[1.0004,0.9997]},\"vignetting\":null},\"scales\":{\"distortion\":100,\"tca\":100,\"vignetting\":100},\"selection\":{\"mode\":\"auto\",\"ruleID\":null},\"shot\":{\"apertureSource\":\"exif\",\"distanceM\":null,\"fNumber\":4,\"focalMM\":30,\"focalSource\":\"exif\"}},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "exposureHundredths": 0,
+   "kinds": [
+    "lensProfile"
+   ],
+   "lensManual": null,
+   "lensProfile": {
+    "enable": true,
+    "profile": {
+     "calibAspect": 1.5,
+     "calibCrop": 1.6,
+     "key": "Synthetic|tca linear",
+     "mountRelation": "native",
+     "name": "tca linear",
+     "source": "lensfun",
+     "sourceVersion": "0000000000000000000000000000000000000000"
+    },
+    "resolved": {
+     "center": [
+      0,
+      0
+     ],
+     "distortion": {
+      "model": "poly3",
+      "terms": [
+       -0.01
+      ]
+     },
+     "flags": [],
+     "imageCrop": 1.613,
+     "orientation": 1,
+     "realFocal": 30,
+     "tca": {
+      "model": "linear",
+      "terms": [
+       1.0004,
+       0.9997
+      ]
+     },
+     "vignetting": null
+    },
+    "scales": {
+     "distortion": 100,
+     "tca": 100,
+     "vignetting": 100
+    },
+    "selection": {
+     "mode": "auto",
+     "ruleID": null
+    },
+    "shot": {
+     "apertureSource": "exif",
+     "distanceM": null,
+     "fNumber": 4,
+     "focalMM": 30,
+     "focalSource": "exif"
+    }
+   },
+   "manualRenders": false,
+   "name": "lensfun-poly3-linear-tca",
+   "note": "",
+   "profileOperation": "{\"id\":\"lensProfile\",\"params\":{\"enable\":true,\"profile\":{\"calibAspect\":1.5,\"calibCrop\":1.6,\"key\":\"Synthetic|tca linear\",\"mountRelation\":\"native\",\"name\":\"tca linear\",\"source\":\"lensfun\",\"sourceVersion\":\"0000000000000000000000000000000000000000\"},\"resolved\":{\"center\":[0,0],\"distortion\":{\"model\":\"poly3\",\"terms\":[-0.01]},\"flags\":[],\"imageCrop\":1.613,\"orientation\":1,\"realFocal\":30,\"tca\":{\"model\":\"linear\",\"terms\":[1.0004,0.9997]},\"vignetting\":null},\"scales\":{\"distortion\":100,\"tca\":100,\"vignetting\":100},\"selection\":{\"mode\":\"auto\",\"ruleID\":null},\"shot\":{\"apertureSource\":\"exif\",\"distanceM\":null,\"fNumber\":4,\"focalMM\":30,\"focalSource\":\"exif\"}},\"version\":1}",
+   "profileRenders": [
+    "distortion",
+    "chromaticAberration"
+   ],
+   "withCrop": false,
+   "withPerspective": false,
+   "withTone": false
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"lensProfile\",\"params\":{\"enable\":true,\"profile\":{\"calibAspect\":1.5,\"calibCrop\":1.5,\"key\":\"Synthetic|poly5 24mm\",\"mountRelation\":\"native\",\"name\":\"poly5 24mm\",\"source\":\"lensfun\",\"sourceVersion\":\"0000000000000000000000000000000000000000\"},\"resolved\":{\"center\":[0,0],\"distortion\":{\"model\":\"poly5\",\"terms\":[-0.04,0.008]},\"flags\":[\"distortionOutsideCalibratedRange\",\"focusDistanceAssumed\"],\"imageCrop\":1.5,\"orientation\":1,\"realFocal\":24,\"tca\":{\"model\":\"poly3\",\"terms\":[1.0002,0.9998,0.0003,-0.0002,-0.0001,0.0002]},\"vignetting\":null},\"scales\":{\"distortion\":100,\"tca\":100,\"vignetting\":100},\"selection\":{\"mode\":\"auto\",\"ruleID\":null},\"shot\":{\"apertureSource\":\"exif\",\"distanceM\":null,\"fNumber\":8,\"focalMM\":24,\"focalSource\":\"exif\"}},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "exposureHundredths": 0,
+   "kinds": [
+    "lensProfile"
+   ],
+   "lensManual": null,
+   "lensProfile": {
+    "enable": true,
+    "profile": {
+     "calibAspect": 1.5,
+     "calibCrop": 1.5,
+     "key": "Synthetic|poly5 24mm",
+     "mountRelation": "native",
+     "name": "poly5 24mm",
+     "source": "lensfun",
+     "sourceVersion": "0000000000000000000000000000000000000000"
+    },
+    "resolved": {
+     "center": [
+      0,
+      0
+     ],
+     "distortion": {
+      "model": "poly5",
+      "terms": [
+       -0.04,
+       0.008
+      ]
+     },
+     "flags": [
+      "distortionOutsideCalibratedRange",
+      "focusDistanceAssumed"
+     ],
+     "imageCrop": 1.5,
+     "orientation": 1,
+     "realFocal": 24,
+     "tca": {
+      "model": "poly3",
+      "terms": [
+       1.0002,
+       0.9998,
+       0.0003,
+       -0.0002,
+       -0.0001,
+       0.0002
+      ]
+     },
+     "vignetting": null
+    },
+    "scales": {
+     "distortion": 100,
+     "tca": 100,
+     "vignetting": 100
+    },
+    "selection": {
+     "mode": "auto",
+     "ruleID": null
+    },
+    "shot": {
+     "apertureSource": "exif",
+     "distanceM": null,
+     "fNumber": 8,
+     "focalMM": 24,
+     "focalSource": "exif"
+    }
+   },
+   "manualRenders": false,
+   "name": "lensfun-poly5-poly3-tca",
+   "note": "two flags, sorted",
+   "profileOperation": "{\"id\":\"lensProfile\",\"params\":{\"enable\":true,\"profile\":{\"calibAspect\":1.5,\"calibCrop\":1.5,\"key\":\"Synthetic|poly5 24mm\",\"mountRelation\":\"native\",\"name\":\"poly5 24mm\",\"source\":\"lensfun\",\"sourceVersion\":\"0000000000000000000000000000000000000000\"},\"resolved\":{\"center\":[0,0],\"distortion\":{\"model\":\"poly5\",\"terms\":[-0.04,0.008]},\"flags\":[\"distortionOutsideCalibratedRange\",\"focusDistanceAssumed\"],\"imageCrop\":1.5,\"orientation\":1,\"realFocal\":24,\"tca\":{\"model\":\"poly3\",\"terms\":[1.0002,0.9998,0.0003,-0.0002,-0.0001,0.0002]},\"vignetting\":null},\"scales\":{\"distortion\":100,\"tca\":100,\"vignetting\":100},\"selection\":{\"mode\":\"auto\",\"ruleID\":null},\"shot\":{\"apertureSource\":\"exif\",\"distanceM\":null,\"fNumber\":8,\"focalMM\":24,\"focalSource\":\"exif\"}},\"version\":1}",
+   "profileRenders": [
+    "distortion",
+    "chromaticAberration"
+   ],
+   "withCrop": false,
+   "withPerspective": false,
+   "withTone": false
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"lensProfile\",\"params\":{\"enable\":true,\"profile\":{\"calibAspect\":1.5,\"calibCrop\":1.5,\"key\":\"userLCP|55555555aaaaaaaa\",\"mountRelation\":\"otherMount\",\"name\":\"Synthetic 40mm LCP (other mount)\",\"source\":\"userLCP\",\"sourceVersion\":\"55555555aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"},\"resolved\":{\"center\":[0,0],\"distortion\":{\"focal\":[1.7,1.7],\"imageCenter\":[0.502,0.497],\"model\":\"acm\",\"terms\":[-0.12,0.15,-0.07,0.0004,-0.0003]},\"flags\":[\"lcpConventionUnverified\",\"lcpSensorUnknown\"],\"imageCrop\":1.613,\"orientation\":1,\"realFocal\":40,\"tca\":{\"blue\":{\"focal\":[1.7,1.7],\"imageCenter\":[0.502,0.497],\"scale\":0.9995,\"terms\":[-0.0006,0.0015,-0.0008,-0.0001,5e-05]},\"model\":\"acm\",\"red\":{\"focal\":[1.7,1.7],\"imageCenter\":[0.502,0.497],\"scale\":1.0004,\"terms\":[0.0008,-0.002,0.001,0.0001,-0.0001]}},\"vignetting\":{\"focal\":[1.7,1.7],\"imageCenter\":[0.501,0.498],\"model\":\"acm\",\"terms\":[-0.9,0.35,-0.08]}},\"scales\":{\"distortion\":100,\"tca\":100,\"vignetting\":100},\"selection\":{\"mode\":\"manual\",\"ruleID\":null},\"shot\":{\"apertureSource\":\"exif\",\"distanceM\":null,\"fNumber\":2.8,\"focalMM\":40,\"focalSource\":\"exif\"}},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "exposureHundredths": 0,
+   "kinds": [
+    "lensProfile"
+   ],
+   "lensManual": null,
+   "lensProfile": {
+    "enable": true,
+    "profile": {
+     "calibAspect": 1.5,
+     "calibCrop": 1.5,
+     "key": "userLCP|55555555aaaaaaaa",
+     "mountRelation": "otherMount",
+     "name": "Synthetic 40mm LCP (other mount)",
+     "source": "userLCP",
+     "sourceVersion": "55555555aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    "resolved": {
+     "center": [
+      0,
+      0
+     ],
+     "distortion": {
+      "focal": [
+       1.7,
+       1.7
+      ],
+      "imageCenter": [
+       0.502,
+       0.497
+      ],
+      "model": "acm",
+      "terms": [
+       -0.12,
+       0.15,
+       -0.07,
+       0.0004,
+       -0.0003
+      ]
+     },
+     "flags": [
+      "lcpConventionUnverified",
+      "lcpSensorUnknown"
+     ],
+     "imageCrop": 1.613,
+     "orientation": 1,
+     "realFocal": 40,
+     "tca": {
+      "blue": {
+       "focal": [
+        1.7,
+        1.7
+       ],
+       "imageCenter": [
+        0.502,
+        0.497
+       ],
+       "scale": 0.9995,
+       "terms": [
+        -0.0006,
+        0.0015,
+        -0.0008,
+        -0.0001,
+        5e-05
+       ]
+      },
+      "model": "acm",
+      "red": {
+       "focal": [
+        1.7,
+        1.7
+       ],
+       "imageCenter": [
+        0.502,
+        0.497
+       ],
+       "scale": 1.0004,
+       "terms": [
+        0.0008,
+        -0.002,
+        0.001,
+        0.0001,
+        -0.0001
+       ]
+      }
+     },
+     "vignetting": {
+      "focal": [
+       1.7,
+       1.7
+      ],
+      "imageCenter": [
+       0.501,
+       0.498
+      ],
+      "model": "acm",
+      "terms": [
+       -0.9,
+       0.35,
+       -0.08
+      ]
+     }
+    },
+    "scales": {
+     "distortion": 100,
+     "tca": 100,
+     "vignetting": 100
+    },
+    "selection": {
+     "mode": "manual",
+     "ruleID": null
+    },
+    "shot": {
+     "apertureSource": "exif",
+     "distanceM": null,
+     "fNumber": 2.8,
+     "focalMM": 40,
+     "focalSource": "exif"
+    }
+   },
+   "manualRenders": false,
+   "name": "lcp-acm-manual-other-mount",
+   "note": "an imported LCP chosen in Assign Lens (Manual, other mount): acm distortion, CA and vignette",
+   "profileOperation": "{\"id\":\"lensProfile\",\"params\":{\"enable\":true,\"profile\":{\"calibAspect\":1.5,\"calibCrop\":1.5,\"key\":\"userLCP|55555555aaaaaaaa\",\"mountRelation\":\"otherMount\",\"name\":\"Synthetic 40mm LCP (other mount)\",\"source\":\"userLCP\",\"sourceVersion\":\"55555555aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"},\"resolved\":{\"center\":[0,0],\"distortion\":{\"focal\":[1.7,1.7],\"imageCenter\":[0.502,0.497],\"model\":\"acm\",\"terms\":[-0.12,0.15,-0.07,0.0004,-0.0003]},\"flags\":[\"lcpConventionUnverified\",\"lcpSensorUnknown\"],\"imageCrop\":1.613,\"orientation\":1,\"realFocal\":40,\"tca\":{\"blue\":{\"focal\":[1.7,1.7],\"imageCenter\":[0.502,0.497],\"scale\":0.9995,\"terms\":[-0.0006,0.0015,-0.0008,-0.0001,5e-05]},\"model\":\"acm\",\"red\":{\"focal\":[1.7,1.7],\"imageCenter\":[0.502,0.497],\"scale\":1.0004,\"terms\":[0.0008,-0.002,0.001,0.0001,-0.0001]}},\"vignetting\":{\"focal\":[1.7,1.7],\"imageCenter\":[0.501,0.498],\"model\":\"acm\",\"terms\":[-0.9,0.35,-0.08]}},\"scales\":{\"distortion\":100,\"tca\":100,\"vignetting\":100},\"selection\":{\"mode\":\"manual\",\"ruleID\":null},\"shot\":{\"apertureSource\":\"exif\",\"distanceM\":null,\"fNumber\":2.8,\"focalMM\":40,\"focalSource\":\"exif\"}},\"version\":1}",
+   "profileRenders": [
+    "distortion",
+    "chromaticAberration",
+    "vignetting"
+   ],
+   "withCrop": false,
+   "withPerspective": false,
+   "withTone": false
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"lensProfile\",\"params\":{\"enable\":true,\"profile\":{\"calibAspect\":1.5,\"calibCrop\":1.5,\"key\":\"Synthetic|75mm manual prime\",\"mountRelation\":\"native\",\"name\":\"75mm manual prime\",\"source\":\"lensfun\",\"sourceVersion\":\"0000000000000000000000000000000000000000\"},\"resolved\":{\"center\":[0,0],\"distortion\":{\"model\":\"poly3\",\"terms\":[0.004]},\"flags\":[\"focusDistanceAssumed\"],\"imageCrop\":1.613,\"orientation\":1,\"realFocal\":75,\"tca\":null,\"vignetting\":{\"model\":\"pa\",\"terms\":[-0.5,0.2,-0.05]}},\"scales\":{\"distortion\":100,\"tca\":100,\"vignetting\":100},\"selection\":{\"mode\":\"rule\",\"ruleID\":\"rule-r7-no-lens-data\"},\"shot\":{\"apertureSource\":\"manual\",\"distanceM\":null,\"fNumber\":1.2,\"focalMM\":75,\"focalSource\":\"rule\"}},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "exposureHundredths": 0,
+   "kinds": [
+    "lensProfile"
+   ],
+   "lensManual": null,
+   "lensProfile": {
+    "enable": true,
+    "profile": {
+     "calibAspect": 1.5,
+     "calibCrop": 1.5,
+     "key": "Synthetic|75mm manual prime",
+     "mountRelation": "native",
+     "name": "75mm manual prime",
+     "source": "lensfun",
+     "sourceVersion": "0000000000000000000000000000000000000000"
+    },
+    "resolved": {
+     "center": [
+      0,
+      0
+     ],
+     "distortion": {
+      "model": "poly3",
+      "terms": [
+       0.004
+      ]
+     },
+     "flags": [
+      "focusDistanceAssumed"
+     ],
+     "imageCrop": 1.613,
+     "orientation": 1,
+     "realFocal": 75,
+     "tca": null,
+     "vignetting": {
+      "model": "pa",
+      "terms": [
+       -0.5,
+       0.2,
+       -0.05
+      ]
+     }
+    },
+    "scales": {
+     "distortion": 100,
+     "tca": 100,
+     "vignetting": 100
+    },
+    "selection": {
+     "mode": "rule",
+     "ruleID": "rule-r7-no-lens-data"
+    },
+    "shot": {
+     "apertureSource": "manual",
+     "distanceM": null,
+     "fNumber": 1.2,
+     "focalMM": 75,
+     "focalSource": "rule"
+    }
+   },
+   "manualRenders": false,
+   "name": "rule-selection",
+   "note": "a lens rule: the focal length from the rule, the aperture entered by hand",
+   "profileOperation": "{\"id\":\"lensProfile\",\"params\":{\"enable\":true,\"profile\":{\"calibAspect\":1.5,\"calibCrop\":1.5,\"key\":\"Synthetic|75mm manual prime\",\"mountRelation\":\"native\",\"name\":\"75mm manual prime\",\"source\":\"lensfun\",\"sourceVersion\":\"0000000000000000000000000000000000000000\"},\"resolved\":{\"center\":[0,0],\"distortion\":{\"model\":\"poly3\",\"terms\":[0.004]},\"flags\":[\"focusDistanceAssumed\"],\"imageCrop\":1.613,\"orientation\":1,\"realFocal\":75,\"tca\":null,\"vignetting\":{\"model\":\"pa\",\"terms\":[-0.5,0.2,-0.05]}},\"scales\":{\"distortion\":100,\"tca\":100,\"vignetting\":100},\"selection\":{\"mode\":\"rule\",\"ruleID\":\"rule-r7-no-lens-data\"},\"shot\":{\"apertureSource\":\"manual\",\"distanceM\":null,\"fNumber\":1.2,\"focalMM\":75,\"focalSource\":\"rule\"}},\"version\":1}",
+   "profileRenders": [
+    "distortion",
+    "vignetting"
+   ],
+   "withCrop": false,
+   "withPerspective": false,
+   "withTone": false
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"lensProfile\",\"params\":{\"enable\":true,\"profile\":null,\"resolved\":null,\"scales\":{\"distortion\":100,\"tca\":100,\"vignetting\":100},\"selection\":{\"mode\":\"auto\",\"ruleID\":null},\"shot\":{\"apertureSource\":\"none\",\"distanceM\":null,\"fNumber\":null,\"focalMM\":null,\"focalSource\":\"none\"}},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "exposureHundredths": 0,
+   "kinds": [
+    "lensProfile"
+   ],
+   "lensManual": null,
+   "lensProfile": {
+    "enable": true,
+    "profile": null,
+    "resolved": null,
+    "scales": {
+     "distortion": 100,
+     "tca": 100,
+     "vignetting": 100
+    },
+    "selection": {
+     "mode": "auto",
+     "ruleID": null
+    },
+    "shot": {
+     "apertureSource": "none",
+     "distanceM": null,
+     "fNumber": null,
+     "focalMM": null,
+     "focalSource": "none"
+    }
+   },
+   "manualRenders": false,
+   "name": "enabled-without-profile",
+   "note": "Enable Profile Corrections with no profile for the lens: stored (the user's choice), renders nothing",
+   "profileOperation": "{\"id\":\"lensProfile\",\"params\":{\"enable\":true,\"profile\":null,\"resolved\":null,\"scales\":{\"distortion\":100,\"tca\":100,\"vignetting\":100},\"selection\":{\"mode\":\"auto\",\"ruleID\":null},\"shot\":{\"apertureSource\":\"none\",\"distanceM\":null,\"fNumber\":null,\"focalMM\":null,\"focalSource\":\"none\"}},\"version\":1}",
+   "profileRenders": [],
+   "withCrop": false,
+   "withPerspective": false,
+   "withTone": false
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"lensProfile\",\"params\":{\"enable\":false,\"profile\":{\"calibAspect\":1.5,\"calibCrop\":1.6,\"key\":\"Synthetic|17-40-like ptlens\",\"mountRelation\":\"native\",\"name\":\"17-40-like ptlens\",\"source\":\"lensfun\",\"sourceVersion\":\"0000000000000000000000000000000000000000\"},\"resolved\":{\"center\":[0,0],\"distortion\":{\"model\":\"ptlens\",\"terms\":[-0.003,0.02,-0.001]},\"flags\":[\"focusDistanceAssumed\"],\"imageCrop\":1.613,\"orientation\":1,\"realFocal\":40,\"tca\":null,\"vignetting\":{\"model\":\"pa\",\"terms\":[-0.8,0.3,-0.1]}},\"scales\":{\"distortion\":100,\"tca\":100,\"vignetting\":100},\"selection\":{\"mode\":\"auto\",\"ruleID\":null},\"shot\":{\"apertureSource\":\"exif\",\"distanceM\":null,\"fNumber\":5.6,\"focalMM\":40,\"focalSource\":\"exif\"}},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "exposureHundredths": 0,
+   "kinds": [
+    "lensProfile"
+   ],
+   "lensManual": null,
+   "lensProfile": {
+    "enable": false,
+    "profile": {
+     "calibAspect": 1.5,
+     "calibCrop": 1.6,
+     "key": "Synthetic|17-40-like ptlens",
+     "mountRelation": "native",
+     "name": "17-40-like ptlens",
+     "source": "lensfun",
+     "sourceVersion": "0000000000000000000000000000000000000000"
+    },
+    "resolved": {
+     "center": [
+      0,
+      0
+     ],
+     "distortion": {
+      "model": "ptlens",
+      "terms": [
+       -0.003,
+       0.02,
+       -0.001
+      ]
+     },
+     "flags": [
+      "focusDistanceAssumed"
+     ],
+     "imageCrop": 1.613,
+     "orientation": 1,
+     "realFocal": 40,
+     "tca": null,
+     "vignetting": {
+      "model": "pa",
+      "terms": [
+       -0.8,
+       0.3,
+       -0.1
+      ]
+     }
+    },
+    "scales": {
+     "distortion": 100,
+     "tca": 100,
+     "vignetting": 100
+    },
+    "selection": {
+     "mode": "auto",
+     "ruleID": null
+    },
+    "shot": {
+     "apertureSource": "exif",
+     "distanceM": null,
+     "fNumber": 5.6,
+     "focalMM": 40,
+     "focalSource": "exif"
+    }
+   },
+   "manualRenders": false,
+   "name": "disabled-with-profile",
+   "note": "the assignment is kept while the corrections are off: renders nothing",
+   "profileOperation": "{\"id\":\"lensProfile\",\"params\":{\"enable\":false,\"profile\":{\"calibAspect\":1.5,\"calibCrop\":1.6,\"key\":\"Synthetic|17-40-like ptlens\",\"mountRelation\":\"native\",\"name\":\"17-40-like ptlens\",\"source\":\"lensfun\",\"sourceVersion\":\"0000000000000000000000000000000000000000\"},\"resolved\":{\"center\":[0,0],\"distortion\":{\"model\":\"ptlens\",\"terms\":[-0.003,0.02,-0.001]},\"flags\":[\"focusDistanceAssumed\"],\"imageCrop\":1.613,\"orientation\":1,\"realFocal\":40,\"tca\":null,\"vignetting\":{\"model\":\"pa\",\"terms\":[-0.8,0.3,-0.1]}},\"scales\":{\"distortion\":100,\"tca\":100,\"vignetting\":100},\"selection\":{\"mode\":\"auto\",\"ruleID\":null},\"shot\":{\"apertureSource\":\"exif\",\"distanceM\":null,\"fNumber\":5.6,\"focalMM\":40,\"focalSource\":\"exif\"}},\"version\":1}",
+   "profileRenders": [],
+   "withCrop": false,
+   "withPerspective": false,
+   "withTone": false
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"lensProfile\",\"params\":{\"enable\":true,\"profile\":{\"calibAspect\":1.5,\"calibCrop\":1.6,\"key\":\"Synthetic|zoom without focal\",\"mountRelation\":\"native\",\"name\":\"zoom without focal\",\"source\":\"lensfun\",\"sourceVersion\":\"0000000000000000000000000000000000000000\"},\"resolved\":null,\"scales\":{\"distortion\":100,\"tca\":100,\"vignetting\":100},\"selection\":{\"mode\":\"auto\",\"ruleID\":null},\"shot\":{\"apertureSource\":\"none\",\"distanceM\":null,\"fNumber\":null,\"focalMM\":null,\"focalSource\":\"none\"}},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "exposureHundredths": 0,
+   "kinds": [
+    "lensProfile"
+   ],
+   "lensManual": null,
+   "lensProfile": {
+    "enable": true,
+    "profile": {
+     "calibAspect": 1.5,
+     "calibCrop": 1.6,
+     "key": "Synthetic|zoom without focal",
+     "mountRelation": "native",
+     "name": "zoom without focal",
+     "source": "lensfun",
+     "sourceVersion": "0000000000000000000000000000000000000000"
+    },
+    "resolved": null,
+    "scales": {
+     "distortion": 100,
+     "tca": 100,
+     "vignetting": 100
+    },
+    "selection": {
+     "mode": "auto",
+     "ruleID": null
+    },
+    "shot": {
+     "apertureSource": "none",
+     "distanceM": null,
+     "fNumber": null,
+     "focalMM": null,
+     "focalSource": "none"
+    }
+   },
+   "manualRenders": false,
+   "name": "profile-unresolved",
+   "note": "a profile with nothing resolved (no focal length): renders nothing",
+   "profileOperation": "{\"id\":\"lensProfile\",\"params\":{\"enable\":true,\"profile\":{\"calibAspect\":1.5,\"calibCrop\":1.6,\"key\":\"Synthetic|zoom without focal\",\"mountRelation\":\"native\",\"name\":\"zoom without focal\",\"source\":\"lensfun\",\"sourceVersion\":\"0000000000000000000000000000000000000000\"},\"resolved\":null,\"scales\":{\"distortion\":100,\"tca\":100,\"vignetting\":100},\"selection\":{\"mode\":\"auto\",\"ruleID\":null},\"shot\":{\"apertureSource\":\"none\",\"distanceM\":null,\"fNumber\":null,\"focalMM\":null,\"focalSource\":\"none\"}},\"version\":1}",
+   "profileRenders": [],
+   "withCrop": false,
+   "withPerspective": false,
+   "withTone": false
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"lensProfile\",\"params\":{\"enable\":true,\"profile\":{\"calibAspect\":1.5,\"calibCrop\":1.6,\"key\":\"Synthetic|17-40-like ptlens\",\"mountRelation\":\"native\",\"name\":\"17-40-like ptlens\",\"source\":\"lensfun\",\"sourceVersion\":\"0000000000000000000000000000000000000000\"},\"resolved\":{\"center\":[0,0],\"distortion\":{\"model\":\"ptlens\",\"terms\":[-0.003,0.02,-0.001]},\"flags\":[\"focusDistanceAssumed\"],\"imageCrop\":1.613,\"orientation\":1,\"realFocal\":40,\"tca\":null,\"vignetting\":{\"model\":\"pa\",\"terms\":[-0.8,0.3,-0.1]}},\"scales\":{\"distortion\":0,\"tca\":0,\"vignetting\":0},\"selection\":{\"mode\":\"auto\",\"ruleID\":null},\"shot\":{\"apertureSource\":\"exif\",\"distanceM\":null,\"fNumber\":5.6,\"focalMM\":40,\"focalSource\":\"exif\"}},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "exposureHundredths": 0,
+   "kinds": [
+    "lensProfile"
+   ],
+   "lensManual": null,
+   "lensProfile": {
+    "enable": true,
+    "profile": {
+     "calibAspect": 1.5,
+     "calibCrop": 1.6,
+     "key": "Synthetic|17-40-like ptlens",
+     "mountRelation": "native",
+     "name": "17-40-like ptlens",
+     "source": "lensfun",
+     "sourceVersion": "0000000000000000000000000000000000000000"
+    },
+    "resolved": {
+     "center": [
+      0,
+      0
+     ],
+     "distortion": {
+      "model": "ptlens",
+      "terms": [
+       -0.003,
+       0.02,
+       -0.001
+      ]
+     },
+     "flags": [
+      "focusDistanceAssumed"
+     ],
+     "imageCrop": 1.613,
+     "orientation": 1,
+     "realFocal": 40,
+     "tca": null,
+     "vignetting": {
+      "model": "pa",
+      "terms": [
+       -0.8,
+       0.3,
+       -0.1
+      ]
+     }
+    },
+    "scales": {
+     "distortion": 0,
+     "tca": 0,
+     "vignetting": 0
+    },
+    "selection": {
+     "mode": "auto",
+     "ruleID": null
+    },
+    "shot": {
+     "apertureSource": "exif",
+     "distanceM": null,
+     "fNumber": 5.6,
+     "focalMM": 40,
+     "focalSource": "exif"
+    }
+   },
+   "manualRenders": false,
+   "name": "scales-zero",
+   "note": "every amount 0: recipe identity is not render identity",
+   "profileOperation": "{\"id\":\"lensProfile\",\"params\":{\"enable\":true,\"profile\":{\"calibAspect\":1.5,\"calibCrop\":1.6,\"key\":\"Synthetic|17-40-like ptlens\",\"mountRelation\":\"native\",\"name\":\"17-40-like ptlens\",\"source\":\"lensfun\",\"sourceVersion\":\"0000000000000000000000000000000000000000\"},\"resolved\":{\"center\":[0,0],\"distortion\":{\"model\":\"ptlens\",\"terms\":[-0.003,0.02,-0.001]},\"flags\":[\"focusDistanceAssumed\"],\"imageCrop\":1.613,\"orientation\":1,\"realFocal\":40,\"tca\":null,\"vignetting\":{\"model\":\"pa\",\"terms\":[-0.8,0.3,-0.1]}},\"scales\":{\"distortion\":0,\"tca\":0,\"vignetting\":0},\"selection\":{\"mode\":\"auto\",\"ruleID\":null},\"shot\":{\"apertureSource\":\"exif\",\"distanceM\":null,\"fNumber\":5.6,\"focalMM\":40,\"focalSource\":\"exif\"}},\"version\":1}",
+   "profileRenders": [],
+   "withCrop": false,
+   "withPerspective": false,
+   "withTone": false
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"lensProfile\",\"params\":{\"enable\":true,\"profile\":{\"calibAspect\":1.5,\"calibCrop\":1.6,\"key\":\"Synthetic|tca linear\",\"mountRelation\":\"native\",\"name\":\"tca linear\",\"source\":\"lensfun\",\"sourceVersion\":\"0000000000000000000000000000000000000000\"},\"resolved\":{\"center\":[0,0],\"distortion\":{\"model\":\"poly3\",\"terms\":[-0.01]},\"flags\":[],\"imageCrop\":1.613,\"orientation\":1,\"realFocal\":30,\"tca\":{\"model\":\"linear\",\"terms\":[1.0004,0.9997]},\"vignetting\":null},\"scales\":{\"distortion\":200,\"tca\":0,\"vignetting\":200},\"selection\":{\"mode\":\"auto\",\"ruleID\":null},\"shot\":{\"apertureSource\":\"exif\",\"distanceM\":null,\"fNumber\":4,\"focalMM\":30,\"focalSource\":\"exif\"}},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "exposureHundredths": 0,
+   "kinds": [
+    "lensProfile"
+   ],
+   "lensManual": null,
+   "lensProfile": {
+    "enable": true,
+    "profile": {
+     "calibAspect": 1.5,
+     "calibCrop": 1.6,
+     "key": "Synthetic|tca linear",
+     "mountRelation": "native",
+     "name": "tca linear",
+     "source": "lensfun",
+     "sourceVersion": "0000000000000000000000000000000000000000"
+    },
+    "resolved": {
+     "center": [
+      0,
+      0
+     ],
+     "distortion": {
+      "model": "poly3",
+      "terms": [
+       -0.01
+      ]
+     },
+     "flags": [],
+     "imageCrop": 1.613,
+     "orientation": 1,
+     "realFocal": 30,
+     "tca": {
+      "model": "linear",
+      "terms": [
+       1.0004,
+       0.9997
+      ]
+     },
+     "vignetting": null
+    },
+    "scales": {
+     "distortion": 200,
+     "tca": 0,
+     "vignetting": 200
+    },
+    "selection": {
+     "mode": "auto",
+     "ruleID": null
+    },
+    "shot": {
+     "apertureSource": "exif",
+     "distanceM": null,
+     "fNumber": 4,
+     "focalMM": 30,
+     "focalSource": "exif"
+    }
+   },
+   "manualRenders": false,
+   "name": "scales-edges",
+   "note": "amounts 200, 0 and 200",
+   "profileOperation": "{\"id\":\"lensProfile\",\"params\":{\"enable\":true,\"profile\":{\"calibAspect\":1.5,\"calibCrop\":1.6,\"key\":\"Synthetic|tca linear\",\"mountRelation\":\"native\",\"name\":\"tca linear\",\"source\":\"lensfun\",\"sourceVersion\":\"0000000000000000000000000000000000000000\"},\"resolved\":{\"center\":[0,0],\"distortion\":{\"model\":\"poly3\",\"terms\":[-0.01]},\"flags\":[],\"imageCrop\":1.613,\"orientation\":1,\"realFocal\":30,\"tca\":{\"model\":\"linear\",\"terms\":[1.0004,0.9997]},\"vignetting\":null},\"scales\":{\"distortion\":200,\"tca\":0,\"vignetting\":200},\"selection\":{\"mode\":\"auto\",\"ruleID\":null},\"shot\":{\"apertureSource\":\"exif\",\"distanceM\":null,\"fNumber\":4,\"focalMM\":30,\"focalSource\":\"exif\"}},\"version\":1}",
+   "profileRenders": [
+    "distortion"
+   ],
+   "withCrop": false,
+   "withPerspective": false,
+   "withTone": false
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"lensProfile\",\"params\":{\"enable\":true,\"profile\":{\"calibAspect\":1.5,\"calibCrop\":1.6,\"key\":\"Synthetic|orientation 6\",\"mountRelation\":\"native\",\"name\":\"orientation 6\",\"source\":\"lensfun\",\"sourceVersion\":\"0000000000000000000000000000000000000000\"},\"resolved\":{\"center\":[0.1,-0.05],\"distortion\":{\"model\":\"ptlens\",\"terms\":[-0.003,0.02,-0.001]},\"flags\":[\"focusDistanceAssumed\"],\"imageCrop\":1.613,\"orientation\":6,\"realFocal\":40,\"tca\":null,\"vignetting\":{\"model\":\"pa\",\"terms\":[-0.8,0.3,-0.1]}},\"scales\":{\"distortion\":100,\"tca\":100,\"vignetting\":100},\"selection\":{\"mode\":\"auto\",\"ruleID\":null},\"shot\":{\"apertureSource\":\"exif\",\"distanceM\":2.5,\"fNumber\":5.6,\"focalMM\":40,\"focalSource\":\"exif\"}},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "exposureHundredths": 0,
+   "kinds": [
+    "lensProfile"
+   ],
+   "lensManual": null,
+   "lensProfile": {
+    "enable": true,
+    "profile": {
+     "calibAspect": 1.5,
+     "calibCrop": 1.6,
+     "key": "Synthetic|orientation 6",
+     "mountRelation": "native",
+     "name": "orientation 6",
+     "source": "lensfun",
+     "sourceVersion": "0000000000000000000000000000000000000000"
+    },
+    "resolved": {
+     "center": [
+      0.1,
+      -0.05
+     ],
+     "distortion": {
+      "model": "ptlens",
+      "terms": [
+       -0.003,
+       0.02,
+       -0.001
+      ]
+     },
+     "flags": [
+      "focusDistanceAssumed"
+     ],
+     "imageCrop": 1.613,
+     "orientation": 6,
+     "realFocal": 40,
+     "tca": null,
+     "vignetting": {
+      "model": "pa",
+      "terms": [
+       -0.8,
+       0.3,
+       -0.1
+      ]
+     }
+    },
+    "scales": {
+     "distortion": 100,
+     "tca": 100,
+     "vignetting": 100
+    },
+    "selection": {
+     "mode": "auto",
+     "ruleID": null
+    },
+    "shot": {
+     "apertureSource": "exif",
+     "distanceM": 2.5,
+     "fNumber": 5.6,
+     "focalMM": 40,
+     "focalSource": "exif"
+    }
+   },
+   "manualRenders": false,
+   "name": "portrait-orientation-6",
+   "note": "resolved for EXIF orientation 6, with a centre offset and a focus distance",
+   "profileOperation": "{\"id\":\"lensProfile\",\"params\":{\"enable\":true,\"profile\":{\"calibAspect\":1.5,\"calibCrop\":1.6,\"key\":\"Synthetic|orientation 6\",\"mountRelation\":\"native\",\"name\":\"orientation 6\",\"source\":\"lensfun\",\"sourceVersion\":\"0000000000000000000000000000000000000000\"},\"resolved\":{\"center\":[0.1,-0.05],\"distortion\":{\"model\":\"ptlens\",\"terms\":[-0.003,0.02,-0.001]},\"flags\":[\"focusDistanceAssumed\"],\"imageCrop\":1.613,\"orientation\":6,\"realFocal\":40,\"tca\":null,\"vignetting\":{\"model\":\"pa\",\"terms\":[-0.8,0.3,-0.1]}},\"scales\":{\"distortion\":100,\"tca\":100,\"vignetting\":100},\"selection\":{\"mode\":\"auto\",\"ruleID\":null},\"shot\":{\"apertureSource\":\"exif\",\"distanceM\":2.5,\"fNumber\":5.6,\"focalMM\":40,\"focalSource\":\"exif\"}},\"version\":1}",
+   "profileRenders": [
+    "distortion",
+    "vignetting"
+   ],
+   "withCrop": false,
+   "withPerspective": false,
+   "withTone": false
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"lensManual\",\"params\":{\"distortion\":25,\"vignetting\":{\"amount\":-40,\"midpoint\":30}},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "exposureHundredths": 0,
+   "kinds": [
+    "lensManual"
+   ],
+   "lensManual": {
+    "distortion": 25,
+    "vignetting": {
+     "amount": -40,
+     "midpoint": 30
+    }
+   },
+   "lensProfile": null,
+   "manualRenders": true,
+   "name": "manual-only",
+   "note": "",
+   "profileOperation": null,
+   "profileRenders": [],
+   "withCrop": false,
+   "withPerspective": false,
+   "withTone": false
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"lensManual\",\"params\":{\"distortion\":0,\"vignetting\":{\"amount\":0,\"midpoint\":70}},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "exposureHundredths": 0,
+   "kinds": [
+    "lensManual"
+   ],
+   "lensManual": {
+    "distortion": 0,
+    "vignetting": {
+     "amount": 0,
+     "midpoint": 70
+    }
+   },
+   "lensProfile": null,
+   "manualRenders": false,
+   "name": "manual-midpoint-only",
+   "note": "a midpoint alone is stored and renders nothing",
+   "profileOperation": null,
+   "profileRenders": [],
+   "withCrop": false,
+   "withPerspective": false,
+   "withTone": false
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"lensProfile\",\"params\":{\"enable\":true,\"profile\":{\"calibAspect\":1.5,\"calibCrop\":1.6,\"key\":\"Synthetic|17-40-like ptlens\",\"mountRelation\":\"native\",\"name\":\"17-40-like ptlens\",\"source\":\"lensfun\",\"sourceVersion\":\"0000000000000000000000000000000000000000\"},\"resolved\":{\"center\":[0,0],\"distortion\":{\"model\":\"ptlens\",\"terms\":[-0.003,0.02,-0.001]},\"flags\":[\"focusDistanceAssumed\"],\"imageCrop\":1.613,\"orientation\":1,\"realFocal\":40,\"tca\":null,\"vignetting\":{\"model\":\"pa\",\"terms\":[-0.8,0.3,-0.1]}},\"scales\":{\"distortion\":100,\"tca\":100,\"vignetting\":100},\"selection\":{\"mode\":\"auto\",\"ruleID\":null},\"shot\":{\"apertureSource\":\"exif\",\"distanceM\":null,\"fNumber\":5.6,\"focalMM\":40,\"focalSource\":\"exif\"}},\"version\":1},{\"id\":\"lensManual\",\"params\":{\"distortion\":-20,\"vignetting\":{\"amount\":15,\"midpoint\":50}},\"version\":1},{\"id\":\"exposure\",\"params\":{\"ev\":0.37},\"version\":1},{\"id\":\"basicTone\",\"params\":{\"blacks\":0,\"contrast\":12,\"highlights\":0,\"shadows\":0,\"whites\":0},\"version\":1},{\"id\":\"perspective\",\"params\":{\"aspect\":0,\"horizontal\":0,\"rotate\":0,\"scale\":100,\"vertical\":-24,\"x\":0,\"y\":0},\"version\":1},{\"id\":\"crop\",\"params\":{\"angle\":0,\"aspect\":\"free\",\"bottom\":0.9,\"constrain\":true,\"flipH\":false,\"left\":0.1,\"quarterTurns\":0,\"right\":0.9,\"top\":0.1},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "exposureHundredths": 37,
+   "kinds": [
+    "lensProfile",
+    "lensManual",
+    "exposure",
+    "basicTone",
+    "perspective",
+    "crop"
+   ],
+   "lensManual": {
+    "distortion": -20,
+    "vignetting": {
+     "amount": 15,
+     "midpoint": 50
+    }
+   },
+   "lensProfile": {
+    "enable": true,
+    "profile": {
+     "calibAspect": 1.5,
+     "calibCrop": 1.6,
+     "key": "Synthetic|17-40-like ptlens",
+     "mountRelation": "native",
+     "name": "17-40-like ptlens",
+     "source": "lensfun",
+     "sourceVersion": "0000000000000000000000000000000000000000"
+    },
+    "resolved": {
+     "center": [
+      0,
+      0
+     ],
+     "distortion": {
+      "model": "ptlens",
+      "terms": [
+       -0.003,
+       0.02,
+       -0.001
+      ]
+     },
+     "flags": [
+      "focusDistanceAssumed"
+     ],
+     "imageCrop": 1.613,
+     "orientation": 1,
+     "realFocal": 40,
+     "tca": null,
+     "vignetting": {
+      "model": "pa",
+      "terms": [
+       -0.8,
+       0.3,
+       -0.1
+      ]
+     }
+    },
+    "scales": {
+     "distortion": 100,
+     "tca": 100,
+     "vignetting": 100
+    },
+    "selection": {
+     "mode": "auto",
+     "ruleID": null
+    },
+    "shot": {
+     "apertureSource": "exif",
+     "distanceM": null,
+     "fNumber": 5.6,
+     "focalMM": 40,
+     "focalSource": "exif"
+    }
+   },
+   "manualRenders": true,
+   "name": "both-with-everything",
+   "note": "canonical order: lensProfile, lensManual, exposure, basicTone, perspective, crop",
+   "profileOperation": "{\"id\":\"lensProfile\",\"params\":{\"enable\":true,\"profile\":{\"calibAspect\":1.5,\"calibCrop\":1.6,\"key\":\"Synthetic|17-40-like ptlens\",\"mountRelation\":\"native\",\"name\":\"17-40-like ptlens\",\"source\":\"lensfun\",\"sourceVersion\":\"0000000000000000000000000000000000000000\"},\"resolved\":{\"center\":[0,0],\"distortion\":{\"model\":\"ptlens\",\"terms\":[-0.003,0.02,-0.001]},\"flags\":[\"focusDistanceAssumed\"],\"imageCrop\":1.613,\"orientation\":1,\"realFocal\":40,\"tca\":null,\"vignetting\":{\"model\":\"pa\",\"terms\":[-0.8,0.3,-0.1]}},\"scales\":{\"distortion\":100,\"tca\":100,\"vignetting\":100},\"selection\":{\"mode\":\"auto\",\"ruleID\":null},\"shot\":{\"apertureSource\":\"exif\",\"distanceM\":null,\"fNumber\":5.6,\"focalMM\":40,\"focalSource\":\"exif\"}},\"version\":1}",
+   "profileRenders": [
+    "distortion",
+    "vignetting"
+   ],
+   "withCrop": true,
+   "withPerspective": true,
+   "withTone": true
+  }
+ ]
+}

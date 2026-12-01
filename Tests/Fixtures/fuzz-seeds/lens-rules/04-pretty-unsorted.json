@@ -1,0 +1,32 @@
+{
+  "rules": [
+    {
+      "version": 3,
+      "name": "Pretty",
+      "id": "rule-pretty",
+      "enable": true,
+      "scales": {
+        "vignetting": 100,
+        "tca": 100,
+        "distortion": 100
+      },
+      "match": {
+        "lens": {
+          "model": "Lens X",
+          "kind": "exactModel"
+        },
+        "cameraModel": "Model",
+        "cameraMake": "Make"
+      },
+      "assignment": {
+        "profileVersion": "v",
+        "profileSource": "projectCalibration",
+        "profileKey": "k",
+        "focalMM": 50,
+        "defaultFNumber": 2.8,
+        "defaultDistanceM": 100.0
+      }
+    }
+  ],
+  "formatVersion": 1
+}

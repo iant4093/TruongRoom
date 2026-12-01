@@ -1,0 +1,22 @@
+// TruongRoom application target.
+
+PRODUCT_NAME = TruongRoom
+PRODUCT_BUNDLE_IDENTIFIER = app.truongroom.TruongRoom
+MARKETING_VERSION = 0.1.0
+CURRENT_PROJECT_VERSION = 1
+
+INFOPLIST_FILE = AppMac/Resources/Info.plist
+GENERATE_INFOPLIST_FILE = NO
+CODE_SIGN_ENTITLEMENTS = AppMac/Configuration/TruongRoom.entitlements
+ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon
+COMBINE_HIDPI_IMAGES = YES
+LD_RUNPATH_SEARCH_PATHS = $(inherited) @executable_path/../Frameworks
+
+// Hardened runtime for the optimized build. Debug omits it so hosted XCTest bundles
+// (ad-hoc signed, no team ID) can load into the app for integration tests.
+ENABLE_HARDENED_RUNTIME[config=Release] = YES
+ENABLE_HARDENED_RUNTIME[config=Debug] = NO
+
+// No com.apple.security.get-task-allow in Release (document 34). Debug keeps Xcode's
+// injected base entitlements so the debugger and hosted tests can attach.
+CODE_SIGN_INJECT_BASE_ENTITLEMENTS[config=Release] = NO

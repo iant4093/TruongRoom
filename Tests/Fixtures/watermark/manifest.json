@@ -1,0 +1,383 @@
+{
+ "expectedLinearRec2020": {
+  "red-p3": [
+   0.7538330343617216,
+   0.045743848965358214,
+   -0.0012103403545183939
+  ],
+  "red-untagged": [
+   0.627403895934699,
+   0.06909728935823199,
+   0.016391438875150228
+  ],
+  "white": [
+   1.0,
+   1.0000000000000002,
+   1.0
+  ]
+ },
+ "files": {
+  "hostile/bad-crc.png": "217bf9306c0f12a9b40cce615f63db980ecbb5eda78e2972bab30e7b0aaa30fd",
+  "hostile/bomb-100000x100000.png": "67b4dc3da4a642ddcde0c1ace5cf4849b4a03f3a336fca20e3db1baea1bc2c85",
+  "hostile/bomb-9000x9000.png": "040c0dd92fd2b74f9745b17e062dc5035d425b97ac69363ab1f70f3b3f97841a",
+  "hostile/empty.png": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "hostile/iend-before-idat.png": "c8a51337554a76e27a9ae0e0c93ca18ea7e5ffeb2d6fcbfc6f2d2fc21c621097",
+  "hostile/jpeg-bomb-65000x65000.jpg": "3537d0a89bb42704e67e3f8af877551d7807ca86c39c1179f5f526b52e2df1fa",
+  "hostile/jpeg-cmyk.jpg": "21a6b94ab8781590ff0362f0b807807493c595cd6bda00104f3c044fa1d52b46",
+  "hostile/jpeg-orientation-6.jpg": "b9270898683dd240db1bce657b6495068c5aec550e12a2cb9a602914b361e65e",
+  "hostile/jpeg-sos-before-sof.jpg": "6d4fb3961f7bfb517a879d5544fe420a2ce4f9d910a2298878a5fff4dc9a89e7",
+  "hostile/large-5000x5000.png": "28cbf5ccf4bcaffa78b911466bf53bc96005457ba6a7769db74943827171d67e",
+  "hostile/not-an-image.gif": "1f19970f056cd116a5fe3c02422c1ee1ac827136df470b5c89af492620512aa4",
+  "hostile/palette-without-plte.png": "78f57214d3cef208ff3c16a29b5de83ef2bba18f01fdfd50ef17a6b1355a440a",
+  "hostile/truncated-ihdr.png": "0dbdace4751a2a459c8c355cab93b259b24d3e22db4a7215810e0999e19bcd5b",
+  "hostile/unknown-critical.png": "fffbbbaced4fcd261c5d06105e0deb55c9240865ab063337c0084129e96bb39c",
+  "images/dark-96x64-alpha.png": "82e744145e2697e10ea05208979639e9ad77b047220a5b647dde186c56f31a37",
+  "images/logo-400x120-alpha-ramp.png": "df5c668d4fe5f6625924729ce0020df7e4bebccdf0376220d8dab1db15d0611d",
+  "images/logo16-64x32-rgba.png": "cbadaa781f1c9df738984c0626f58c972684cf6f72346294e398bb3899c724e9",
+  "images/red-p3-64x64.png": "8b4f9c1807098f2d1dc3568d71f1e7dfad84321de81f29278ec8edcbd473626f",
+  "images/red-untagged-64x64.png": "6f7ffeeb88929a8a2e34ea973c871f069be70cbaf1459fff345db59453934435",
+  "images/white-100x100-opaque.png": "9a554b06679e03cbdb3aa9b00da1eae5c2f3e713610d8e6b4b445bbb5f00422f"
+ },
+ "generator": "Tests/Fixtures/watermark/make_watermark_fixtures.py",
+ "geometryGolden": "21e0cb6a5a2618c1371cdcb9dc9038467b19b1188b6d438bb2559e14058eae2c",
+ "layers": [
+  {
+   "file": "layer-logo-2048x1365-r0-o60.bin",
+   "layerSize": [
+    205,
+    61
+   ],
+   "output": [
+    2048,
+    1365
+   ],
+   "placement": {
+    "fontPixels": null,
+    "margin": 0,
+    "markSize": [
+     205,
+     61
+    ],
+    "rect": [
+     1816,
+     1277,
+     205,
+     61
+    ],
+    "scaledToFit": false,
+    "warnings": []
+   },
+   "primaries": "rec709",
+   "sha256": "9888b72637a6bbfac707ce25fd44013d204307693ce7673512e29e7843c30022",
+   "source": "logo-400x120-alpha-ramp.png",
+   "spec": {
+    "anchor": "bottomRight",
+    "image": {
+     "format": "png",
+     "height": 120,
+     "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+     "width": 400
+    },
+    "insetXPermille": 20,
+    "insetYPermille": 20,
+    "kind": "image",
+    "opacity": 60,
+    "rotation": 0,
+    "shadow": false,
+    "sizePermille": 150
+   }
+  },
+  {
+   "file": "layer-logo-1365x2048-r90-o100.bin",
+   "layerSize": [
+    61,
+    205
+   ],
+   "output": [
+    1365,
+    2048
+   ],
+   "placement": {
+    "fontPixels": null,
+    "margin": 0,
+    "markSize": [
+     205,
+     61
+    ],
+    "rect": [
+     1277,
+     1816,
+     61,
+     205
+    ],
+    "scaledToFit": false,
+    "warnings": []
+   },
+   "primaries": "rec709",
+   "sha256": "3f3b12f2e2f2f2d6e308f7dcf7276ede0dd1c5292e745a8e52c5a6be52cdc9da",
+   "source": "logo-400x120-alpha-ramp.png",
+   "spec": {
+    "anchor": "bottomRight",
+    "image": {
+     "format": "png",
+     "height": 120,
+     "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+     "width": 400
+    },
+    "insetXPermille": 20,
+    "insetYPermille": 20,
+    "kind": "image",
+    "opacity": 100,
+    "rotation": 90,
+    "shadow": false,
+    "sizePermille": 150
+   }
+  },
+  {
+   "file": "layer-white-1000x1000-o50.bin",
+   "layerSize": [
+    50,
+    50
+   ],
+   "output": [
+    1000,
+    1000
+   ],
+   "placement": {
+    "fontPixels": null,
+    "margin": 0,
+    "markSize": [
+     50,
+     50
+    ],
+    "rect": [
+     930,
+     930,
+     50,
+     50
+    ],
+    "scaledToFit": false,
+    "warnings": []
+   },
+   "primaries": "rec709",
+   "sha256": "588de688ee2d0c211a60f2516d36dc7e5045bad38e35746f00a7865e93210daa",
+   "source": "white-100x100-opaque.png",
+   "spec": {
+    "anchor": "bottomRight",
+    "image": {
+     "format": "png",
+     "height": 100,
+     "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+     "width": 100
+    },
+    "insetXPermille": 20,
+    "insetYPermille": 20,
+    "kind": "image",
+    "opacity": 50,
+    "rotation": 0,
+    "shadow": false,
+    "sizePermille": 50
+   }
+  },
+  {
+   "file": "layer-logo16-800x1200-r180-o75.bin",
+   "layerSize": [
+    160,
+    80
+   ],
+   "output": [
+    800,
+    1200
+   ],
+   "placement": {
+    "fontPixels": null,
+    "margin": 0,
+    "markSize": [
+     160,
+     80
+    ],
+    "rect": [
+     624,
+     1104,
+     160,
+     80
+    ],
+    "scaledToFit": false,
+    "warnings": []
+   },
+   "primaries": "rec709",
+   "sha256": "f595df3eeb1f9c6e49c1c069e79cb937980a69f99b6ff0abbc285276a052089e",
+   "source": "logo16-64x32-rgba.png",
+   "spec": {
+    "anchor": "bottomRight",
+    "image": {
+     "format": "png",
+     "height": 32,
+     "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+     "width": 64
+    },
+    "insetXPermille": 20,
+    "insetYPermille": 20,
+    "kind": "image",
+    "opacity": 75,
+    "rotation": 180,
+    "shadow": false,
+    "sizePermille": 200
+   }
+  },
+  {
+   "file": "layer-red-p3-1000x1000.bin",
+   "layerSize": [
+    64,
+    64
+   ],
+   "output": [
+    1000,
+    1000
+   ],
+   "placement": {
+    "fontPixels": null,
+    "margin": 0,
+    "markSize": [
+     64,
+     64
+    ],
+    "rect": [
+     916,
+     916,
+     64,
+     64
+    ],
+    "scaledToFit": false,
+    "warnings": []
+   },
+   "primaries": "p3",
+   "sha256": "4b3cb3f279704e67bc6f768927e3c29a35b264345131c5244415a20b10588bad",
+   "source": "red-p3-64x64.png",
+   "spec": {
+    "anchor": "bottomRight",
+    "image": {
+     "format": "png",
+     "height": 64,
+     "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+     "width": 64
+    },
+    "insetXPermille": 20,
+    "insetYPermille": 20,
+    "kind": "image",
+    "opacity": 100,
+    "rotation": 0,
+    "shadow": false,
+    "sizePermille": 64
+   }
+  },
+  {
+   "file": "layer-red-untagged-1000x1000.bin",
+   "layerSize": [
+    64,
+    64
+   ],
+   "output": [
+    1000,
+    1000
+   ],
+   "placement": {
+    "fontPixels": null,
+    "margin": 0,
+    "markSize": [
+     64,
+     64
+    ],
+    "rect": [
+     916,
+     916,
+     64,
+     64
+    ],
+    "scaledToFit": false,
+    "warnings": []
+   },
+   "primaries": "rec709",
+   "sha256": "60dffc3ba633466cf8225189dc17c827e555de1613c1d0398c77f22ac9db3762",
+   "source": "red-untagged-64x64.png",
+   "spec": {
+    "anchor": "bottomRight",
+    "image": {
+     "format": "png",
+     "height": 64,
+     "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+     "width": 64
+    },
+    "insetXPermille": 20,
+    "insetYPermille": 20,
+    "kind": "image",
+    "opacity": 100,
+    "rotation": 0,
+    "shadow": false,
+    "sizePermille": 64
+   }
+  },
+  {
+   "file": "layer-dark-1500x1000-o100.bin",
+   "layerSize": [
+    150,
+    100
+   ],
+   "output": [
+    1500,
+    1000
+   ],
+   "placement": {
+    "fontPixels": null,
+    "margin": 0,
+    "markSize": [
+     150,
+     100
+    ],
+    "rect": [
+     1330,
+     880,
+     150,
+     100
+    ],
+    "scaledToFit": false,
+    "warnings": []
+   },
+   "primaries": "rec709",
+   "sha256": "7a10bea0852c3557e3b40db1188d559605da603f31b4413f02a13f33a3a5b73c",
+   "source": "dark-96x64-alpha.png",
+   "spec": {
+    "anchor": "bottomRight",
+    "image": {
+     "format": "png",
+     "height": 64,
+     "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+     "width": 96
+    },
+    "insetXPermille": 20,
+    "insetYPermille": 20,
+    "kind": "image",
+    "opacity": 100,
+    "rotation": 0,
+    "shadow": false,
+    "sizePermille": 150
+   }
+  }
+ ],
+ "license": "CC0 1.0 (made by this script; no third-party content)",
+ "python": "3.14.6",
+ "schema": 1,
+ "tolerances": {
+  "compositeClosedForm": 1e-06,
+  "geometry": "exact (integers; the same IEEE operations in the same order)",
+  "gpuVersusCPU": 1e-06,
+  "layerP3": 0.002,
+  "layerSRGBUntagged": 0.0005,
+  "layerSRGBUntaggedAnalytic": 1e-06,
+  "note": "the app converts with ColorSync (ICC) and this reference analytically; predeclared before any comparison. ADR-129: untagged sRGB images are converted analytically by the app too; layerSRGBUntaggedAnalytic (predeclared 2026-11-07 before the comparison) bounds every untagged rec709 layer"
+ },
+ "versions": {
+  "Pillow": "12.3.0",
+  "numpy": "2.5.3"
+ }
+}

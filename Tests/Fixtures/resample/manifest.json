@@ -1,0 +1,231 @@
+{
+ "files": [
+  {
+   "amount": 0.0,
+   "bytes": 15468,
+   "file": "resize-down-64x48-to-23x17.bin",
+   "input": [
+    64,
+    48,
+    1
+   ],
+   "kind": "resize",
+   "output": [
+    23,
+    17
+   ],
+   "sha256": "5a938ef34ebbcc2dd942c5e3283a318bc474b69bde09fc269fe7933ae9f344f3",
+   "sigma": 0.0
+  },
+  {
+   "amount": 0.0,
+   "bytes": 13876,
+   "file": "resize-quarter-64x48-to-16x12.bin",
+   "input": [
+    64,
+    48,
+    1
+   ],
+   "kind": "resize",
+   "output": [
+    16,
+    12
+   ],
+   "sha256": "06d0ba37a9441fece232ddae875a24b335dbaf537884fb1d4110d50887632cf7",
+   "sigma": 0.0
+  },
+  {
+   "amount": 0.0,
+   "bytes": 29944,
+   "file": "resize-up-37x29-to-64x50.bin",
+   "input": [
+    37,
+    29,
+    1
+   ],
+   "kind": "resize",
+   "output": [
+    64,
+    50
+   ],
+   "sha256": "5816a104cbbf48a2a60c58234cb00ecb3ddc11e5f48bf0a53f7a30217fa87780",
+   "sigma": 0.0
+  },
+  {
+   "amount": 0.0,
+   "bytes": 748,
+   "file": "resize-row-100x1-to-37x1.bin",
+   "input": [
+    100,
+    1,
+    1
+   ],
+   "kind": "resize",
+   "output": [
+    37,
+    1
+   ],
+   "sha256": "08e567f9addef0e9e0d9be7351266c756ff8573796de70712849adc9eebb6b5a",
+   "sigma": 0.0
+  },
+  {
+   "amount": 0.0,
+   "bytes": 11860,
+   "file": "resize-hdr-step-48x48-to-18x18.bin",
+   "input": [
+    48,
+    48,
+    1
+   ],
+   "kind": "resize",
+   "output": [
+    18,
+    18
+   ],
+   "sha256": "fcec87eb6f9bc6d01e9ccb21c1f5be3dc61ffd89c0e477b0b4c3bbda4c3c285d",
+   "sigma": 0.0
+  },
+  {
+   "amount": 0.0,
+   "bytes": 12340,
+   "file": "resize-vertical-only-48x32-to-48x16.bin",
+   "input": [
+    48,
+    32,
+    1
+   ],
+   "kind": "resize",
+   "output": [
+    48,
+    16
+   ],
+   "sha256": "0839e739c790fe478fdd326eb94453847adee66d89998f72cb676c44f7d45ac4",
+   "sigma": 0.0
+  },
+  {
+   "amount": 0.0,
+   "bytes": 11096,
+   "file": "resize-near-identity-31x31-to-30x30.bin",
+   "input": [
+    31,
+    31,
+    1
+   ],
+   "kind": "resize",
+   "output": [
+    30,
+    30
+   ],
+   "sha256": "80eeb25df4bc8eb7a03637568fa9491832beba9b4141c5014c4bafe7d2f43a99",
+   "sigma": 0.0
+  },
+  {
+   "amount": 0.0,
+   "bytes": 5892,
+   "file": "resize-negative-40x30-to-13x10.bin",
+   "input": [
+    40,
+    30,
+    1
+   ],
+   "kind": "resize",
+   "output": [
+    13,
+    10
+   ],
+   "sha256": "5ab981e03698d11d12e4e5784797ef2b91264f55331562fabeac6bb1dba60d14",
+   "sigma": 0.0
+  },
+  {
+   "amount": 0.45,
+   "bytes": 18484,
+   "file": "sharpen-screen-standard-32x24.bin",
+   "input": [
+    32,
+    24,
+    3
+   ],
+   "kind": "sharpen",
+   "output": [
+    32,
+    24
+   ],
+   "sha256": "92028f47ab420d4e2d7b816c5a013db4fdfb54c13ba48724e44cb629f1678316",
+   "sigma": 0.5
+  },
+  {
+   "amount": 0.7,
+   "bytes": 18484,
+   "file": "sharpen-matte-high-edge-32x24.bin",
+   "input": [
+    32,
+    24,
+    3
+   ],
+   "kind": "sharpen",
+   "output": [
+    32,
+    24
+   ],
+   "sha256": "91871f70ec9b1f3f178f6644515fe35312204388b99a5e40eb19312f7bf19ea4",
+   "sigma": 1.0
+  },
+  {
+   "amount": 0.25,
+   "bytes": 2092,
+   "file": "sharpen-glossy-low-17x5.bin",
+   "input": [
+    17,
+    5,
+    3
+   ],
+   "kind": "sharpen",
+   "output": [
+    17,
+    5
+   ],
+   "sha256": "201ea21dc6bc901e6ae4e65a157e769c759ffa45b94181ae2371b0e6e5c27d13",
+   "sigma": 0.8
+  },
+  {
+   "amount": 0.7,
+   "bytes": 196,
+   "file": "sharpen-matte-high-3x2.bin",
+   "input": [
+    3,
+    2,
+    3
+   ],
+   "kind": "sharpen",
+   "output": [
+    3,
+    2
+   ],
+   "sha256": "ef86111bfa3e01528bdb269138023fc4ffe76b9b0c107fb1f5cfc8924eb1ff53",
+   "sigma": 1.0
+  },
+  {
+   "amount": 0.7,
+   "bytes": 6196,
+   "file": "sharpen-screen-high-extremes-16x16.bin",
+   "input": [
+    16,
+    16,
+    3
+   ],
+   "kind": "sharpen",
+   "output": [
+    16,
+    16
+   ],
+   "sha256": "ef2592e76a9fd9187ff06a49ca5d29e7f0805c552a93895116219802a96d90f3",
+   "sigma": 0.5
+  }
+ ],
+ "generator": "make_resample_fixtures.py",
+ "numpy": "2.5.3",
+ "pillow": "12.3.0",
+ "resizeOperator": "OP-RESIZE-1/V1",
+ "sharpenOperator": "OP-OUTPUT-SHARPEN-1",
+ "targetSizeCases": 500
+}

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Synthetic, project-made S17a fuzz seed and test fixture (MIT). All numbers are invented; this is not calibration data. Attribute form on rdf:Description; the same values as the first sub-profile of the element form. -->
+<x:xmpmeta xmlns:x="adobe:ns:meta/">
+ <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+  <rdf:Description rdf:about=""
+    xmlns:photoshop="http://ns.adobe.com/photoshop/1.0/"
+    xmlns:stCamera="http://ns.adobe.com/photoshop/1.0/camera-profile">
+   <photoshop:CameraProfiles>
+    <rdf:Seq>
+     <rdf:li>
+      <rdf:Description stCamera:Make="Testmaker" stCamera:Model="Testmaker Q1" stCamera:Lens="TL 75mm F1.2"
+        stCamera:LensPrettyName="Testlens 75mm F1.2" stCamera:CameraPrettyName="Testmaker Q1"
+        stCamera:ImageWidth="6000" stCamera:ImageLength="4000" stCamera:FocalLength="75"
+        stCamera:ApertureValue="0.526069" stCamera:CameraRawProfile="True" stCamera:FocusDistance="3"
+        stCamera:SensorFormatFactor="1.6">
+       <stCamera:PerspectiveModel>
+        <rdf:Description stCamera:Version="2" stCamera:FocalLengthX="3.3" stCamera:FocalLengthY="3.3"
+          stCamera:ImageXCenter="0.5" stCamera:ImageYCenter="0.5" stCamera:RadialDistortParam1="0.06"
+          stCamera:RadialDistortParam2="-0.25" stCamera:RadialDistortParam3="0.12"
+          stCamera:TangentialDistortParam1="0.0003" stCamera:TangentialDistortParam2="-0.0002">
+         <stCamera:ChromaticGreenModel><rdf:Description stCamera:FocalLengthX="3.3" stCamera:FocalLengthY="3.3" stCamera:RadialDistortParam1="0.06"/></stCamera:ChromaticGreenModel>
+         <stCamera:ChromaticRedGreenModel><rdf:Description stCamera:ScaleFactor="1.0005" stCamera:RadialDistortParam1="0.002"/></stCamera:ChromaticRedGreenModel>
+         <stCamera:ChromaticBlueGreenModel><rdf:Description stCamera:ScaleFactor="0.9994" stCamera:RadialDistortParam1="-0.002"/></stCamera:ChromaticBlueGreenModel>
+         <stCamera:VignetteModel><rdf:Description stCamera:FocalLengthX="3.3" stCamera:FocalLengthY="3.3" stCamera:VignetteModelParam1="-1.6" stCamera:VignetteModelParam2="0.9" stCamera:VignetteModelParam3="-0.25"/></stCamera:VignetteModel>
+        </rdf:Description>
+       </stCamera:PerspectiveModel>
+      </rdf:Description>
+     </rdf:li>
+    </rdf:Seq>
+   </photoshop:CameraProfiles>
+  </rdf:Description>
+ </rdf:RDF>
+</x:xmpmeta>

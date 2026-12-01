@@ -1,0 +1,78 @@
+{
+ "expect": "decode: the note is the SHA-256 of the decoded little-endian Float32 bytes; reject: must be a typed rejection; validate-only: structurally valid",
+ "files": {
+  "pea-area-over.pealpha": {
+   "expect": "reject",
+   "note": "area 268,566,528 > cap"
+  },
+  "pea-bomb-trailing.pealpha": {
+   "expect": "reject",
+   "note": "tile0 valid stream + trailing bytes"
+  },
+  "pea-bomb.pealpha": {
+   "expect": "reject",
+   "note": "tile0 zlib inflates to 1048576 > declared 262144"
+  },
+  "pea-entry-decoded-lie.pealpha": {
+   "expect": "reject",
+   "note": "decoded bytes 2^32-1"
+  },
+  "pea-entry-offset-2p63.pealpha": {
+   "expect": "reject",
+   "note": "payload offset 2^63"
+  },
+  "pea-hash.pealpha": {
+   "expect": "reject",
+   "note": "tile 0 hash flipped"
+  },
+  "pea-manifest-2p40.pealpha": {
+   "expect": "reject",
+   "note": "manifest length 2^40"
+  },
+  "pea-maxarea-sparse-valid.pealpha": {
+   "expect": "validate-only",
+   "note": "valid at exactly the area cap (1 GiB decoded)"
+  },
+  "pea-tilecount.pealpha": {
+   "expect": "reject",
+   "note": "tileCount mismatch"
+  },
+  "pea-total-max.pealpha": {
+   "expect": "reject",
+   "note": "totalFileBytes 2^64-1"
+  },
+  "pea-trailing.pealpha": {
+   "expect": "reject",
+   "note": "one trailing byte"
+  },
+  "pea-truncated.pealpha": {
+   "expect": "reject",
+   "note": "truncated by 1 byte"
+  },
+  "pea-value-1p5-rehashed.pealpha": {
+   "expect": "reject",
+   "note": "coverage 1.5 with correct hash"
+  },
+  "pea-value-nan-rehashed.pealpha": {
+   "expect": "reject",
+   "note": "NaN with correct hash"
+  },
+  "pea-width-131073.pealpha": {
+   "expect": "reject",
+   "note": "side over cap"
+  },
+  "pea-width-2p31.pealpha": {
+   "expect": "reject",
+   "note": "side 2^31"
+  },
+  "py-valid-edge-257x259.pealpha": {
+   "expect": "decode",
+   "note": "f66ed531b0f9ef522d1da3bf80b6a3a9281c56cf940a0371acbdaaba499ef666"
+  },
+  "py-valid-subnormal-20x15.pealpha": {
+   "expect": "decode",
+   "note": "0e81c64de205654dc771817f3de654f4e288c60a16a4ea2fe5977e5917a927b5"
+  }
+ },
+ "source": "Q07.R15 lab src/craft_hostile.py (synthetic; no private pixels), copied 2026-10-01"
+}

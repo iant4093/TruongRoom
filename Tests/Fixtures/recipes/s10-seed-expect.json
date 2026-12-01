@@ -1,0 +1,150 @@
+{
+ "asset": "0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0",
+ "seeds": {
+  "s10-01-presence.json": {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"presence\",\"params\":{\"saturation\":-3,\"vibrance\":11},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "codec": "ok",
+   "parser": "ok"
+  },
+  "s10-02-presence-ends.json": {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"presence\",\"params\":{\"saturation\":100,\"vibrance\":-100},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "codec": "ok",
+   "parser": "ok"
+  },
+  "s10-03-mixer-color.json": {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"colorMixer\",\"params\":{\"gray\":[0,0,0,0,0,0,0,0],\"hue\":[100,0,0,0,0,0,0,-100],\"luminance\":[0,0,0,0,0,0,0,0],\"mode\":\"color\",\"saturation\":[0,-20,0,0,0,0,0,0]},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "codec": "ok",
+   "parser": "ok"
+  },
+  "s10-04-mixer-grayscale.json": {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"colorMixer\",\"params\":{\"gray\":[0,40,0,0,0,0,0,0],\"hue\":[0,0,0,0,0,0,0,0],\"luminance\":[0,0,0,0,0,0,0,0],\"mode\":\"grayscale\",\"saturation\":[0,0,0,0,0,0,0,0]},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "codec": "ok",
+   "parser": "ok"
+  },
+  "s10-05-mixer-grayscale-zero.json": {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"colorMixer\",\"params\":{\"gray\":[0,0,0,0,0,0,0,0],\"hue\":[0,0,0,0,0,0,0,0],\"luminance\":[0,0,0,0,0,0,0,0],\"mode\":\"grayscale\",\"saturation\":[0,0,0,0,0,0,0,0]},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "codec": "ok",
+   "parser": "ok"
+  },
+  "s10-06-mixer-color-stored-gray.json": {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"colorMixer\",\"params\":{\"gray\":[0,0,0,0,0,-30,0,0],\"hue\":[0,0,0,0,0,0,0,0],\"luminance\":[0,0,0,0,0,0,0,0],\"mode\":\"color\",\"saturation\":[0,0,0,0,0,0,0,0]},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "codec": "ok",
+   "parser": "ok"
+  },
+  "s10-07-tone-presence-mixer.json": {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"exposure\",\"params\":{\"ev\":0.37},\"version\":1},{\"id\":\"basicTone\",\"params\":{\"blacks\":0,\"contrast\":12,\"highlights\":0,\"shadows\":0,\"whites\":0},\"version\":1},{\"id\":\"presence\",\"params\":{\"saturation\":0,\"vibrance\":11},\"version\":1},{\"id\":\"colorMixer\",\"params\":{\"gray\":[0,0,0,0,0,0,0,0],\"hue\":[0,0,0,0,0,0,0,0],\"luminance\":[0,0,0,0,0,-50,0,0],\"mode\":\"color\",\"saturation\":[0,0,0,0,0,0,0,0]},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "codec": "ok",
+   "parser": "ok"
+  },
+  "s10-08-presence-allzero-invalid.json": {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"presence\",\"params\":{\"saturation\":0,\"vibrance\":0},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "codec": "integrity",
+   "parser": "malformed"
+  },
+  "s10-09-presence-range-invalid.json": {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"presence\",\"params\":{\"saturation\":101,\"vibrance\":0},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "codec": "integrity",
+   "parser": "malformed"
+  },
+  "s10-10-presence-fraction-invalid.json": {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"presence\",\"params\":{\"saturation\":1.5,\"vibrance\":0},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "codec": "integrity",
+   "parser": "malformed"
+  },
+  "s10-11-presence-missing-key-invalid.json": {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"presence\",\"params\":{\"vibrance\":11},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "codec": "integrity",
+   "parser": "malformed"
+  },
+  "s10-12-presence-extra-key-invalid.json": {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"presence\",\"params\":{\"clarity\":3,\"saturation\":0,\"vibrance\":11},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "codec": "integrity",
+   "parser": "malformed"
+  },
+  "s10-13-presence-twice-invalid.json": {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"presence\",\"params\":{\"saturation\":0,\"vibrance\":1},\"version\":1},{\"id\":\"presence\",\"params\":{\"saturation\":0,\"vibrance\":2},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "codec": "integrity",
+   "parser": "malformed"
+  },
+  "s10-14-presence-graph2-invalid.json": {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":2,\"maskRoots\":[],\"operations\":[{\"id\":\"presence\",\"params\":{\"saturation\":0,\"vibrance\":11},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "codec": "integrity",
+   "parser": "malformed"
+  },
+  "s10-15-presence-later-version.json": {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"presence\",\"params\":{\"saturation\":0,\"vibrance\":11},\"version\":3}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "codec": "unsupported",
+   "parser": "unsupported"
+  },
+  "s10-16-mixer-color-allzero-invalid.json": {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"colorMixer\",\"params\":{\"gray\":[0,0,0,0,0,0,0,0],\"hue\":[0,0,0,0,0,0,0,0],\"luminance\":[0,0,0,0,0,0,0,0],\"mode\":\"color\",\"saturation\":[0,0,0,0,0,0,0,0]},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "codec": "integrity",
+   "parser": "malformed"
+  },
+  "s10-17-mixer-seven-bands-invalid.json": {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"colorMixer\",\"params\":{\"gray\":[0,0,0,0,0,0,0,0],\"hue\":[0,0,0,0,0,0,0],\"luminance\":[0,0,0,0,0,0,0,0],\"mode\":\"color\",\"saturation\":[0,-20,0,0,0,0,0,0]},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "codec": "integrity",
+   "parser": "malformed"
+  },
+  "s10-18-mixer-nine-bands-invalid.json": {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"colorMixer\",\"params\":{\"gray\":[0,0,0,0,0,0,0,0,0],\"hue\":[0,0,0,0,0,0,0,0],\"luminance\":[0,0,0,0,0,0,0,0],\"mode\":\"color\",\"saturation\":[0,-20,0,0,0,0,0,0]},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "codec": "integrity",
+   "parser": "malformed"
+  },
+  "s10-19-mixer-range-invalid.json": {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"colorMixer\",\"params\":{\"gray\":[0,0,0,0,0,0,0,0],\"hue\":[0,0,0,0,0,0,0,0],\"luminance\":[0,0,0,0,0,0,0,-101],\"mode\":\"color\",\"saturation\":[0,-20,0,0,0,0,0,0]},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "codec": "integrity",
+   "parser": "malformed"
+  },
+  "s10-20-mixer-fraction-invalid.json": {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"colorMixer\",\"params\":{\"gray\":[0,0,0,0,0,0,0,0],\"hue\":[0.5,0,0,0,0,0,0,0],\"luminance\":[0,0,0,0,0,0,0,0],\"mode\":\"color\",\"saturation\":[0,-20,0,0,0,0,0,0]},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "codec": "integrity",
+   "parser": "malformed"
+  },
+  "s10-21-mixer-mode-invalid.json": {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"colorMixer\",\"params\":{\"gray\":[0,0,0,0,0,0,0,0],\"hue\":[0,0,0,0,0,0,0,0],\"luminance\":[0,0,0,0,0,0,0,0],\"mode\":\"sepia\",\"saturation\":[0,-20,0,0,0,0,0,0]},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "codec": "integrity",
+   "parser": "malformed"
+  },
+  "s10-22-mixer-mode-type-invalid.json": {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"colorMixer\",\"params\":{\"gray\":[0,0,0,0,0,0,0,0],\"hue\":[0,0,0,0,0,0,0,0],\"luminance\":[0,0,0,0,0,0,0,0],\"mode\":1,\"saturation\":[0,-20,0,0,0,0,0,0]},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "codec": "integrity",
+   "parser": "malformed"
+  },
+  "s10-23-mixer-missing-key-invalid.json": {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"colorMixer\",\"params\":{\"hue\":[0,0,0,0,0,0,0,0],\"luminance\":[0,0,0,0,0,0,0,0],\"mode\":\"color\",\"saturation\":[0,-20,0,0,0,0,0,0]},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "codec": "integrity",
+   "parser": "malformed"
+  },
+  "s10-24-mixer-extra-key-invalid.json": {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"colorMixer\",\"params\":{\"gray\":[0,0,0,0,0,0,0,0],\"hue\":[0,0,0,0,0,0,0,0],\"luminance\":[0,0,0,0,0,0,0,0],\"mode\":\"color\",\"pointColor\":[],\"saturation\":[0,-20,0,0,0,0,0,0]},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "codec": "integrity",
+   "parser": "malformed"
+  },
+  "s10-25-mixer-nested-list-invalid.json": {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"colorMixer\",\"params\":{\"gray\":[0,0,0,0,0,0,0,0],\"hue\":[[0],0,0,0,0,0,0,0],\"luminance\":[0,0,0,0,0,0,0,0],\"mode\":\"color\",\"saturation\":[0,-20,0,0,0,0,0,0]},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "codec": "integrity",
+   "parser": "malformed"
+  },
+  "s10-26-mixer-before-presence-invalid.json": {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"colorMixer\",\"params\":{\"gray\":[0,0,0,0,0,0,0,0],\"hue\":[0,0,0,0,0,0,0,0],\"luminance\":[0,0,0,0,0,0,0,0],\"mode\":\"grayscale\",\"saturation\":[0,0,0,0,0,0,0,0]},\"version\":1},{\"id\":\"presence\",\"params\":{\"saturation\":0,\"vibrance\":11},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "codec": "integrity",
+   "parser": "malformed"
+  },
+  "s10-27-mixer-graph1-invalid.json": {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":1,\"maskRoots\":[],\"operations\":[{\"id\":\"colorMixer\",\"params\":{\"gray\":[0,0,0,0,0,0,0,0],\"hue\":[0,0,0,0,0,0,0,0],\"luminance\":[0,0,0,0,0,0,0,0],\"mode\":\"grayscale\",\"saturation\":[0,0,0,0,0,0,0,0]},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "codec": "integrity",
+   "parser": "malformed"
+  },
+  "s10-28-mixer-later-version.json": {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"colorMixer\",\"params\":{\"gray\":[0,0,0,0,0,0,0,0],\"hue\":[0,0,0,0,0,0,0,0],\"luminance\":[0,0,0,0,0,0,0,0],\"mode\":\"color\",\"saturation\":[0,-20,0,0,0,0,0,0]},\"version\":2}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "codec": "unsupported",
+   "parser": "unsupported"
+  },
+  "s10-29-presence-with-reserved-look.json": {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"dehaze\",\"params\":{\"amount\":4},\"version\":2},{\"id\":\"presence\",\"params\":{\"saturation\":0,\"vibrance\":11},\"version\":1},{\"id\":\"colorMixer\",\"params\":{\"gray\":[0,0,0,0,0,0,0,0],\"hue\":[0,0,0,0,0,0,0,0],\"luminance\":[0,0,0,0,0,0,0,0],\"mode\":\"grayscale\",\"saturation\":[0,0,0,0,0,0,0,0]},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "codec": "unsupported",
+   "parser": "unsupported"
+  }
+ }
+}

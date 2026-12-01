@@ -1,0 +1,1 @@
+{"match":"all","rules":[{"field":"text","op":"contains","value":{"scope":["filename"],"text":"Café"}}],"v":1}

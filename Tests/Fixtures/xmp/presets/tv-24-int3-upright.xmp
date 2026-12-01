@@ -1,0 +1,31 @@
+<?xpacket begin="﻿" id="W5M0MpCehiHzreSzNTczkc9d"?>
+<x:xmpmeta xmlns:x="adobe:ns:meta/" x:xmptk="TruongRoom synthetic test vector">
+ <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+  <rdf:Description rdf:about=""
+    xmlns:crs="http://ns.adobe.com/camera-raw-settings/1.0/"
+    crs:PresetType="Normal"
+    crs:Cluster=""
+    crs:UUID="0000000000000000000000000000A018"
+    crs:SupportsAmount="False"
+    crs:SupportsColor="True"
+    crs:SupportsMonochrome="True"
+    crs:SupportsHighDynamicRange="True"
+    crs:SupportsNormalDynamicRange="True"
+    crs:SupportsSceneReferred="True"
+    crs:SupportsOutputReferred="True"
+    crs:RequiresRGBTables="False"
+    crs:CameraModelRestriction=""
+    crs:Copyright="TruongRoom project (MIT). Synthetic test vector; no creative intent."
+    crs:Version="15.4"
+    crs:HasSettings="True"
+    crs:ProcessVersion="15.4"
+    crs:Exposure2012="+0.10"
+    crs:PerspectiveUpright="2"
+    crs:PerspectiveVertical="+10"
+    crs:PerspectiveHorizontal="-5">
+   <crs:Name><rdf:Alt><rdf:li xml:lang="x-default">TV 24 Upright</rdf:li></rdf:Alt></crs:Name>
+   <crs:Group><rdf:Alt><rdf:li xml:lang="x-default">TruongRoom Test Vectors</rdf:li></rdf:Alt></crs:Group>
+  </rdf:Description>
+ </rdf:RDF>
+</x:xmpmeta>
+<?xpacket end="w"?>

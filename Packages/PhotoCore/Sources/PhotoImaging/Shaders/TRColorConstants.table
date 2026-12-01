@@ -1,0 +1,57 @@
+# The one table of the pinned color constants (S10; S10-S15 operator sheets 0.4, 1.1-1.3;
+# ADR-053 item 5). Scripts/gen-color-constants.sh turns it into
+#   - Swift constants: PhotoImaging/Color/ColorConstants.generated.swift (committed; the script's
+#     --check-swift fails the shader build when it is stale), and
+#   - Metal constants: TRColorConstants.generated.h (written at build time by
+#     Scripts/compile-metal.sh next to the .air; included by TRColorKernels.ci.metal).
+# No number below is typed anywhere else in product code. (*tune*) marks a constant Q06 may change
+# once, with evidence, before freeze; changing one is a new operator version.
+#
+# Format: <name> <value> [<value> ...]; names are dotted lower-case words; '#' starts a comment.
+
+# Oklab, pinned and normalized (sheet 0.4). Extended linear Rec.2020 (D65) -> LMS: Ottosson's M1
+# times the BT.2020 RGB -> XYZ matrix, each row divided by its sum, so (1, 1, 1) -> (1, 1, 1).
+oklab.m1.row0 0.6167557879 0.3601984021 0.0230458100
+oklab.m1.row1 0.2651330603 0.6358393714 0.0990275683
+oklab.m1.row2 0.1001026313 0.2039065205 0.6959908482
+# LMS' (signed cube root) -> Lab: Ottosson's M2 with the b row's residual sum absorbed into its
+# middle coefficient (0.7827717289, not 0.7827717662), so grays have a = b = 0.
+oklab.m2.row0 0.2104542553 0.7936177850 -0.0040720468
+oklab.m2.row1 1.9779984951 -2.4285922050 0.4505937099
+oklab.m2.row2 0.0259040371 0.7827717289 -0.8086757660
+
+# OP-HSL-1 (sheet 1.3): Oklab hue of the eight band centers in degrees, red ... magenta.
+band.centers 29.23 52.77 109.79 142.51 194.81 264.06 293.77 328.35
+# Neutral ramp n = S(C / 0.04).
+mixer.neutral.chroma 0.04
+# Hue: U, D = min(limit, fraction * gap) in degrees (*tune*).
+mixer.hue.fraction 0.3
+mixer.hue.limit 30
+# Luminance and B&W mix: L' = L * (1 + gain * n * sum) (*tune*).
+mixer.luminance.gain 0.3
+
+# OP-PRESENCE-1 (sheets 1.1, 1.2). Vibrance has no effect at C1 >= this chroma.
+presence.vibrance.chroma 0.25
+# Skin protection p(h) = 1 - depth * bump(dh(h, hue); 0, width), in degrees (*tune*).
+presence.skin.hue 50
+presence.skin.width 25
+presence.skin.depth 0.5
+
+# OP-GRADE-1 (S12; sheet 3, with C-11 ... C-14). The Lightroom hue (0 ... 359, a wheel with red at 0,
+# yellow at 60, green at 120, cyan at 180, blue at 240 and magenta at 300; unverified, Q-10) of the
+# eight band centers above, in the same order: the anchors of the piecewise-linear Lightroom hue ->
+# Oklab hue map. Used by the CPU only (the kernel receives resolved chroma offsets).
+grade.hue.anchors 0 30 60 120 180 240 270 300
+# Tonal pivot m = center - shift * balance / 100 (positive Balance grows the highlight share, C-11).
+grade.balance.center 0.5
+grade.balance.shift 0.25
+# Half width h = scale * (floor + (1 - floor) * blending / 100); the luminance weights use blending 100.
+grade.blending.floor 0.05
+grade.width.scale 0.5
+# Gap between the shadow and highlight thresholds: w_S = 1 - S((L - m + beta) / h), w_H = S((L - m - beta) / h) (*tune*).
+grade.tone.beta 0.1
+# Chroma offset per unit saturation (*tune*), and black protection q(L) = S(L / width) (*tune*, C-13).
+grade.chroma.gain 0.08
+grade.black.width 0.15
+# Luminance offset per unit luminance (*tune*, C-14).
+grade.luminance.gain 0.1

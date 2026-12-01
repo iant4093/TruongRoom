@@ -1,0 +1,13 @@
+{
+ "01-empty.json": "ok",
+ "02-two-profiles.json": "ok",
+ "03-pretty-unicode.json": "ok",
+ "04-newer-format.json": "unsupported",
+ "05-duplicate-hash.json": "integrity",
+ "06-path-as-file-name.json": "malformed",
+ "07-uppercase-hash.json": "malformed",
+ "08-zero-sub-profiles.json": "malformed",
+ "09-unknown-key.json": "malformed",
+ "10-duplicate-key.json": "malformed",
+ "11-negative-date.json": "malformed"
+}

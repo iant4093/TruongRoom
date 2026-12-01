@@ -1,0 +1,189 @@
+{
+ "amountRange": [
+  0,
+  20
+ ],
+ "asset": "0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0",
+ "defaults": {
+  "greenAmount": 0,
+  "greenHueHi": 60,
+  "greenHueLo": 40,
+  "purpleAmount": 0,
+  "purpleHueHi": 70,
+  "purpleHueLo": 30
+ },
+ "hueRange": [
+  0,
+  100
+ ],
+ "recipes": [
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"defringe\",\"params\":{\"greenAmount\":0,\"greenHueHi\":60,\"greenHueLo\":40,\"purpleAmount\":5,\"purpleHueHi\":70,\"purpleHueLo\":30},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "defringe": {
+    "greenAmount": 0,
+    "greenHueHi": 60,
+    "greenHueLo": 40,
+    "purpleAmount": 5,
+    "purpleHueHi": 70,
+    "purpleHueLo": 30
+   },
+   "kinds": [
+    "defringe"
+   ],
+   "name": "purple-amount",
+   "note": "the brief's example: Purple Amount 5 at the default windows",
+   "operation": "{\"id\":\"defringe\",\"params\":{\"greenAmount\":0,\"greenHueHi\":60,\"greenHueLo\":40,\"purpleAmount\":5,\"purpleHueHi\":70,\"purpleHueLo\":30},\"version\":1}",
+   "renders": true
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"defringe\",\"params\":{\"greenAmount\":20,\"greenHueHi\":60,\"greenHueLo\":40,\"purpleAmount\":0,\"purpleHueHi\":70,\"purpleHueLo\":30},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "defringe": {
+    "greenAmount": 20,
+    "greenHueHi": 60,
+    "greenHueLo": 40,
+    "purpleAmount": 0,
+    "purpleHueHi": 70,
+    "purpleHueLo": 30
+   },
+   "kinds": [
+    "defringe"
+   ],
+   "name": "green-amount",
+   "note": "",
+   "operation": "{\"id\":\"defringe\",\"params\":{\"greenAmount\":20,\"greenHueHi\":60,\"greenHueLo\":40,\"purpleAmount\":0,\"purpleHueHi\":70,\"purpleHueLo\":30},\"version\":1}",
+   "renders": true
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"defringe\",\"params\":{\"greenAmount\":7,\"greenHueHi\":90,\"greenHueLo\":10,\"purpleAmount\":12,\"purpleHueHi\":85,\"purpleHueLo\":20},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "defringe": {
+    "greenAmount": 7,
+    "greenHueHi": 90,
+    "greenHueLo": 10,
+    "purpleAmount": 12,
+    "purpleHueHi": 85,
+    "purpleHueLo": 20
+   },
+   "kinds": [
+    "defringe"
+   ],
+   "name": "both-amounts-moved-windows",
+   "note": "",
+   "operation": "{\"id\":\"defringe\",\"params\":{\"greenAmount\":7,\"greenHueHi\":90,\"greenHueLo\":10,\"purpleAmount\":12,\"purpleHueHi\":85,\"purpleHueLo\":20},\"version\":1}",
+   "renders": true
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"defringe\",\"params\":{\"greenAmount\":0,\"greenHueHi\":60,\"greenHueLo\":40,\"purpleAmount\":0,\"purpleHueHi\":62,\"purpleHueLo\":42},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "defringe": {
+    "greenAmount": 0,
+    "greenHueHi": 60,
+    "greenHueLo": 40,
+    "purpleAmount": 0,
+    "purpleHueHi": 62,
+    "purpleHueLo": 42
+   },
+   "kinds": [
+    "defringe"
+   ],
+   "name": "window-only",
+   "note": "a moved hue window with both amounts 0: stored (recipe identity is not render identity), no graph node (DF-1)",
+   "operation": "{\"id\":\"defringe\",\"params\":{\"greenAmount\":0,\"greenHueHi\":60,\"greenHueLo\":40,\"purpleAmount\":0,\"purpleHueHi\":62,\"purpleHueLo\":42},\"version\":1}",
+   "renders": false
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"defringe\",\"params\":{\"greenAmount\":0,\"greenHueHi\":100,\"greenHueLo\":0,\"purpleAmount\":0,\"purpleHueHi\":70,\"purpleHueLo\":30},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "defringe": {
+    "greenAmount": 0,
+    "greenHueHi": 100,
+    "greenHueLo": 0,
+    "purpleAmount": 0,
+    "purpleHueHi": 70,
+    "purpleHueLo": 30
+   },
+   "kinds": [
+    "defringe"
+   ],
+   "name": "green-window-only",
+   "note": "",
+   "operation": "{\"id\":\"defringe\",\"params\":{\"greenAmount\":0,\"greenHueHi\":100,\"greenHueLo\":0,\"purpleAmount\":0,\"purpleHueHi\":70,\"purpleHueLo\":30},\"version\":1}",
+   "renders": false
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"defringe\",\"params\":{\"greenAmount\":0,\"greenHueHi\":60,\"greenHueLo\":40,\"purpleAmount\":3,\"purpleHueHi\":50,\"purpleHueLo\":50},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "defringe": {
+    "greenAmount": 0,
+    "greenHueHi": 60,
+    "greenHueLo": 40,
+    "purpleAmount": 3,
+    "purpleHueHi": 50,
+    "purpleHueLo": 50
+   },
+   "kinds": [
+    "defringe"
+   ],
+   "name": "equal-endpoints",
+   "note": "a window that is its two feathers only",
+   "operation": "{\"id\":\"defringe\",\"params\":{\"greenAmount\":0,\"greenHueHi\":60,\"greenHueLo\":40,\"purpleAmount\":3,\"purpleHueHi\":50,\"purpleHueLo\":50},\"version\":1}",
+   "renders": true
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"defringe\",\"params\":{\"greenAmount\":20,\"greenHueHi\":100,\"greenHueLo\":0,\"purpleAmount\":20,\"purpleHueHi\":100,\"purpleHueLo\":0},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "defringe": {
+    "greenAmount": 20,
+    "greenHueHi": 100,
+    "greenHueLo": 0,
+    "purpleAmount": 20,
+    "purpleHueHi": 100,
+    "purpleHueLo": 0
+   },
+   "kinds": [
+    "defringe"
+   ],
+   "name": "range-ends",
+   "note": "",
+   "operation": "{\"id\":\"defringe\",\"params\":{\"greenAmount\":20,\"greenHueHi\":100,\"greenHueLo\":0,\"purpleAmount\":20,\"purpleHueHi\":100,\"purpleHueLo\":0},\"version\":1}",
+   "renders": true
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"defringe\",\"params\":{\"greenAmount\":0,\"greenHueHi\":60,\"greenHueLo\":40,\"purpleAmount\":5,\"purpleHueHi\":62,\"purpleHueLo\":42},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "defringe": {
+    "greenAmount": 0,
+    "greenHueHi": 60,
+    "greenHueLo": 40,
+    "purpleAmount": 5,
+    "purpleHueHi": 62,
+    "purpleHueLo": 42
+   },
+   "kinds": [
+    "defringe"
+   ],
+   "name": "sampled",
+   "note": "what the fringe eyedropper writes for a hue of 302 degrees",
+   "operation": "{\"id\":\"defringe\",\"params\":{\"greenAmount\":0,\"greenHueHi\":60,\"greenHueLo\":40,\"purpleAmount\":5,\"purpleHueHi\":62,\"purpleHueLo\":42},\"version\":1}",
+   "renders": true
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"exposure\",\"params\":{\"ev\":0.37},\"version\":1},{\"id\":\"caAuto\",\"params\":{\"enabled\":true,\"resolved\":{\"c1B\":-0.00029,\"c1R\":0.00031,\"c3B\":-0.00021,\"c3R\":0.00019,\"status\":\"estimated\"}},\"version\":1},{\"id\":\"perspective\",\"params\":{\"aspect\":0,\"horizontal\":0,\"rotate\":0,\"scale\":100,\"vertical\":-24,\"x\":0,\"y\":0},\"version\":1},{\"id\":\"crop\",\"params\":{\"angle\":0,\"aspect\":\"free\",\"bottom\":0.9,\"constrain\":true,\"flipH\":false,\"left\":0.1,\"quarterTurns\":0,\"right\":0.9,\"top\":0.1},\"version\":1},{\"id\":\"defringe\",\"params\":{\"greenAmount\":0,\"greenHueHi\":60,\"greenHueLo\":40,\"purpleAmount\":8,\"purpleHueHi\":70,\"purpleHueLo\":30},\"version\":1},{\"id\":\"postCropVignette\",\"params\":{\"amount\":-30,\"feather\":50,\"highlights\":0,\"midpoint\":50,\"roundness\":0,\"style\":\"highlightPriority\"},\"version\":1},{\"id\":\"grain\",\"params\":{\"amount\":25,\"roughness\":50,\"seed\":1653368407,\"size\":25},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "defringe": {
+    "greenAmount": 0,
+    "greenHueHi": 60,
+    "greenHueLo": 40,
+    "purpleAmount": 8,
+    "purpleHueHi": 70,
+    "purpleHueLo": 30
+   },
+   "kinds": [
+    "exposure",
+    "caAuto",
+    "perspective",
+    "crop",
+    "defringe",
+    "postCropVignette",
+    "grain"
+   ],
+   "name": "with-geometry-and-effects",
+   "note": "canonical order: exposure, caAuto, perspective, crop, defringe, postCropVignette, grain",
+   "operation": "{\"id\":\"defringe\",\"params\":{\"greenAmount\":0,\"greenHueHi\":60,\"greenHueLo\":40,\"purpleAmount\":8,\"purpleHueHi\":70,\"purpleHueLo\":30},\"version\":1}",
+   "renders": true
+  }
+ ]
+}

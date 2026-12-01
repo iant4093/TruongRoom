@@ -1,0 +1,359 @@
+{
+ "asset": "0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0",
+ "detailBandDefaults": {
+  "clarity": 0,
+  "texture": 0
+ },
+ "fixtures": [
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "codec": "ok",
+   "dehaze": null,
+   "detailBand": null,
+   "detailBandNode": false,
+   "detailBandVersion": null,
+   "exposureHundredths": 0,
+   "graphVersion": 3,
+   "name": "defaults-v3",
+   "noiseReduction": null,
+   "note": "Clarity and Texture at 0: no operation (the bytes of a recipe without it)",
+   "parser": "ok",
+   "pinned": true,
+   "sharpen": null,
+   "tone": {
+    "blacks": 0,
+    "contrast": 0,
+    "highlights": 0,
+    "shadows": 0,
+    "whites": 0
+   },
+   "whiteBalance": null
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"detailBand\",\"params\":{\"clarity\":0,\"texture\":50},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "codec": "ok",
+   "dehaze": null,
+   "detailBand": {
+    "clarity": 0,
+    "texture": 50
+   },
+   "detailBandNode": true,
+   "detailBandVersion": 1,
+   "exposureHundredths": 0,
+   "graphVersion": 3,
+   "name": "texture-50-v3",
+   "noiseReduction": null,
+   "note": "",
+   "parser": "ok",
+   "pinned": true,
+   "sharpen": null,
+   "tone": {
+    "blacks": 0,
+    "contrast": 0,
+    "highlights": 0,
+    "shadows": 0,
+    "whites": 0
+   },
+   "whiteBalance": null
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"detailBand\",\"params\":{\"clarity\":-20,\"texture\":0},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "codec": "ok",
+   "dehaze": null,
+   "detailBand": {
+    "clarity": -20,
+    "texture": 0
+   },
+   "detailBandNode": true,
+   "detailBandVersion": 1,
+   "exposureHundredths": 0,
+   "graphVersion": 3,
+   "name": "clarity-minus-20-v3",
+   "noiseReduction": null,
+   "note": "",
+   "parser": "ok",
+   "pinned": true,
+   "sharpen": null,
+   "tone": {
+    "blacks": 0,
+    "contrast": 0,
+    "highlights": 0,
+    "shadows": 0,
+    "whites": 0
+   },
+   "whiteBalance": null
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"detailBand\",\"params\":{\"clarity\":-12,\"texture\":11},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "codec": "ok",
+   "dehaze": null,
+   "detailBand": {
+    "clarity": -12,
+    "texture": 11
+   },
+   "detailBandNode": true,
+   "detailBandVersion": 1,
+   "exposureHundredths": 0,
+   "graphVersion": 3,
+   "name": "typical-v3",
+   "noiseReduction": null,
+   "note": "synthetic values in the range of the user's catalog (Texture -10\u2026+11, Clarity -17\u2026+8)",
+   "parser": "ok",
+   "pinned": true,
+   "sharpen": null,
+   "tone": {
+    "blacks": 0,
+    "contrast": 0,
+    "highlights": 0,
+    "shadows": 0,
+    "whites": 0
+   },
+   "whiteBalance": null
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"detailBand\",\"params\":{\"clarity\":100,\"texture\":100},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "codec": "ok",
+   "dehaze": null,
+   "detailBand": {
+    "clarity": 100,
+    "texture": 100
+   },
+   "detailBandNode": true,
+   "detailBandVersion": 1,
+   "exposureHundredths": 0,
+   "graphVersion": 3,
+   "name": "high-ends-v3",
+   "noiseReduction": null,
+   "note": "",
+   "parser": "ok",
+   "pinned": true,
+   "sharpen": null,
+   "tone": {
+    "blacks": 0,
+    "contrast": 0,
+    "highlights": 0,
+    "shadows": 0,
+    "whites": 0
+   },
+   "whiteBalance": null
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"detailBand\",\"params\":{\"clarity\":-100,\"texture\":-100},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "codec": "ok",
+   "dehaze": null,
+   "detailBand": {
+    "clarity": -100,
+    "texture": -100
+   },
+   "detailBandNode": true,
+   "detailBandVersion": 1,
+   "exposureHundredths": 0,
+   "graphVersion": 3,
+   "name": "low-ends-v3",
+   "noiseReduction": null,
+   "note": "",
+   "parser": "ok",
+   "pinned": true,
+   "sharpen": null,
+   "tone": {
+    "blacks": 0,
+    "contrast": 0,
+    "highlights": 0,
+    "shadows": 0,
+    "whites": 0
+   },
+   "whiteBalance": null
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"whiteBalance\",\"params\":{\"mode\":\"custom\",\"temperature\":5300,\"tint\":16},\"version\":1},{\"id\":\"noiseReduction\",\"params\":{\"color\":60,\"colorDetail\":50,\"colorSmoothness\":50,\"luminance\":0,\"luminanceContrast\":0,\"luminanceDetail\":50},\"version\":1},{\"id\":\"exposure\",\"params\":{\"ev\":0.37},\"version\":1},{\"id\":\"detailBand\",\"params\":{\"clarity\":-12,\"texture\":11},\"version\":1},{\"id\":\"basicTone\",\"params\":{\"blacks\":-5,\"contrast\":12,\"highlights\":0,\"shadows\":0,\"whites\":9},\"version\":1},{\"id\":\"sharpen\",\"params\":{\"amount\":60,\"detail\":36,\"masking\":30,\"radiusTenths\":12},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "codec": "ok",
+   "dehaze": null,
+   "detailBand": {
+    "clarity": -12,
+    "texture": 11
+   },
+   "detailBandNode": true,
+   "detailBandVersion": 1,
+   "exposureHundredths": 37,
+   "graphVersion": 3,
+   "name": "band-with-everything-v3",
+   "noiseReduction": {
+    "color": 60,
+    "colorDetail": 50,
+    "colorSmoothness": 50,
+    "luminance": 0,
+    "luminanceContrast": 0,
+    "luminanceDetail": 50
+   },
+   "note": "canonical order: whiteBalance, noiseReduction, exposure, detailBand (8th kind), basicTone, sharpen",
+   "parser": "ok",
+   "pinned": true,
+   "sharpen": {
+    "amount": 60,
+    "detail": 36,
+    "masking": 30,
+    "radiusTenths": 12
+   },
+   "tone": {
+    "blacks": -5,
+    "contrast": 12,
+    "highlights": 0,
+    "shadows": 0,
+    "whites": 9
+   },
+   "whiteBalance": {
+    "mode": "custom",
+    "temperature": 5300,
+    "tint": 16
+   }
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"exposure\",\"params\":{\"ev\":-1.5},\"version\":1},{\"id\":\"detailBand\",\"params\":{\"clarity\":0,\"texture\":30},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "codec": "ok",
+   "dehaze": null,
+   "detailBand": {
+    "clarity": 0,
+    "texture": 30
+   },
+   "detailBandNode": true,
+   "detailBandVersion": 1,
+   "exposureHundredths": -150,
+   "graphVersion": 3,
+   "name": "band-exposure-v3",
+   "noiseReduction": null,
+   "note": "exposure before detailBand: Clarity's base is exposure-equivariant",
+   "parser": "ok",
+   "pinned": true,
+   "sharpen": null,
+   "tone": {
+    "blacks": 0,
+    "contrast": 0,
+    "highlights": 0,
+    "shadows": 0,
+    "whites": 0
+   },
+   "whiteBalance": null
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"detailBand\",\"params\":{\"clarity\":0,\"texture\":50},\"version\":2}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "codec": "unsupported",
+   "dehaze": null,
+   "detailBand": {
+    "clarity": 0,
+    "texture": 50
+   },
+   "detailBandNode": true,
+   "detailBandVersion": 2,
+   "exposureHundredths": 0,
+   "graphVersion": 3,
+   "name": "band-v2-texture-50-v3",
+   "noiseReduction": null,
+   "note": "detailBand version 2 (ADR-095.3: OP-DETAIL-BAND-2; an internal operator since ADR-134; unsupported while DetailBandV2Switch is off)",
+   "parser": "unsupported",
+   "pinned": true,
+   "sharpen": null,
+   "tone": {
+    "blacks": 0,
+    "contrast": 0,
+    "highlights": 0,
+    "shadows": 0,
+    "whites": 0
+   },
+   "whiteBalance": null
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"whiteBalance\",\"params\":{\"mode\":\"custom\",\"temperature\":5300,\"tint\":16},\"version\":1},{\"id\":\"noiseReduction\",\"params\":{\"color\":60,\"colorDetail\":50,\"colorSmoothness\":50,\"luminance\":0,\"luminanceContrast\":0,\"luminanceDetail\":50},\"version\":1},{\"id\":\"exposure\",\"params\":{\"ev\":0.37},\"version\":1},{\"id\":\"detailBand\",\"params\":{\"clarity\":-12,\"texture\":11},\"version\":2},{\"id\":\"basicTone\",\"params\":{\"blacks\":-5,\"contrast\":12,\"highlights\":0,\"shadows\":0,\"whites\":9},\"version\":1},{\"id\":\"sharpen\",\"params\":{\"amount\":60,\"detail\":36,\"masking\":30,\"radiusTenths\":12},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "codec": "unsupported",
+   "dehaze": null,
+   "detailBand": {
+    "clarity": -12,
+    "texture": 11
+   },
+   "detailBandNode": true,
+   "detailBandVersion": 2,
+   "exposureHundredths": 37,
+   "graphVersion": 3,
+   "name": "band-v2-everything-v3",
+   "noiseReduction": {
+    "color": 60,
+    "colorDetail": 50,
+    "colorSmoothness": 50,
+    "luminance": 0,
+    "luminanceContrast": 0,
+    "luminanceDetail": 50
+   },
+   "note": "version 2 in the canonical order",
+   "parser": "unsupported",
+   "pinned": true,
+   "sharpen": {
+    "amount": 60,
+    "detail": 36,
+    "masking": 30,
+    "radiusTenths": 12
+   },
+   "tone": {
+    "blacks": -5,
+    "contrast": 12,
+    "highlights": 0,
+    "shadows": 0,
+    "whites": 9
+   },
+   "whiteBalance": {
+    "mode": "custom",
+    "temperature": 5300,
+    "tint": 16
+   }
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"dehaze\",\"params\":{\"amount\":16},\"version\":2}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "codec": "unsupported",
+   "dehaze": 16,
+   "detailBand": null,
+   "detailBandNode": false,
+   "detailBandVersion": null,
+   "exposureHundredths": 0,
+   "graphVersion": 3,
+   "name": "dehaze-reserved-v3",
+   "noiseReduction": null,
+   "note": "a Dehaze version this build does not render (2; ADR-130 ships version 1): refused, never rendered as amount 0",
+   "parser": "unsupported",
+   "pinned": true,
+   "sharpen": null,
+   "tone": {
+    "blacks": 0,
+    "contrast": 0,
+    "highlights": 0,
+    "shadows": 0,
+    "whites": 0
+   },
+   "whiteBalance": null
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"dehaze\",\"params\":{\"amount\":4},\"version\":2},{\"id\":\"detailBand\",\"params\":{\"clarity\":8,\"texture\":11},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "codec": "unsupported",
+   "dehaze": 4,
+   "detailBand": {
+    "clarity": 8,
+    "texture": 11
+   },
+   "detailBandNode": true,
+   "detailBandVersion": 1,
+   "exposureHundredths": 0,
+   "graphVersion": 3,
+   "name": "dehaze-with-band-v3",
+   "noiseReduction": null,
+   "note": "a later Dehaze version with Clarity/Texture: refused whole, never partly rendered",
+   "parser": "unsupported",
+   "pinned": true,
+   "sharpen": null,
+   "tone": {
+    "blacks": 0,
+    "contrast": 0,
+    "highlights": 0,
+    "shadows": 0,
+    "whites": 0
+   },
+   "whiteBalance": null
+  }
+ ]
+}

@@ -1,0 +1,1 @@
+s = { a = os.execute("x") }

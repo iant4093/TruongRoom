@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+  Exactly the entitlements listed in docs/34-release-installation-and-operations.md,
+  "Sandbox and file-access specifics". No other entitlement without an ADR.
+  network.client exists solely for the future explicit-click downloader (ADR-032);
+  S01 contains no network code.
+  ADR-142 (Settings ▸ Lens Profiles ▸ Find Adobe Lens Profiles on This Mac, user-clicked only): read-only access to
+  exactly ~/Library/Application Support/Adobe/CameraRaw/LensProfiles/ (Adobe DNG Converter's and Camera Raw's per-user
+  lens-profile folder). The all-users folder (/Library/Application Support/Adobe/CameraRaw/LensProfiles/) needs no
+  exception: the App Sandbox profile allows reading /Library except a few denied subfolders. Measured 2026-11-23
+  (ADR-142 item 7; lab e-lens-adobe-2026-11-23, results/sandbox-controls.jsonl): a probe signed with exactly this file
+  listed and read Adobe's 3,652 installed profiles there and could not write; ~/Desktop, ~/Documents, /Library/Caches
+  and /Library/Preferences were refused (EPERM). Hosted tests cannot show this: test builds get a read-only "/" exception.
+  Nothing else.
+-->
+<plist version="1.0">
+<dict>
+	<key>com.apple.security.app-sandbox</key>
+	<true/>
+	<key>com.apple.security.assets.pictures.read-write</key>
+	<true/>
+	<key>com.apple.security.files.bookmarks.app-scope</key>
+	<true/>
+	<key>com.apple.security.files.user-selected.read-write</key>
+	<true/>
+	<key>com.apple.security.network.client</key>
+	<true/>
+	<key>com.apple.security.temporary-exception.files.home-relative-path.read-only</key>
+	<array>
+		<string>/Library/Application Support/Adobe/CameraRaw/LensProfiles/</string>
+	</array>
+</dict>
+</plist>

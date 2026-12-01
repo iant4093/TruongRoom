@@ -1,0 +1,1 @@
+{"match":"all","rules":[{"field":"text","op":"contains","value":{"scope":["camera","filename","lens"],"text":"IMG_"}},{"group":{"match":"any","rules":[{"field":"pick","op":"==","value":"rejected"},{"field":"pick","op":"==","value":"picked"}]}},{"field":"rating","op":">=","value":3},{"field":"colorLabel","op":"in","value":["red"]},{"field":"edited","op":"==","value":false}],"v":1}

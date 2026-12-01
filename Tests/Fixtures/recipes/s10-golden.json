@@ -1,0 +1,803 @@
+{
+ "asset": "0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0",
+ "recipes": [
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"presence\",\"params\":{\"saturation\":0,\"vibrance\":11},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "exposureHundredths": 0,
+   "graphVersion": 3,
+   "kinds": [
+    "presence"
+   ],
+   "mixer": {
+    "gray": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "hue": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "luminance": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "mode": "color",
+    "saturation": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "mixerNode": false,
+   "name": "presence-vibrance",
+   "note": "one field; the other is written as 0",
+   "presence": {
+    "saturation": 0,
+    "vibrance": 11
+   },
+   "presenceNode": true,
+   "tone": {
+    "blacks": 0,
+    "contrast": 0,
+    "highlights": 0,
+    "shadows": 0,
+    "whites": 0
+   }
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"presence\",\"params\":{\"saturation\":-3,\"vibrance\":11},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "exposureHundredths": 0,
+   "graphVersion": 3,
+   "kinds": [
+    "presence"
+   ],
+   "mixer": {
+    "gray": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "hue": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "luminance": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "mode": "color",
+    "saturation": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "mixerNode": false,
+   "name": "presence-both",
+   "note": "the sheet's example values (0.10)",
+   "presence": {
+    "saturation": -3,
+    "vibrance": 11
+   },
+   "presenceNode": true,
+   "tone": {
+    "blacks": 0,
+    "contrast": 0,
+    "highlights": 0,
+    "shadows": 0,
+    "whites": 0
+   }
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"presence\",\"params\":{\"saturation\":-100,\"vibrance\":100},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "exposureHundredths": 0,
+   "graphVersion": 3,
+   "kinds": [
+    "presence"
+   ],
+   "mixer": {
+    "gray": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "hue": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "luminance": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "mode": "color",
+    "saturation": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "mixerNode": false,
+   "name": "presence-extremes",
+   "note": "",
+   "presence": {
+    "saturation": -100,
+    "vibrance": 100
+   },
+   "presenceNode": true,
+   "tone": {
+    "blacks": 0,
+    "contrast": 0,
+    "highlights": 0,
+    "shadows": 0,
+    "whites": 0
+   }
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"colorMixer\",\"params\":{\"gray\":[0,0,0,0,0,0,0,0],\"hue\":[0,5,0,0,0,0,0,0],\"luminance\":[0,0,0,0,0,-50,0,0],\"mode\":\"color\",\"saturation\":[0,-20,0,0,0,15,0,0]},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "exposureHundredths": 0,
+   "graphVersion": 3,
+   "kinds": [
+    "colorMixer"
+   ],
+   "mixer": {
+    "gray": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "hue": [
+     0,
+     5,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "luminance": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     -50,
+     0,
+     0
+    ],
+    "mode": "color",
+    "saturation": [
+     0,
+     -20,
+     0,
+     0,
+     0,
+     15,
+     0,
+     0
+    ]
+   },
+   "mixerNode": true,
+   "name": "mixer-hsl",
+   "note": "",
+   "presence": {
+    "saturation": 0,
+    "vibrance": 0
+   },
+   "presenceNode": false,
+   "tone": {
+    "blacks": 0,
+    "contrast": 0,
+    "highlights": 0,
+    "shadows": 0,
+    "whites": 0
+   }
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"colorMixer\",\"params\":{\"gray\":[0,0,0,0,0,0,0,0],\"hue\":[100,-100,100,-100,100,-100,100,-100],\"luminance\":[0,0,0,0,0,0,0,0],\"mode\":\"color\",\"saturation\":[0,0,0,0,0,0,0,0]},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "exposureHundredths": 0,
+   "graphVersion": 3,
+   "kinds": [
+    "colorMixer"
+   ],
+   "mixer": {
+    "gray": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "hue": [
+     100,
+     -100,
+     100,
+     -100,
+     100,
+     -100,
+     100,
+     -100
+    ],
+    "luminance": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "mode": "color",
+    "saturation": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "mixerNode": true,
+   "name": "mixer-hue-extremes",
+   "note": "",
+   "presence": {
+    "saturation": 0,
+    "vibrance": 0
+   },
+   "presenceNode": false,
+   "tone": {
+    "blacks": 0,
+    "contrast": 0,
+    "highlights": 0,
+    "shadows": 0,
+    "whites": 0
+   }
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"colorMixer\",\"params\":{\"gray\":[0,0,0,0,0,0,0,0],\"hue\":[0,0,0,0,0,0,0,0],\"luminance\":[0,0,0,0,0,0,0,0],\"mode\":\"grayscale\",\"saturation\":[0,0,0,0,0,0,0,0]},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "exposureHundredths": 0,
+   "graphVersion": 3,
+   "kinds": [
+    "colorMixer"
+   ],
+   "mixer": {
+    "gray": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "hue": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "luminance": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "mode": "grayscale",
+    "saturation": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "mixerNode": true,
+   "name": "mixer-grayscale-zero-mix",
+   "note": "Black & White with the mix at zero: the operation is present and renders (never identity)",
+   "presence": {
+    "saturation": 0,
+    "vibrance": 0
+   },
+   "presenceNode": false,
+   "tone": {
+    "blacks": 0,
+    "contrast": 0,
+    "highlights": 0,
+    "shadows": 0,
+    "whites": 0
+   }
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"colorMixer\",\"params\":{\"gray\":[0,40,0,0,0,-30,0,0],\"hue\":[0,0,0,0,0,0,0,0],\"luminance\":[0,0,0,0,0,0,0,0],\"mode\":\"grayscale\",\"saturation\":[0,0,0,0,0,0,0,0]},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "exposureHundredths": 0,
+   "graphVersion": 3,
+   "kinds": [
+    "colorMixer"
+   ],
+   "mixer": {
+    "gray": [
+     0,
+     40,
+     0,
+     0,
+     0,
+     -30,
+     0,
+     0
+    ],
+    "hue": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "luminance": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "mode": "grayscale",
+    "saturation": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "mixerNode": true,
+   "name": "mixer-grayscale-mix",
+   "note": "",
+   "presence": {
+    "saturation": 0,
+    "vibrance": 0
+   },
+   "presenceNode": false,
+   "tone": {
+    "blacks": 0,
+    "contrast": 0,
+    "highlights": 0,
+    "shadows": 0,
+    "whites": 0
+   }
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"colorMixer\",\"params\":{\"gray\":[0,40,0,0,0,0,0,0],\"hue\":[0,0,0,0,0,0,0,0],\"luminance\":[0,0,0,0,0,0,0,0],\"mode\":\"color\",\"saturation\":[0,0,0,0,0,0,0,0]},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "exposureHundredths": 0,
+   "graphVersion": 3,
+   "kinds": [
+    "colorMixer"
+   ],
+   "mixer": {
+    "gray": [
+     0,
+     40,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "hue": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "luminance": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "mode": "color",
+    "saturation": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "mixerNode": false,
+   "name": "mixer-color-with-stored-gray",
+   "note": "recipe identity is not render identity (0.6): the B&W mix is stored in Color, and there is no graph node",
+   "presence": {
+    "saturation": 0,
+    "vibrance": 0
+   },
+   "presenceNode": false,
+   "tone": {
+    "blacks": 0,
+    "contrast": 0,
+    "highlights": 0,
+    "shadows": 0,
+    "whites": 0
+   }
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"colorMixer\",\"params\":{\"gray\":[0,40,0,0,0,0,0,0],\"hue\":[10,0,0,0,0,0,0,0],\"luminance\":[0,0,0,0,0,0,0,0],\"mode\":\"grayscale\",\"saturation\":[0,0,0,0,-5,0,0,0]},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "exposureHundredths": 0,
+   "graphVersion": 3,
+   "kinds": [
+    "colorMixer"
+   ],
+   "mixer": {
+    "gray": [
+     0,
+     40,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "hue": [
+     10,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "luminance": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "mode": "grayscale",
+    "saturation": [
+     0,
+     0,
+     0,
+     0,
+     -5,
+     0,
+     0,
+     0
+    ]
+   },
+   "mixerNode": true,
+   "name": "mixer-grayscale-with-stored-hsl",
+   "note": "the HSL values are stored in Black & White and are inert there",
+   "presence": {
+    "saturation": 0,
+    "vibrance": 0
+   },
+   "presenceNode": false,
+   "tone": {
+    "blacks": 0,
+    "contrast": 0,
+    "highlights": 0,
+    "shadows": 0,
+    "whites": 0
+   }
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"presence\",\"params\":{\"saturation\":-3,\"vibrance\":11},\"version\":1},{\"id\":\"colorMixer\",\"params\":{\"gray\":[0,0,0,0,0,0,0,0],\"hue\":[0,0,0,0,0,0,0,0],\"luminance\":[0,0,0,0,0,0,0,0],\"mode\":\"color\",\"saturation\":[0,-20,0,0,0,0,0,0]},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "exposureHundredths": 0,
+   "graphVersion": 3,
+   "kinds": [
+    "presence",
+    "colorMixer"
+   ],
+   "mixer": {
+    "gray": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "hue": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "luminance": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "mode": "color",
+    "saturation": [
+     0,
+     -20,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "mixerNode": true,
+   "name": "presence-mixer",
+   "note": "canonical order: presence (10th kind), then colorMixer (12th kind)",
+   "presence": {
+    "saturation": -3,
+    "vibrance": 11
+   },
+   "presenceNode": true,
+   "tone": {
+    "blacks": 0,
+    "contrast": 0,
+    "highlights": 0,
+    "shadows": 0,
+    "whites": 0
+   }
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"exposure\",\"params\":{\"ev\":0.37},\"version\":1},{\"id\":\"basicTone\",\"params\":{\"blacks\":-5,\"contrast\":12,\"highlights\":0,\"shadows\":0,\"whites\":9},\"version\":1},{\"id\":\"presence\",\"params\":{\"saturation\":-3,\"vibrance\":11},\"version\":1},{\"id\":\"colorMixer\",\"params\":{\"gray\":[0,0,0,0,0,0,0,0],\"hue\":[0,5,0,0,0,0,0,0],\"luminance\":[0,0,0,0,0,-50,0,0],\"mode\":\"color\",\"saturation\":[0,0,0,0,0,0,0,0]},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "exposureHundredths": 37,
+   "graphVersion": 3,
+   "kinds": [
+    "exposure",
+    "basicTone",
+    "presence",
+    "colorMixer"
+   ],
+   "mixer": {
+    "gray": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "hue": [
+     0,
+     5,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "luminance": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     -50,
+     0,
+     0
+    ],
+    "mode": "color",
+    "saturation": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "mixerNode": true,
+   "name": "all-four",
+   "note": "every operation this build renders, in the canonical order",
+   "presence": {
+    "saturation": -3,
+    "vibrance": 11
+   },
+   "presenceNode": true,
+   "tone": {
+    "blacks": -5,
+    "contrast": 12,
+    "highlights": 0,
+    "shadows": 0,
+    "whites": 9
+   }
+  },
+  {
+   "bytes": "{\"acceptedArtifacts\":[],\"graphVersion\":3,\"maskRoots\":[],\"operations\":[{\"id\":\"basicTone\",\"params\":{\"blacks\":4,\"contrast\":8,\"highlights\":0,\"shadows\":0,\"whites\":-6},\"version\":1},{\"id\":\"presence\",\"params\":{\"saturation\":-5,\"vibrance\":18},\"version\":1},{\"id\":\"colorMixer\",\"params\":{\"gray\":[0,0,0,0,0,0,0,0],\"hue\":[4,-6,-12,20,-8,0,0,0],\"luminance\":[0,6,10,-8,0,-14,5,3],\"mode\":\"color\",\"saturation\":[-4,-9,-30,-45,-20,-12,0,0]},\"version\":1}],\"profileDependencies\":[],\"providerConfig\":{\"decoderSelection\":\"pinned\",\"decoderVersion\":\"9\",\"kind\":\"cameraRaw\",\"providerID\":\"apple.cirawfilter\"},\"schemaVersion\":1,\"sourceAssetID\":\"0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0\"}",
+   "exposureHundredths": 0,
+   "graphVersion": 3,
+   "kinds": [
+    "basicTone",
+    "presence",
+    "colorMixer"
+   ],
+   "mixer": {
+    "gray": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "hue": [
+     4,
+     -6,
+     -12,
+     20,
+     -8,
+     0,
+     0,
+     0
+    ],
+    "luminance": [
+     0,
+     6,
+     10,
+     -8,
+     0,
+     -14,
+     5,
+     3
+    ],
+    "mode": "color",
+    "saturation": [
+     -4,
+     -9,
+     -30,
+     -45,
+     -20,
+     -12,
+     0,
+     0
+    ]
+   },
+   "mixerNode": true,
+   "name": "p-like-synthetic",
+   "note": "synthetic values in the field set of a typical preset (17 HSL fields); never a user's preset",
+   "presence": {
+    "saturation": -5,
+    "vibrance": 18
+   },
+   "presenceNode": true,
+   "tone": {
+    "blacks": 4,
+    "contrast": 8,
+    "highlights": 0,
+    "shadows": 0,
+    "whites": -6
+   }
+  }
+ ]
+}

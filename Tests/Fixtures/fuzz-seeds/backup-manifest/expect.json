@@ -1,0 +1,12 @@
+{
+  "01-valid.json": "accept",
+  "02-empty-premigration.json": "accept",
+  "03-pretty-unsorted.json": "accept",
+  "04-unicode-name.json": "accept",
+  "05-duplicate-key.json": "reject:malformed",
+  "06-newer-version.json": "reject:unsupported",
+  "07-counts-disagree.json": "reject:integrity",
+  "08-exfat-volume.json": "accept",
+  "09-links-without-hard-links.json": "reject:integrity",
+  "10-no-volume.json": "reject:malformed"
+}

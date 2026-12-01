@@ -1,0 +1,16 @@
+{
+ "01-empty.json": "ok",
+ "02-viltrox-no-lens-data.json": "ok",
+ "03-two-rules-exact-unicode.json": "ok",
+ "04-pretty-unsorted.json": "ok",
+ "05-newer-format.json": "unsupported",
+ "06-duplicate-id.json": "integrity",
+ "07-unknown-key.json": "malformed",
+ "08-scale-out-of-range.json": "malformed",
+ "09-duplicate-key.json": "malformed",
+ "10-unknown-source.json": "malformed",
+ "11-exact-model-without-model.json": "malformed",
+ "12-blank-camera-make.json": "malformed",
+ "13-bad-rule-id.json": "malformed",
+ "14-focal-zero.json": "malformed"
+}

@@ -1,0 +1,273 @@
+{
+  "01-avif-8bit-p3-icc.bin": {
+    "channelBits": [
+      8,
+      8,
+      8
+    ],
+    "chromaFormats": [
+      "4:2:0"
+    ],
+    "codec": "av1C",
+    "codecBitDepths": [
+      8
+    ],
+    "exifItemCount": 1,
+    "height": 4640,
+    "iccProfileCount": 1,
+    "itemCount": 6,
+    "majorBrand": "avif",
+    "mirrorCount": 0,
+    "nclx": [],
+    "primaryItemType": "grid",
+    "rotations": [
+      0
+    ],
+    "streamBitDepth": 8,
+    "width": 6960,
+    "xmpItemCount": 0
+  },
+  "02-avif-10bit-rec2020-icc.bin": {
+    "channelBits": [
+      10,
+      10,
+      10
+    ],
+    "chromaFormats": [
+      "4:2:0"
+    ],
+    "codec": "av1C",
+    "codecBitDepths": [
+      10
+    ],
+    "exifItemCount": 1,
+    "height": 6960,
+    "iccProfileCount": 1,
+    "itemCount": 5,
+    "majorBrand": "avif",
+    "mirrorCount": 0,
+    "nclx": [],
+    "primaryItemType": "grid",
+    "rotations": [
+      0
+    ],
+    "streamBitDepth": 10,
+    "width": 4640,
+    "xmpItemCount": 1
+  },
+  "03-avif-srgb-unspecified-nclx.bin": {
+    "channelBits": [
+      8,
+      8,
+      8
+    ],
+    "chromaFormats": [
+      "4:2:0"
+    ],
+    "codec": "av1C",
+    "codecBitDepths": [
+      8
+    ],
+    "exifItemCount": 1,
+    "height": 768,
+    "iccProfileCount": 0,
+    "itemCount": 3,
+    "majorBrand": "avif",
+    "mirrorCount": 0,
+    "nclx": [
+      [
+        2,
+        2,
+        6,
+        true
+      ]
+    ],
+    "primaryItemType": "grid",
+    "rotations": [
+      0
+    ],
+    "streamBitDepth": 8,
+    "width": 1024,
+    "xmpItemCount": 0
+  },
+  "04-heic-8bit-grid.bin": {
+    "channelBits": [
+      8,
+      8,
+      8
+    ],
+    "chromaFormats": [
+      "4:2:0"
+    ],
+    "codec": "hvcC",
+    "codecBitDepths": [
+      8
+    ],
+    "exifItemCount": 1,
+    "height": 4640,
+    "iccProfileCount": 1,
+    "itemCount": 9,
+    "majorBrand": "heic",
+    "mirrorCount": 0,
+    "nclx": [],
+    "primaryItemType": "grid",
+    "rotations": [
+      0
+    ],
+    "streamBitDepth": 8,
+    "width": 6960,
+    "xmpItemCount": 1
+  },
+  "05-heic-10bit-single-item.bin": {
+    "channelBits": [
+      10,
+      10,
+      10
+    ],
+    "chromaFormats": [
+      "4:2:0"
+    ],
+    "codec": "hvcC",
+    "codecBitDepths": [
+      10
+    ],
+    "exifItemCount": 1,
+    "height": 480,
+    "iccProfileCount": 1,
+    "itemCount": 2,
+    "majorBrand": "heic",
+    "mirrorCount": 0,
+    "nclx": [],
+    "primaryItemType": "hvc1",
+    "rotations": [],
+    "streamBitDepth": 10,
+    "width": 640,
+    "xmpItemCount": 0
+  },
+  "06-heic-rotated.bin": {
+    "channelBits": [
+      8,
+      8,
+      8
+    ],
+    "chromaFormats": [
+      "4:2:0"
+    ],
+    "codec": "hvcC",
+    "codecBitDepths": [
+      8
+    ],
+    "exifItemCount": 1,
+    "height": 800,
+    "iccProfileCount": 1,
+    "itemCount": 3,
+    "majorBrand": "heic",
+    "mirrorCount": 0,
+    "nclx": [],
+    "primaryItemType": "grid",
+    "rotations": [
+      3
+    ],
+    "streamBitDepth": 8,
+    "width": 1200,
+    "xmpItemCount": 0
+  },
+  "07-avif-mirrored-no-exif.bin": {
+    "channelBits": [
+      8,
+      8,
+      8
+    ],
+    "chromaFormats": [
+      "4:2:0"
+    ],
+    "codec": "av1C",
+    "codecBitDepths": [
+      8
+    ],
+    "exifItemCount": 0,
+    "height": 48,
+    "iccProfileCount": 1,
+    "itemCount": 1,
+    "majorBrand": "avif",
+    "mirrorCount": 1,
+    "nclx": [],
+    "primaryItemType": "av01",
+    "rotations": [],
+    "streamBitDepth": 8,
+    "width": 64,
+    "xmpItemCount": 0
+  },
+  "08-heic-nclx-srgb.bin": {
+    "channelBits": [
+      8,
+      8,
+      8
+    ],
+    "chromaFormats": [
+      "4:2:0"
+    ],
+    "codec": "hvcC",
+    "codecBitDepths": [
+      8
+    ],
+    "exifItemCount": 1,
+    "height": 48,
+    "iccProfileCount": 0,
+    "itemCount": 2,
+    "majorBrand": "heic",
+    "mirrorCount": 0,
+    "nclx": [
+      [
+        1,
+        13,
+        6,
+        true
+      ]
+    ],
+    "primaryItemType": "hvc1",
+    "rotations": [],
+    "streamBitDepth": 8,
+    "width": 64,
+    "xmpItemCount": 0
+  },
+  "09-avif-no-pixi-two-colr.bin": {
+    "channelBits": [],
+    "chromaFormats": [
+      "4:2:0"
+    ],
+    "codec": "av1C",
+    "codecBitDepths": [
+      10
+    ],
+    "exifItemCount": 1,
+    "height": 48,
+    "iccProfileCount": 1,
+    "itemCount": 2,
+    "majorBrand": "avif",
+    "mirrorCount": 0,
+    "nclx": [
+      [
+        2,
+        2,
+        6,
+        true
+      ]
+    ],
+    "primaryItemType": "av01",
+    "rotations": [],
+    "streamBitDepth": 10,
+    "width": 64,
+    "xmpItemCount": 0
+  },
+  "20-truncated-in-meta.bin": "reject",
+  "21-no-meta.bin": "reject",
+  "22-not-ftyp-first.bin": "reject",
+  "23-box-size-past-file.bin": "reject",
+  "24-zero-size-inner-box.bin": "reject",
+  "25-association-out-of-range.bin": "reject",
+  "26-large-size-header.bin": "reject",
+  "27-av1c-bad-marker.bin": "reject",
+  "28-empty.bin": "reject",
+  "29-short-header.bin": "reject"
+}

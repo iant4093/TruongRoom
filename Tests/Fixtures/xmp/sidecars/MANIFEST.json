@@ -1,0 +1,477 @@
+{
+ "capabilityMap": "crs-map/1",
+ "exifOrientation": 1,
+ "rawFileName": "IMG_0001.CR3",
+ "vectors": {
+  "sc-01-as-shot-exposure.xmp": {
+   "byteLength": 721,
+   "error": null,
+   "exposureOnly": {
+    "applied": 1,
+    "deferred": 1
+   },
+   "keywords": 0,
+   "label": "Red",
+   "labelSlot": "red",
+   "lensSettings": false,
+   "localCorrections": 0,
+   "notes": [],
+   "outcome": "partial",
+   "pick": 0,
+   "rating": 3,
+   "readRating": 3,
+   "reason": null,
+   "sha256": "05e9e916b66f4828bd38c1a70fc046dd3fad884400121f0069eaa8bfd3774b8f"
+  },
+  "sc-02-exposure-only.xmp": {
+   "byteLength": 606,
+   "error": null,
+   "exposureOnly": {
+    "applied": 1,
+    "deferred": 0
+   },
+   "keywords": 0,
+   "label": null,
+   "labelSlot": null,
+   "lensSettings": false,
+   "localCorrections": 0,
+   "notes": [],
+   "outcome": "fully",
+   "pick": 0,
+   "rating": 0,
+   "readRating": null,
+   "reason": null,
+   "sha256": "80595648b6b71d07d01910bace496f07f381e815cd7a5018b918cd8c673e9199"
+  },
+  "sc-03-custom-white-balance.xmp": {
+   "byteLength": 652,
+   "error": null,
+   "exposureOnly": {
+    "applied": 0,
+    "deferred": 3
+   },
+   "keywords": 0,
+   "label": null,
+   "labelSlot": null,
+   "lensSettings": false,
+   "localCorrections": 0,
+   "notes": [],
+   "outcome": "partial",
+   "pick": 0,
+   "rating": 0,
+   "readRating": null,
+   "reason": null,
+   "sha256": "90096220f6f2496c7d25d6e8cd95b68dea78d82129f393852f7d24c0ada0dc91"
+  },
+  "sc-04-sparse-contrast.xmp": {
+   "byteLength": 604,
+   "error": null,
+   "exposureOnly": {
+    "applied": 0,
+    "deferred": 1
+   },
+   "keywords": 0,
+   "label": null,
+   "labelSlot": null,
+   "lensSettings": false,
+   "localCorrections": 0,
+   "notes": [],
+   "outcome": "partial",
+   "pick": 0,
+   "rating": 0,
+   "readRating": null,
+   "reason": null,
+   "sha256": "96132b92153dfd25d8e8db38f80ad8dc81d2640c4d99d5b1426f4b8808030e55"
+  },
+  "sc-05-rating-reject.xmp": {
+   "byteLength": 567,
+   "error": null,
+   "exposureOnly": {
+    "applied": 0,
+    "deferred": 0
+   },
+   "keywords": 0,
+   "label": null,
+   "labelSlot": null,
+   "lensSettings": false,
+   "localCorrections": 0,
+   "notes": [
+    "xmp:Rating -1 (reject) read as the Rejected flag with no rating"
+   ],
+   "outcome": "metadataOnly",
+   "pick": -1,
+   "rating": 0,
+   "readRating": -1,
+   "reason": null,
+   "sha256": "387ca71a317b42e359b31e7295c9ed797e33b37f8419aa1b683470531d3b9f0d"
+  },
+  "sc-06-label-bridge.xmp": {
+   "byteLength": 630,
+   "error": null,
+   "exposureOnly": {
+    "applied": 1,
+    "deferred": 0
+   },
+   "keywords": 0,
+   "label": "Approved",
+   "labelSlot": "green",
+   "lensSettings": false,
+   "localCorrections": 0,
+   "notes": [],
+   "outcome": "fully",
+   "pick": 0,
+   "rating": 0,
+   "readRating": null,
+   "reason": null,
+   "sha256": "e427135d8fd79454b9f14d4447cb04045c08b2c68cbfada4837ca96b514fccda"
+  },
+  "sc-07-label-review-status.xmp": {
+   "byteLength": 591,
+   "error": null,
+   "exposureOnly": {
+    "applied": 0,
+    "deferred": 0
+   },
+   "keywords": 0,
+   "label": "To Print",
+   "labelSlot": "purple",
+   "lensSettings": false,
+   "localCorrections": 0,
+   "notes": [],
+   "outcome": "metadataOnly",
+   "pick": 0,
+   "rating": 5,
+   "readRating": 5,
+   "reason": null,
+   "sha256": "75970b844298fb8e5f352055ffcd6d7caf651b5f32bb91a884a61b3d4bfd7a23"
+  },
+  "sc-08-label-unmatched.xmp": {
+   "byteLength": 575,
+   "error": null,
+   "exposureOnly": {
+    "applied": 0,
+    "deferred": 0
+   },
+   "keywords": 0,
+   "label": "Client pick",
+   "labelSlot": null,
+   "lensSettings": false,
+   "localCorrections": 0,
+   "notes": [
+    "the label text matches none of the three known label sets; no label was set"
+   ],
+   "outcome": "metadataOnly",
+   "pick": 0,
+   "rating": 0,
+   "readRating": null,
+   "reason": null,
+   "sha256": "102e83208a7f443e1927d0b84d38e20625bb9d51022f3ad26d01634baec8949c"
+  },
+  "sc-09-raw-file-name-mismatch.xmp": {
+   "byteLength": 661,
+   "error": null,
+   "exposureOnly": {
+    "applied": 0,
+    "deferred": 0
+   },
+   "keywords": 0,
+   "label": null,
+   "labelSlot": null,
+   "lensSettings": false,
+   "localCorrections": 0,
+   "notes": [],
+   "outcome": "notApplied",
+   "pick": 0,
+   "rating": 0,
+   "readRating": null,
+   "reason": "namesAnotherFile",
+   "sha256": "c415c943469a883373e7640f24c2b561c7c73f3d2059ca3fd155dc025978dd83"
+  },
+  "sc-10-already-applied.xmp": {
+   "byteLength": 635,
+   "error": null,
+   "exposureOnly": {
+    "applied": 0,
+    "deferred": 0
+   },
+   "keywords": 0,
+   "label": null,
+   "labelSlot": null,
+   "lensSettings": false,
+   "localCorrections": 0,
+   "notes": [],
+   "outcome": "notApplied",
+   "pick": 0,
+   "rating": 0,
+   "readRating": null,
+   "reason": "alreadyApplied",
+   "sha256": "ebf1a8b2163f89482c97133a2c7f11f89448566112682517bee0d0de6cf2b395"
+  },
+  "sc-11-preset-next-to-photo.xmp": {
+   "byteLength": 681,
+   "error": null,
+   "exposureOnly": {
+    "applied": 0,
+    "deferred": 0
+   },
+   "keywords": 0,
+   "label": null,
+   "labelSlot": null,
+   "lensSettings": false,
+   "localCorrections": 0,
+   "notes": [],
+   "outcome": "notApplied",
+   "pick": 0,
+   "rating": 0,
+   "readRating": null,
+   "reason": "presetFile",
+   "sha256": "bfce575a24d6c73feb0788be91e7d94a908ef23178034f182c0d32bc48b6b73a"
+  },
+  "sc-12-process-11.xmp": {
+   "byteLength": 605,
+   "error": null,
+   "exposureOnly": {
+    "applied": 1,
+    "deferred": 0
+   },
+   "keywords": 0,
+   "label": null,
+   "labelSlot": null,
+   "lensSettings": false,
+   "localCorrections": 0,
+   "notes": [
+    "Made for an older Lightroom process version; the look may differ."
+   ],
+   "outcome": "fully",
+   "pick": 0,
+   "rating": 0,
+   "readRating": null,
+   "reason": null,
+   "sha256": "7693b9c7d427312eb72b9f4d7349397672f8cb2d68213fbcdcc7395a8f8bf576"
+  },
+  "sc-13-process-5-7.xmp": {
+   "byteLength": 619,
+   "error": null,
+   "exposureOnly": {
+    "applied": 0,
+    "deferred": 0
+   },
+   "keywords": 0,
+   "label": null,
+   "labelSlot": null,
+   "lensSettings": false,
+   "localCorrections": 0,
+   "notes": [],
+   "outcome": "notApplied",
+   "pick": 0,
+   "rating": 4,
+   "readRating": 4,
+   "reason": "processVersionUnsupported",
+   "sha256": "d5c84fc8e35424bbb595cca73121395f4ef73c362c0bca42e3fff3956c9da38d"
+  },
+  "sc-14-doctype.xmp": {
+   "byteLength": 649,
+   "error": "parse.unsupported",
+   "exposureOnly": {
+    "applied": 0,
+    "deferred": 0
+   },
+   "keywords": 0,
+   "label": null,
+   "labelSlot": null,
+   "lensSettings": false,
+   "localCorrections": 0,
+   "notes": [],
+   "outcome": "unreadable",
+   "pick": 0,
+   "rating": 0,
+   "readRating": null,
+   "reason": null,
+   "sha256": "98cde0a842e42f73dc8f510896327b473f92bb23335456ca8956bb0052dccda5"
+  },
+  "sc-15-utf16.xmp": {
+   "byteLength": 1152,
+   "error": "parse.unsupported",
+   "exposureOnly": {
+    "applied": 0,
+    "deferred": 0
+   },
+   "keywords": 0,
+   "label": null,
+   "labelSlot": null,
+   "lensSettings": false,
+   "localCorrections": 0,
+   "notes": [],
+   "outcome": "unreadable",
+   "pick": 0,
+   "rating": 0,
+   "readRating": null,
+   "reason": null,
+   "sha256": "53afa2462666d338695f25019eef2ec42a2efeb27c24fbce4f04e2d8c83081e3"
+  },
+  "sc-16-local-corrections.xmp": {
+   "byteLength": 1627,
+   "error": null,
+   "exposureOnly": {
+    "applied": 1,
+    "deferred": 0
+   },
+   "keywords": 0,
+   "label": null,
+   "labelSlot": null,
+   "lensSettings": false,
+   "localCorrections": 2,
+   "notes": [],
+   "outcome": "partial",
+   "pick": 0,
+   "rating": 0,
+   "readRating": null,
+   "reason": null,
+   "sha256": "291b29c87d99522ebbc305b7e5089f794a60df656d49b8c6fbe2442e98cbcf14"
+  },
+  "sc-17-lens-settings.xmp": {
+   "byteLength": 635,
+   "error": null,
+   "exposureOnly": {
+    "applied": 1,
+    "deferred": 1
+   },
+   "keywords": 0,
+   "label": null,
+   "labelSlot": null,
+   "lensSettings": true,
+   "localCorrections": 0,
+   "notes": [],
+   "outcome": "partial",
+   "pick": 0,
+   "rating": 0,
+   "readRating": null,
+   "reason": null,
+   "sha256": "197ac44ae86f18275126d212857fd107be1ad15fc2c019462797c434080fca71"
+  },
+  "sc-18-invalid-value.xmp": {
+   "byteLength": 625,
+   "error": null,
+   "exposureOnly": {
+    "applied": 0,
+    "deferred": 0
+   },
+   "keywords": 0,
+   "label": null,
+   "labelSlot": null,
+   "lensSettings": false,
+   "localCorrections": 0,
+   "notes": [],
+   "outcome": "notApplied",
+   "pick": 0,
+   "rating": 4,
+   "readRating": 4,
+   "reason": "invalidSettings",
+   "sha256": "8b9cec20e50667570c7a48ff0f5d41778e977dabc68be95c4463dae2be0c8483"
+  },
+  "sc-19-keywords.xmp": {
+   "byteLength": 779,
+   "error": null,
+   "exposureOnly": {
+    "applied": 0,
+    "deferred": 0
+   },
+   "keywords": 2,
+   "label": null,
+   "labelSlot": null,
+   "lensSettings": false,
+   "localCorrections": 0,
+   "notes": [],
+   "outcome": "metadataOnly",
+   "pick": 0,
+   "rating": 0,
+   "readRating": null,
+   "reason": null,
+   "sha256": "0dbeb09ae6957df2542b7be3be664b57a90e4ce82d75d2c3b5c3401e9a117b14"
+  },
+  "sc-20-orientation.xmp": {
+   "byteLength": 630,
+   "error": null,
+   "exposureOnly": {
+    "applied": 1,
+    "deferred": 0
+   },
+   "keywords": 0,
+   "label": null,
+   "labelSlot": null,
+   "lensSettings": false,
+   "localCorrections": 0,
+   "notes": [
+    "rotation in sidecar not applied (unverified)"
+   ],
+   "outcome": "fully",
+   "pick": 0,
+   "rating": 0,
+   "readRating": null,
+   "reason": null,
+   "sha256": "feb9f8b024de2c6065499ddfd8e1ada328507b4b8f928ac45dfc09edc6b078b7"
+  },
+  "sc-21-truncated.xmp": {
+   "byteLength": 300,
+   "error": "parse.malformed",
+   "exposureOnly": {
+    "applied": 0,
+    "deferred": 0
+   },
+   "keywords": 0,
+   "label": null,
+   "labelSlot": null,
+   "lensSettings": false,
+   "localCorrections": 0,
+   "notes": [],
+   "outcome": "unreadable",
+   "pick": 0,
+   "rating": 0,
+   "readRating": null,
+   "reason": null,
+   "sha256": "4aaeaa50d9f511e5c6bb4c5903d0eff045c1f460a0a04310b7878b6f35ed4710"
+  },
+  "sc-22-element-form.xmp": {
+   "byteLength": 382,
+   "error": null,
+   "exposureOnly": {
+    "applied": 1,
+    "deferred": 0
+   },
+   "keywords": 0,
+   "label": null,
+   "labelSlot": null,
+   "lensSettings": false,
+   "localCorrections": 0,
+   "notes": [],
+   "outcome": "fully",
+   "pick": 0,
+   "rating": 1,
+   "readRating": 1,
+   "reason": null,
+   "sha256": "01e05b1b8035e17d1c2c683b04a06db02d374170dd75b39bcb0c4bca25f21b6f"
+  },
+  "sc-23-rating-invalid.xmp": {
+   "byteLength": 566,
+   "error": null,
+   "exposureOnly": {
+    "applied": 0,
+    "deferred": 0
+   },
+   "keywords": 0,
+   "label": null,
+   "labelSlot": null,
+   "lensSettings": false,
+   "localCorrections": 0,
+   "notes": [
+    "xmp:Rating not applied: outside the documented range"
+   ],
+   "outcome": "metadataOnly",
+   "pick": 0,
+   "rating": 0,
+   "readRating": null,
+   "reason": null,
+   "sha256": "d4da26dadf635f9ce718edd3c7ba8d5f4d9dac38f3a4c9ac867c446b35f43e9f"
+  }
+ }
+}

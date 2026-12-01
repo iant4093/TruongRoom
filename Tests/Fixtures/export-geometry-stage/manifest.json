@@ -1,0 +1,348 @@
+{
+ "cases": [
+  {
+   "crop": {
+    "angle": 6.5,
+    "aspect": "original",
+    "bottom": 0.86,
+    "constrain": false,
+    "flipH": false,
+    "left": 0.12,
+    "quarterTurns": 0,
+    "right": 0.88,
+    "top": 0.14
+   },
+   "file": "int1-crop-angle-longedge-screen-white.bin",
+   "frame": [
+    97,
+    69
+   ],
+   "name": "crop-angle-longedge-screen-white",
+   "opaque": true,
+   "operators": [
+    "OP-RESIZE-1/V1",
+    "OP-OUTPUT-SHARPEN-1",
+    "OP-WATERMARK-1"
+   ],
+   "output": [
+    72,
+    51
+   ],
+   "perspective": null,
+   "settings": {
+    "resize": {
+     "a": 72,
+     "b": null,
+     "dontEnlarge": true,
+     "mode": "longEdge",
+     "ppi": 240,
+     "unit": "px"
+    },
+    "sharpening": {
+     "amount": "standard",
+     "medium": "screen"
+    }
+   },
+   "tileInvariance": "anchor",
+   "watermark": {
+    "file": "white-100x100-opaque.png",
+    "markSize": [
+     13,
+     13
+    ],
+    "rect": [
+     58,
+     37,
+     13,
+     13
+    ],
+    "spec": {
+     "anchor": "bottomRight",
+     "image": {
+      "format": "png",
+      "height": 100,
+      "sha256": "9a554b06679e03cbdb3aa9b00da1eae5c2f3e713610d8e6b4b445bbb5f00422f",
+      "width": 100
+     },
+     "insetXPermille": 20,
+     "insetYPermille": 20,
+     "kind": "image",
+     "opacity": 50,
+     "rotation": 0,
+     "sizePermille": 250
+    }
+   }
+  },
+  {
+   "crop": {
+    "angle": 0,
+    "aspect": "original",
+    "bottom": 0.9375,
+    "constrain": false,
+    "flipH": true,
+    "left": 0.125,
+    "quarterTurns": 1,
+    "right": 0.875,
+    "top": 0.0625
+   },
+   "file": "int1-turn-flip-widthheight-matte.bin",
+   "frame": [
+    84,
+    96
+   ],
+   "name": "turn-flip-widthheight-matte",
+   "opaque": true,
+   "operators": [
+    "OP-RESIZE-1/V1",
+    "OP-OUTPUT-SHARPEN-1"
+   ],
+   "output": [
+    40,
+    46
+   ],
+   "perspective": null,
+   "settings": {
+    "resize": {
+     "a": 40,
+     "b": 60,
+     "dontEnlarge": true,
+     "mode": "widthHeight",
+     "ppi": 240,
+     "unit": "px"
+    },
+    "sharpening": {
+     "amount": "high",
+     "medium": "matte"
+    }
+   },
+   "tileInvariance": "exact",
+   "watermark": null
+  },
+  {
+   "crop": {
+    "angle": -11.0,
+    "aspect": "original",
+    "bottom": 1,
+    "constrain": false,
+    "flipH": false,
+    "left": 0,
+    "quarterTurns": 0,
+    "right": 1,
+    "top": 0
+   },
+   "file": "int1-fill-angle-percent-glossy-logo90.bin",
+   "frame": [
+    128,
+    96
+   ],
+   "name": "fill-angle-percent-glossy-logo90",
+   "opaque": false,
+   "operators": [
+    "OP-RESIZE-1/V1",
+    "OP-OUTPUT-SHARPEN-1",
+    "OP-WATERMARK-1"
+   ],
+   "output": [
+    77,
+    58
+   ],
+   "perspective": null,
+   "settings": {
+    "resize": {
+     "a": 60,
+     "b": null,
+     "dontEnlarge": true,
+     "mode": "percent",
+     "ppi": 240,
+     "unit": "px"
+    },
+    "sharpening": {
+     "amount": "low",
+     "medium": "glossy"
+    }
+   },
+   "tileInvariance": "anchor",
+   "watermark": {
+    "file": "logo-400x120-alpha-ramp.png",
+    "markSize": [
+     14,
+     4
+    ],
+    "rect": [
+     1,
+     1,
+     4,
+     14
+    ],
+    "spec": {
+     "anchor": "topLeft",
+     "image": {
+      "format": "png",
+      "height": 120,
+      "sha256": "df5c668d4fe5f6625924729ce0020df7e4bebccdf0376220d8dab1db15d0611d",
+      "width": 400
+     },
+     "insetXPermille": 20,
+     "insetYPermille": 20,
+     "kind": "image",
+     "opacity": 80,
+     "rotation": 90,
+     "sizePermille": 250
+    }
+   }
+  },
+  {
+   "crop": {
+    "angle": 0,
+    "aspect": "original",
+    "bottom": 0.9,
+    "constrain": false,
+    "flipH": false,
+    "left": 0.08,
+    "quarterTurns": 0,
+    "right": 0.92,
+    "top": 0.1
+   },
+   "file": "int1-perspective-crop-longedge-screenhigh.bin",
+   "frame": [
+    108,
+    77
+   ],
+   "name": "perspective-crop-longedge-screenhigh",
+   "opaque": false,
+   "operators": [
+    "OP-RESIZE-1/V1",
+    "OP-OUTPUT-SHARPEN-1"
+   ],
+   "output": [
+    64,
+    46
+   ],
+   "perspective": {
+    "aspect": 0,
+    "horizontal": 15,
+    "rotate": 0,
+    "scale": 105,
+    "vertical": -30,
+    "x": 0,
+    "y": 0
+   },
+   "settings": {
+    "resize": {
+     "a": 64,
+     "b": null,
+     "dontEnlarge": true,
+     "mode": "longEdge",
+     "ppi": 240,
+     "unit": "px"
+    },
+    "sharpening": {
+     "amount": "high",
+     "medium": "screen"
+    }
+   },
+   "tileInvariance": "anchor",
+   "watermark": null
+  },
+  {
+   "crop": {
+    "angle": 2.0,
+    "aspect": "original",
+    "bottom": 0.8,
+    "constrain": false,
+    "flipH": false,
+    "left": 0.3,
+    "quarterTurns": 0,
+    "right": 0.75,
+    "top": 0.25
+   },
+   "file": "int1-small-crop-dontenlarge-screen-white.bin",
+   "frame": [
+    58,
+    53
+   ],
+   "name": "small-crop-dontenlarge-screen-white",
+   "opaque": true,
+   "operators": [
+    "OP-OUTPUT-SHARPEN-1",
+    "OP-WATERMARK-1"
+   ],
+   "output": [
+    58,
+    53
+   ],
+   "perspective": null,
+   "settings": {
+    "resize": {
+     "a": 100,
+     "b": null,
+     "dontEnlarge": true,
+     "mode": "longEdge",
+     "ppi": 240,
+     "unit": "px"
+    },
+    "sharpening": {
+     "amount": "standard",
+     "medium": "screen"
+    }
+   },
+   "tileInvariance": "anchor",
+   "watermark": {
+    "file": "white-100x100-opaque.png",
+    "markSize": [
+     11,
+     11
+    ],
+    "rect": [
+     23,
+     21,
+     11,
+     11
+    ],
+    "spec": {
+     "anchor": "center",
+     "image": {
+      "format": "png",
+      "height": 100,
+      "sha256": "9a554b06679e03cbdb3aa9b00da1eae5c2f3e713610d8e6b4b445bbb5f00422f",
+      "width": 100
+     },
+     "insetXPermille": 20,
+     "insetYPermille": 20,
+     "kind": "image",
+     "opacity": 70,
+     "rotation": 0,
+     "sizePermille": 200
+    }
+   }
+  }
+ ],
+ "generator": "Tests/Fixtures/export-geometry-stage/make_int1_fixtures.py",
+ "output": {
+  "format": "16-bit sRGB codes (BT.709 primaries from the published chromaticities, sRGB curve, round half to even)"
+ },
+ "reference": "Tests/IndependentVerifier/export_geometry_stage_reference.py (s16_oracle + output_stage_reference + watermark_reference)",
+ "sha256": {
+  "int1-crop-angle-longedge-screen-white.bin": "5998fa07b80dbafac70010aaeab6d701562a60723167e20667451f91672b6787",
+  "int1-fill-angle-percent-glossy-logo90.bin": "ec1859c724a64f0d65938fb1fed279ae69a568b8b49a7af4a9ed9ce3dbb0fd64",
+  "int1-perspective-crop-longedge-screenhigh.bin": "91e1c6a003b258eeae2d93b2a60cab7957655facd7f981cc7992f76bcd2b43a5",
+  "int1-small-crop-dontenlarge-screen-white.bin": "b274b0dc5a3ec388eb8729d71245d0824b12c1673625bc706247d2049923b441",
+  "int1-source-128x96.bin": "8f3849e49bdcf7c5321fbb9bdb44033fdc3c2450e4759f1e81b48fceaca63be0",
+  "int1-turn-flip-widthheight-matte.bin": "a62d87f54510a095e7a6ff30f7f2ed714738168e8be47fa2cd0453ad4aa21f31"
+ },
+ "source": {
+  "file": "int1-source-128x96.bin",
+  "height": 96,
+  "space": "linear Rec. 2020, RGBA float32",
+  "width": 128
+ },
+ "tolerance": {
+  "bias": 4.0,
+  "maxAbs": 64,
+  "meanAbs": 8.0
+ },
+ "versions": {
+  "Pillow": "12.3.0",
+  "numpy": "2.5.3"
+ }
+}

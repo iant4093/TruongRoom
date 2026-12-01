@@ -1,0 +1,1 @@
+s = { ["x-default"] = "a", [1] = true, [2] = false, n = nil }

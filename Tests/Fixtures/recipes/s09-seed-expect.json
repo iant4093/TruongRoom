@@ -1,0 +1,61 @@
+{
+ "asset": "0e1d2c3b-4a59-4687-9786-a5b4c3d2e1f0",
+ "seeds": {
+  "05-graph2-exposure.json": {
+   "codec": "ok",
+   "parser": "ok"
+  },
+  "06-graph2-tone.json": {
+   "codec": "ok",
+   "parser": "ok"
+  },
+  "07-graph2-exposure-tone.json": {
+   "codec": "ok",
+   "parser": "ok"
+  },
+  "08-graph2-tone-reserved.json": {
+   "codec": "ok",
+   "parser": "ok"
+  },
+  "09-graph2-empty.json": {
+   "codec": "ok",
+   "parser": "ok"
+  },
+  "10-graph1-tone-invalid.json": {
+   "codec": "integrity",
+   "parser": "malformed"
+  },
+  "11-graph2-order-invalid.json": {
+   "codec": "integrity",
+   "parser": "malformed"
+  },
+  "12-graph2-whitebalance.json": {
+   "codec": "ok",
+   "parser": "ok"
+  },
+  "13-graph2-tone-allzero-invalid.json": {
+   "codec": "integrity",
+   "parser": "malformed"
+  },
+  "14-graph2-tone-fraction-invalid.json": {
+   "codec": "integrity",
+   "parser": "malformed"
+  },
+  "15-graph2-tone-range-invalid.json": {
+   "codec": "integrity",
+   "parser": "malformed"
+  },
+  "16-graph2-tone-twice-invalid.json": {
+   "codec": "integrity",
+   "parser": "malformed"
+  },
+  "17-graph2-tone-missing-key-invalid.json": {
+   "codec": "integrity",
+   "parser": "malformed"
+  },
+  "18-graph4-unsupported.json": {
+   "codec": "unsupported",
+   "parser": "unsupported"
+  }
+ }
+}

@@ -1,0 +1,896 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Synthetic, project-made test profile, not an Adobe profile. S17b fixture (MIT); every number is invented and is not calibration data. The data of synthetic-other-mount-75mm.lcp in attribute form. -->
+<x:xmpmeta xmlns:x="adobe:ns:meta/">
+ <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+  <rdf:Description rdf:about=""
+    xmlns:photoshop="http://ns.adobe.com/photoshop/1.0/"
+    xmlns:stCamera="http://ns.adobe.com/photoshop/1.0/camera-profile">
+   <photoshop:CameraProfiles>
+    <rdf:Seq>
+     <rdf:li>
+      <rdf:Description stCamera:Make="Fujifilm"
+        stCamera:Model="X-T3"
+        stCamera:Lens="Viltrox 75mm F1.2 XF"
+        stCamera:LensPrettyName="Viltrox 75mm F1.2 XF (synthetic)"
+        stCamera:CameraPrettyName="Fujifilm X-T3"
+        stCamera:ImageWidth="6240"
+        stCamera:ImageLength="4160"
+        stCamera:FocalLength="75"
+        stCamera:ApertureValue="0.526069"
+        stCamera:CameraRawProfile="True"
+        stCamera:FocusDistance="12"
+        stCamera:SensorFormatFactor="1.5">
+       <stCamera:PerspectiveModel>
+        <rdf:Description stCamera:Version="2" stCamera:FocalLengthX="3.19"
+          stCamera:FocalLengthY="3.19"
+          stCamera:ImageXCenter="0.5013"
+          stCamera:ImageYCenter="0.4991"
+          stCamera:RadialDistortParam1="0.015263"
+          stCamera:RadialDistortParam2="-0.041"
+          stCamera:RadialDistortParam3="0.019"
+          stCamera:TangentialDistortParam1="0.00012"
+          stCamera:TangentialDistortParam2="-0.00008">
+         <stCamera:ChromaticGreenModel><rdf:Description stCamera:FocalLengthX="3.19"
+           stCamera:FocalLengthY="3.19"
+           stCamera:ImageXCenter="0.5013"
+           stCamera:ImageYCenter="0.4991"
+           stCamera:RadialDistortParam1="0.015263"
+           stCamera:RadialDistortParam2="-0.041"
+           stCamera:RadialDistortParam3="0.019"
+           stCamera:TangentialDistortParam1="0.00012"
+           stCamera:TangentialDistortParam2="-0.00008"/></stCamera:ChromaticGreenModel>
+         <stCamera:ChromaticRedGreenModel><rdf:Description stCamera:ScaleFactor="1.00025"
+           stCamera:FocalLengthX="3.19"
+           stCamera:FocalLengthY="3.19"
+           stCamera:ImageXCenter="0.5013"
+           stCamera:ImageYCenter="0.4991"
+           stCamera:RadialDistortParam1="0.001211"
+           stCamera:RadialDistortParam2="-0.0009"
+           stCamera:RadialDistortParam3="0.0003"
+           stCamera:TangentialDistortParam1="0.00002"
+           stCamera:TangentialDistortParam2="-0.00001"/></stCamera:ChromaticRedGreenModel>
+         <stCamera:ChromaticBlueGreenModel><rdf:Description stCamera:ScaleFactor="0.99975"
+           stCamera:FocalLengthX="3.19"
+           stCamera:FocalLengthY="3.19"
+           stCamera:ImageXCenter="0.5013"
+           stCamera:ImageYCenter="0.4991"
+           stCamera:RadialDistortParam1="-0.001011"
+           stCamera:RadialDistortParam2="0.0007"
+           stCamera:RadialDistortParam3="-0.0002"
+           stCamera:TangentialDistortParam1="-0.00001"
+           stCamera:TangentialDistortParam2="0.00002"/></stCamera:ChromaticBlueGreenModel>
+         <stCamera:VignetteModel><rdf:Description stCamera:FocalLengthX="3.19"
+           stCamera:FocalLengthY="3.19"
+           stCamera:ImageXCenter="0.5008"
+           stCamera:ImageYCenter="0.4995"
+           stCamera:VignetteModelParam1="-1.250047"
+           stCamera:VignetteModelParam2="0.507914"
+           stCamera:VignetteModelParam3="-0.110531"/></stCamera:VignetteModel>
+        </rdf:Description>
+       </stCamera:PerspectiveModel>
+      </rdf:Description>
+     </rdf:li>
+     <rdf:li>
+      <rdf:Description stCamera:Make="Fujifilm"
+        stCamera:Model="X-T3"
+        stCamera:Lens="Viltrox 75mm F1.2 XF"
+        stCamera:LensPrettyName="Viltrox 75mm F1.2 XF (synthetic)"
+        stCamera:CameraPrettyName="Fujifilm X-T3"
+        stCamera:ImageWidth="6240"
+        stCamera:ImageLength="4160"
+        stCamera:FocalLength="75"
+        stCamera:ApertureValue="0.970854"
+        stCamera:CameraRawProfile="True"
+        stCamera:FocusDistance="12"
+        stCamera:SensorFormatFactor="1.5">
+       <stCamera:PerspectiveModel>
+        <rdf:Description stCamera:Version="2" stCamera:FocalLengthX="3.19"
+          stCamera:FocalLengthY="3.19"
+          stCamera:ImageXCenter="0.5013"
+          stCamera:ImageYCenter="0.4991"
+          stCamera:RadialDistortParam1="0.015485"
+          stCamera:RadialDistortParam2="-0.041"
+          stCamera:RadialDistortParam3="0.019"
+          stCamera:TangentialDistortParam1="0.00012"
+          stCamera:TangentialDistortParam2="-0.00008">
+         <stCamera:ChromaticGreenModel><rdf:Description stCamera:FocalLengthX="3.19"
+           stCamera:FocalLengthY="3.19"
+           stCamera:ImageXCenter="0.5013"
+           stCamera:ImageYCenter="0.4991"
+           stCamera:RadialDistortParam1="0.015485"
+           stCamera:RadialDistortParam2="-0.041"
+           stCamera:RadialDistortParam3="0.019"
+           stCamera:TangentialDistortParam1="0.00012"
+           stCamera:TangentialDistortParam2="-0.00008"/></stCamera:ChromaticGreenModel>
+         <stCamera:ChromaticRedGreenModel><rdf:Description stCamera:ScaleFactor="1.00025"
+           stCamera:FocalLengthX="3.19"
+           stCamera:FocalLengthY="3.19"
+           stCamera:ImageXCenter="0.5013"
+           stCamera:ImageYCenter="0.4991"
+           stCamera:RadialDistortParam1="0.001219"
+           stCamera:RadialDistortParam2="-0.0009"
+           stCamera:RadialDistortParam3="0.0003"
+           stCamera:TangentialDistortParam1="0.00002"
+           stCamera:TangentialDistortParam2="-0.00001"/></stCamera:ChromaticRedGreenModel>
+         <stCamera:ChromaticBlueGreenModel><rdf:Description stCamera:ScaleFactor="0.99975"
+           stCamera:FocalLengthX="3.19"
+           stCamera:FocalLengthY="3.19"
+           stCamera:ImageXCenter="0.5013"
+           stCamera:ImageYCenter="0.4991"
+           stCamera:RadialDistortParam1="-0.001019"
+           stCamera:RadialDistortParam2="0.0007"
+           stCamera:RadialDistortParam3="-0.0002"
+           stCamera:TangentialDistortParam1="-0.00001"
+           stCamera:TangentialDistortParam2="0.00002"/></stCamera:ChromaticBlueGreenModel>
+         <stCamera:VignetteModel><rdf:Description stCamera:FocalLengthX="3.19"
+           stCamera:FocalLengthY="3.19"
+           stCamera:ImageXCenter="0.5008"
+           stCamera:ImageYCenter="0.4995"
+           stCamera:VignetteModelParam1="-1.165538"
+           stCamera:VignetteModelParam2="0.472332"
+           stCamera:VignetteModelParam3="-0.102525"/></stCamera:VignetteModel>
+        </rdf:Description>
+       </stCamera:PerspectiveModel>
+      </rdf:Description>
+     </rdf:li>
+     <rdf:li>
+      <rdf:Description stCamera:Make="Fujifilm"
+        stCamera:Model="X-T3"
+        stCamera:Lens="Viltrox 75mm F1.2 XF"
+        stCamera:LensPrettyName="Viltrox 75mm F1.2 XF (synthetic)"
+        stCamera:CameraPrettyName="Fujifilm X-T3"
+        stCamera:ImageWidth="6240"
+        stCamera:ImageLength="4160"
+        stCamera:FocalLength="75"
+        stCamera:ApertureValue="2"
+        stCamera:CameraRawProfile="True"
+        stCamera:FocusDistance="12"
+        stCamera:SensorFormatFactor="1.5">
+       <stCamera:PerspectiveModel>
+        <rdf:Description stCamera:Version="2" stCamera:FocalLengthX="3.19"
+          stCamera:FocalLengthY="3.19"
+          stCamera:ImageXCenter="0.5013"
+          stCamera:ImageYCenter="0.4991"
+          stCamera:RadialDistortParam1="0.016"
+          stCamera:RadialDistortParam2="-0.041"
+          stCamera:RadialDistortParam3="0.019"
+          stCamera:TangentialDistortParam1="0.00012"
+          stCamera:TangentialDistortParam2="-0.00008">
+         <stCamera:ChromaticGreenModel><rdf:Description stCamera:FocalLengthX="3.19"
+           stCamera:FocalLengthY="3.19"
+           stCamera:ImageXCenter="0.5013"
+           stCamera:ImageYCenter="0.4991"
+           stCamera:RadialDistortParam1="0.016"
+           stCamera:RadialDistortParam2="-0.041"
+           stCamera:RadialDistortParam3="0.019"
+           stCamera:TangentialDistortParam1="0.00012"
+           stCamera:TangentialDistortParam2="-0.00008"/></stCamera:ChromaticGreenModel>
+         <stCamera:ChromaticRedGreenModel><rdf:Description stCamera:ScaleFactor="1.00025"
+           stCamera:FocalLengthX="3.19"
+           stCamera:FocalLengthY="3.19"
+           stCamera:ImageXCenter="0.5013"
+           stCamera:ImageYCenter="0.4991"
+           stCamera:RadialDistortParam1="0.00124"
+           stCamera:RadialDistortParam2="-0.0009"
+           stCamera:RadialDistortParam3="0.0003"
+           stCamera:TangentialDistortParam1="0.00002"
+           stCamera:TangentialDistortParam2="-0.00001"/></stCamera:ChromaticRedGreenModel>
+         <stCamera:ChromaticBlueGreenModel><rdf:Description stCamera:ScaleFactor="0.99975"
+           stCamera:FocalLengthX="3.19"
+           stCamera:FocalLengthY="3.19"
+           stCamera:ImageXCenter="0.5013"
+           stCamera:ImageYCenter="0.4991"
+           stCamera:RadialDistortParam1="-0.00104"
+           stCamera:RadialDistortParam2="0.0007"
+           stCamera:RadialDistortParam3="-0.0002"
+           stCamera:TangentialDistortParam1="-0.00001"
+           stCamera:TangentialDistortParam2="0.00002"/></stCamera:ChromaticBlueGreenModel>
+         <stCamera:VignetteModel><rdf:Description stCamera:FocalLengthX="3.19"
+           stCamera:FocalLengthY="3.19"
+           stCamera:ImageXCenter="0.5008"
+           stCamera:ImageYCenter="0.4995"
+           stCamera:VignetteModelParam1="-0.97"
+           stCamera:VignetteModelParam2="0.39"
+           stCamera:VignetteModelParam3="-0.084"/></stCamera:VignetteModel>
+        </rdf:Description>
+       </stCamera:PerspectiveModel>
+      </rdf:Description>
+     </rdf:li>
+     <rdf:li>
+      <rdf:Description stCamera:Make="Fujifilm"
+        stCamera:Model="X-T3"
+        stCamera:Lens="Viltrox 75mm F1.2 XF"
+        stCamera:LensPrettyName="Viltrox 75mm F1.2 XF (synthetic)"
+        stCamera:CameraPrettyName="Fujifilm X-T3"
+        stCamera:ImageWidth="6240"
+        stCamera:ImageLength="4160"
+        stCamera:FocalLength="75"
+        stCamera:ApertureValue="2.970854"
+        stCamera:CameraRawProfile="True"
+        stCamera:FocusDistance="12"
+        stCamera:SensorFormatFactor="1.5">
+       <stCamera:PerspectiveModel>
+        <rdf:Description stCamera:Version="2" stCamera:FocalLengthX="3.19"
+          stCamera:FocalLengthY="3.19"
+          stCamera:ImageXCenter="0.5013"
+          stCamera:ImageYCenter="0.4991"
+          stCamera:RadialDistortParam1="0.016485"
+          stCamera:RadialDistortParam2="-0.041"
+          stCamera:RadialDistortParam3="0.019"
+          stCamera:TangentialDistortParam1="0.00012"
+          stCamera:TangentialDistortParam2="-0.00008">
+         <stCamera:ChromaticGreenModel><rdf:Description stCamera:FocalLengthX="3.19"
+           stCamera:FocalLengthY="3.19"
+           stCamera:ImageXCenter="0.5013"
+           stCamera:ImageYCenter="0.4991"
+           stCamera:RadialDistortParam1="0.016485"
+           stCamera:RadialDistortParam2="-0.041"
+           stCamera:RadialDistortParam3="0.019"
+           stCamera:TangentialDistortParam1="0.00012"
+           stCamera:TangentialDistortParam2="-0.00008"/></stCamera:ChromaticGreenModel>
+         <stCamera:ChromaticRedGreenModel><rdf:Description stCamera:ScaleFactor="1.00025"
+           stCamera:FocalLengthX="3.19"
+           stCamera:FocalLengthY="3.19"
+           stCamera:ImageXCenter="0.5013"
+           stCamera:ImageYCenter="0.4991"
+           stCamera:RadialDistortParam1="0.001259"
+           stCamera:RadialDistortParam2="-0.0009"
+           stCamera:RadialDistortParam3="0.0003"
+           stCamera:TangentialDistortParam1="0.00002"
+           stCamera:TangentialDistortParam2="-0.00001"/></stCamera:ChromaticRedGreenModel>
+         <stCamera:ChromaticBlueGreenModel><rdf:Description stCamera:ScaleFactor="0.99975"
+           stCamera:FocalLengthX="3.19"
+           stCamera:FocalLengthY="3.19"
+           stCamera:ImageXCenter="0.5013"
+           stCamera:ImageYCenter="0.4991"
+           stCamera:RadialDistortParam1="-0.001059"
+           stCamera:RadialDistortParam2="0.0007"
+           stCamera:RadialDistortParam3="-0.0002"
+           stCamera:TangentialDistortParam1="-0.00001"
+           stCamera:TangentialDistortParam2="0.00002"/></stCamera:ChromaticBlueGreenModel>
+         <stCamera:VignetteModel><rdf:Description stCamera:FocalLengthX="3.19"
+           stCamera:FocalLengthY="3.19"
+           stCamera:ImageXCenter="0.5008"
+           stCamera:ImageYCenter="0.4995"
+           stCamera:VignetteModelParam1="-0.785538"
+           stCamera:VignetteModelParam2="0.312332"
+           stCamera:VignetteModelParam3="-0.066525"/></stCamera:VignetteModel>
+        </rdf:Description>
+       </stCamera:PerspectiveModel>
+      </rdf:Description>
+     </rdf:li>
+     <rdf:li>
+      <rdf:Description stCamera:Make="Fujifilm"
+        stCamera:Model="X-T3"
+        stCamera:Lens="Viltrox 75mm F1.2 XF"
+        stCamera:LensPrettyName="Viltrox 75mm F1.2 XF (synthetic)"
+        stCamera:CameraPrettyName="Fujifilm X-T3"
+        stCamera:ImageWidth="6240"
+        stCamera:ImageLength="4160"
+        stCamera:FocalLength="75"
+        stCamera:ApertureValue="4"
+        stCamera:CameraRawProfile="True"
+        stCamera:FocusDistance="12"
+        stCamera:SensorFormatFactor="1.5">
+       <stCamera:PerspectiveModel>
+        <rdf:Description stCamera:Version="2" stCamera:FocalLengthX="3.19"
+          stCamera:FocalLengthY="3.19"
+          stCamera:ImageXCenter="0.5013"
+          stCamera:ImageYCenter="0.4991"
+          stCamera:RadialDistortParam1="0.017"
+          stCamera:RadialDistortParam2="-0.041"
+          stCamera:RadialDistortParam3="0.019"
+          stCamera:TangentialDistortParam1="0.00012"
+          stCamera:TangentialDistortParam2="-0.00008">
+         <stCamera:ChromaticGreenModel><rdf:Description stCamera:FocalLengthX="3.19"
+           stCamera:FocalLengthY="3.19"
+           stCamera:ImageXCenter="0.5013"
+           stCamera:ImageYCenter="0.4991"
+           stCamera:RadialDistortParam1="0.017"
+           stCamera:RadialDistortParam2="-0.041"
+           stCamera:RadialDistortParam3="0.019"
+           stCamera:TangentialDistortParam1="0.00012"
+           stCamera:TangentialDistortParam2="-0.00008"/></stCamera:ChromaticGreenModel>
+         <stCamera:ChromaticRedGreenModel><rdf:Description stCamera:ScaleFactor="1.00025"
+           stCamera:FocalLengthX="3.19"
+           stCamera:FocalLengthY="3.19"
+           stCamera:ImageXCenter="0.5013"
+           stCamera:ImageYCenter="0.4991"
+           stCamera:RadialDistortParam1="0.00128"
+           stCamera:RadialDistortParam2="-0.0009"
+           stCamera:RadialDistortParam3="0.0003"
+           stCamera:TangentialDistortParam1="0.00002"
+           stCamera:TangentialDistortParam2="-0.00001"/></stCamera:ChromaticRedGreenModel>
+         <stCamera:ChromaticBlueGreenModel><rdf:Description stCamera:ScaleFactor="0.99975"
+           stCamera:FocalLengthX="3.19"
+           stCamera:FocalLengthY="3.19"
+           stCamera:ImageXCenter="0.5013"
+           stCamera:ImageYCenter="0.4991"
+           stCamera:RadialDistortParam1="-0.00108"
+           stCamera:RadialDistortParam2="0.0007"
+           stCamera:RadialDistortParam3="-0.0002"
+           stCamera:TangentialDistortParam1="-0.00001"
+           stCamera:TangentialDistortParam2="0.00002"/></stCamera:ChromaticBlueGreenModel>
+         <stCamera:VignetteModel><rdf:Description stCamera:FocalLengthX="3.19"
+           stCamera:FocalLengthY="3.19"
+           stCamera:ImageXCenter="0.5008"
+           stCamera:ImageYCenter="0.4995"
+           stCamera:VignetteModelParam1="-0.59"
+           stCamera:VignetteModelParam2="0.23"
+           stCamera:VignetteModelParam3="-0.048"/></stCamera:VignetteModel>
+        </rdf:Description>
+       </stCamera:PerspectiveModel>
+      </rdf:Description>
+     </rdf:li>
+     <rdf:li>
+      <rdf:Description stCamera:Make="Fujifilm"
+        stCamera:Model="X-T3"
+        stCamera:Lens="Viltrox 75mm F1.2 XF"
+        stCamera:LensPrettyName="Viltrox 75mm F1.2 XF (synthetic)"
+        stCamera:CameraPrettyName="Fujifilm X-T3"
+        stCamera:ImageWidth="6240"
+        stCamera:ImageLength="4160"
+        stCamera:FocalLength="75"
+        stCamera:ApertureValue="4.970854"
+        stCamera:CameraRawProfile="True"
+        stCamera:FocusDistance="12"
+        stCamera:SensorFormatFactor="1.5">
+       <stCamera:PerspectiveModel>
+        <rdf:Description stCamera:Version="2" stCamera:FocalLengthX="3.19"
+          stCamera:FocalLengthY="3.19"
+          stCamera:ImageXCenter="0.5013"
+          stCamera:ImageYCenter="0.4991"
+          stCamera:RadialDistortParam1="0.017485"
+          stCamera:RadialDistortParam2="-0.041"
+          stCamera:RadialDistortParam3="0.019"
+          stCamera:TangentialDistortParam1="0.00012"
+          stCamera:TangentialDistortParam2="-0.00008">
+         <stCamera:ChromaticGreenModel><rdf:Description stCamera:FocalLengthX="3.19"
+           stCamera:FocalLengthY="3.19"
+           stCamera:ImageXCenter="0.5013"
+           stCamera:ImageYCenter="0.4991"
+           stCamera:RadialDistortParam1="0.017485"
+           stCamera:RadialDistortParam2="-0.041"
+           stCamera:RadialDistortParam3="0.019"
+           stCamera:TangentialDistortParam1="0.00012"
+           stCamera:TangentialDistortParam2="-0.00008"/></stCamera:ChromaticGreenModel>
+         <stCamera:ChromaticRedGreenModel><rdf:Description stCamera:ScaleFactor="1.00025"
+           stCamera:FocalLengthX="3.19"
+           stCamera:FocalLengthY="3.19"
+           stCamera:ImageXCenter="0.5013"
+           stCamera:ImageYCenter="0.4991"
+           stCamera:RadialDistortParam1="0.001299"
+           stCamera:RadialDistortParam2="-0.0009"
+           stCamera:RadialDistortParam3="0.0003"
+           stCamera:TangentialDistortParam1="0.00002"
+           stCamera:TangentialDistortParam2="-0.00001"/></stCamera:ChromaticRedGreenModel>
+         <stCamera:ChromaticBlueGreenModel><rdf:Description stCamera:ScaleFactor="0.99975"
+           stCamera:FocalLengthX="3.19"
+           stCamera:FocalLengthY="3.19"
+           stCamera:ImageXCenter="0.5013"
+           stCamera:ImageYCenter="0.4991"
+           stCamera:RadialDistortParam1="-0.001099"
+           stCamera:RadialDistortParam2="0.0007"
+           stCamera:RadialDistortParam3="-0.0002"
+           stCamera:TangentialDistortParam1="-0.00001"
+           stCamera:TangentialDistortParam2="0.00002"/></stCamera:ChromaticBlueGreenModel>
+         <stCamera:VignetteModel><rdf:Description stCamera:FocalLengthX="3.19"
+           stCamera:FocalLengthY="3.19"
+           stCamera:ImageXCenter="0.5008"
+           stCamera:ImageYCenter="0.4995"
+           stCamera:VignetteModelParam1="-0.405538"
+           stCamera:VignetteModelParam2="0.152332"
+           stCamera:VignetteModelParam3="-0.030525"/></stCamera:VignetteModel>
+        </rdf:Description>
+       </stCamera:PerspectiveModel>
+      </rdf:Description>
+     </rdf:li>
+     <rdf:li>
+      <rdf:Description stCamera:Make="Fujifilm"
+        stCamera:Model="X-T3"
+        stCamera:Lens="Viltrox 75mm F1.2 XF"
+        stCamera:LensPrettyName="Viltrox 75mm F1.2 XF (synthetic)"
+        stCamera:CameraPrettyName="Fujifilm X-T3"
+        stCamera:ImageWidth="6240"
+        stCamera:ImageLength="4160"
+        stCamera:FocalLength="75"
+        stCamera:ApertureValue="6"
+        stCamera:CameraRawProfile="True"
+        stCamera:FocusDistance="12"
+        stCamera:SensorFormatFactor="1.5">
+       <stCamera:PerspectiveModel>
+        <rdf:Description stCamera:Version="2" stCamera:FocalLengthX="3.19"
+          stCamera:FocalLengthY="3.19"
+          stCamera:ImageXCenter="0.5013"
+          stCamera:ImageYCenter="0.4991"
+          stCamera:RadialDistortParam1="0.018"
+          stCamera:RadialDistortParam2="-0.041"
+          stCamera:RadialDistortParam3="0.019"
+          stCamera:TangentialDistortParam1="0.00012"
+          stCamera:TangentialDistortParam2="-0.00008">
+         <stCamera:ChromaticGreenModel><rdf:Description stCamera:FocalLengthX="3.19"
+           stCamera:FocalLengthY="3.19"
+           stCamera:ImageXCenter="0.5013"
+           stCamera:ImageYCenter="0.4991"
+           stCamera:RadialDistortParam1="0.018"
+           stCamera:RadialDistortParam2="-0.041"
+           stCamera:RadialDistortParam3="0.019"
+           stCamera:TangentialDistortParam1="0.00012"
+           stCamera:TangentialDistortParam2="-0.00008"/></stCamera:ChromaticGreenModel>
+         <stCamera:ChromaticRedGreenModel><rdf:Description stCamera:ScaleFactor="1.00025"
+           stCamera:FocalLengthX="3.19"
+           stCamera:FocalLengthY="3.19"
+           stCamera:ImageXCenter="0.5013"
+           stCamera:ImageYCenter="0.4991"
+           stCamera:RadialDistortParam1="0.00132"
+           stCamera:RadialDistortParam2="-0.0009"
+           stCamera:RadialDistortParam3="0.0003"
+           stCamera:TangentialDistortParam1="0.00002"
+           stCamera:TangentialDistortParam2="-0.00001"/></stCamera:ChromaticRedGreenModel>
+         <stCamera:ChromaticBlueGreenModel><rdf:Description stCamera:ScaleFactor="0.99975"
+           stCamera:FocalLengthX="3.19"
+           stCamera:FocalLengthY="3.19"
+           stCamera:ImageXCenter="0.5013"
+           stCamera:ImageYCenter="0.4991"
+           stCamera:RadialDistortParam1="-0.00112"
+           stCamera:RadialDistortParam2="0.0007"
+           stCamera:RadialDistortParam3="-0.0002"
+           stCamera:TangentialDistortParam1="-0.00001"
+           stCamera:TangentialDistortParam2="0.00002"/></stCamera:ChromaticBlueGreenModel>
+         <stCamera:VignetteModel><rdf:Description stCamera:FocalLengthX="3.19"
+           stCamera:FocalLengthY="3.19"
+           stCamera:ImageXCenter="0.5008"
+           stCamera:ImageYCenter="0.4995"
+           stCamera:VignetteModelParam1="-0.21"
+           stCamera:VignetteModelParam2="0.07"
+           stCamera:VignetteModelParam3="-0.012"/></stCamera:VignetteModel>
+        </rdf:Description>
+       </stCamera:PerspectiveModel>
+      </rdf:Description>
+     </rdf:li>
+     <rdf:li>
+      <rdf:Description stCamera:Make="Fujifilm"
+        stCamera:Model="X-T3"
+        stCamera:Lens="Viltrox 75mm F1.2 XF"
+        stCamera:LensPrettyName="Viltrox 75mm F1.2 XF (synthetic)"
+        stCamera:CameraPrettyName="Fujifilm X-T3"
+        stCamera:ImageWidth="6240"
+        stCamera:ImageLength="4160"
+        stCamera:FocalLength="75"
+        stCamera:ApertureValue="0.526069"
+        stCamera:CameraRawProfile="True"
+        stCamera:FocusDistance="1.5"
+        stCamera:SensorFormatFactor="1.5">
+       <stCamera:PerspectiveModel>
+        <rdf:Description stCamera:Version="2" stCamera:FocalLengthX="3.235"
+          stCamera:FocalLengthY="3.235"
+          stCamera:ImageXCenter="0.5013"
+          stCamera:ImageYCenter="0.4991"
+          stCamera:RadialDistortParam1="0.018263"
+          stCamera:RadialDistortParam2="-0.041"
+          stCamera:RadialDistortParam3="0.019"
+          stCamera:TangentialDistortParam1="0.00012"
+          stCamera:TangentialDistortParam2="-0.00008">
+         <stCamera:ChromaticGreenModel><rdf:Description stCamera:FocalLengthX="3.235"
+           stCamera:FocalLengthY="3.235"
+           stCamera:ImageXCenter="0.5013"
+           stCamera:ImageYCenter="0.4991"
+           stCamera:RadialDistortParam1="0.018263"
+           stCamera:RadialDistortParam2="-0.041"
+           stCamera:RadialDistortParam3="0.019"
+           stCamera:TangentialDistortParam1="0.00012"
+           stCamera:TangentialDistortParam2="-0.00008"/></stCamera:ChromaticGreenModel>
+         <stCamera:ChromaticRedGreenModel><rdf:Description stCamera:ScaleFactor="1.0003"
+           stCamera:FocalLengthX="3.235"
+           stCamera:FocalLengthY="3.235"
+           stCamera:ImageXCenter="0.5013"
+           stCamera:ImageYCenter="0.4991"
+           stCamera:RadialDistortParam1="0.001211"
+           stCamera:RadialDistortParam2="-0.0009"
+           stCamera:RadialDistortParam3="0.0003"
+           stCamera:TangentialDistortParam1="0.00002"
+           stCamera:TangentialDistortParam2="-0.00001"/></stCamera:ChromaticRedGreenModel>
+         <stCamera:ChromaticBlueGreenModel><rdf:Description stCamera:ScaleFactor="0.9997"
+           stCamera:FocalLengthX="3.235"
+           stCamera:FocalLengthY="3.235"
+           stCamera:ImageXCenter="0.5013"
+           stCamera:ImageYCenter="0.4991"
+           stCamera:RadialDistortParam1="-0.001011"
+           stCamera:RadialDistortParam2="0.0007"
+           stCamera:RadialDistortParam3="-0.0002"
+           stCamera:TangentialDistortParam1="-0.00001"
+           stCamera:TangentialDistortParam2="0.00002"/></stCamera:ChromaticBlueGreenModel>
+         <stCamera:VignetteModel><rdf:Description stCamera:FocalLengthX="3.235"
+           stCamera:FocalLengthY="3.235"
+           stCamera:ImageXCenter="0.5008"
+           stCamera:ImageYCenter="0.4995"
+           stCamera:VignetteModelParam1="-1.350051"
+           stCamera:VignetteModelParam2="0.548548"
+           stCamera:VignetteModelParam3="-0.119373"/></stCamera:VignetteModel>
+        </rdf:Description>
+       </stCamera:PerspectiveModel>
+      </rdf:Description>
+     </rdf:li>
+     <rdf:li>
+      <rdf:Description stCamera:Make="Fujifilm"
+        stCamera:Model="X-T3"
+        stCamera:Lens="Viltrox 75mm F1.2 XF"
+        stCamera:LensPrettyName="Viltrox 75mm F1.2 XF (synthetic)"
+        stCamera:CameraPrettyName="Fujifilm X-T3"
+        stCamera:ImageWidth="6240"
+        stCamera:ImageLength="4160"
+        stCamera:FocalLength="75"
+        stCamera:ApertureValue="0.970854"
+        stCamera:CameraRawProfile="True"
+        stCamera:FocusDistance="1.5"
+        stCamera:SensorFormatFactor="1.5">
+       <stCamera:PerspectiveModel>
+        <rdf:Description stCamera:Version="2" stCamera:FocalLengthX="3.235"
+          stCamera:FocalLengthY="3.235"
+          stCamera:ImageXCenter="0.5013"
+          stCamera:ImageYCenter="0.4991"
+          stCamera:RadialDistortParam1="0.018485"
+          stCamera:RadialDistortParam2="-0.041"
+          stCamera:RadialDistortParam3="0.019"
+          stCamera:TangentialDistortParam1="0.00012"
+          stCamera:TangentialDistortParam2="-0.00008">
+         <stCamera:ChromaticGreenModel><rdf:Description stCamera:FocalLengthX="3.235"
+           stCamera:FocalLengthY="3.235"
+           stCamera:ImageXCenter="0.5013"
+           stCamera:ImageYCenter="0.4991"
+           stCamera:RadialDistortParam1="0.018485"
+           stCamera:RadialDistortParam2="-0.041"
+           stCamera:RadialDistortParam3="0.019"
+           stCamera:TangentialDistortParam1="0.00012"
+           stCamera:TangentialDistortParam2="-0.00008"/></stCamera:ChromaticGreenModel>
+         <stCamera:ChromaticRedGreenModel><rdf:Description stCamera:ScaleFactor="1.0003"
+           stCamera:FocalLengthX="3.235"
+           stCamera:FocalLengthY="3.235"
+           stCamera:ImageXCenter="0.5013"
+           stCamera:ImageYCenter="0.4991"
+           stCamera:RadialDistortParam1="0.001219"
+           stCamera:RadialDistortParam2="-0.0009"
+           stCamera:RadialDistortParam3="0.0003"
+           stCamera:TangentialDistortParam1="0.00002"
+           stCamera:TangentialDistortParam2="-0.00001"/></stCamera:ChromaticRedGreenModel>
+         <stCamera:ChromaticBlueGreenModel><rdf:Description stCamera:ScaleFactor="0.9997"
+           stCamera:FocalLengthX="3.235"
+           stCamera:FocalLengthY="3.235"
+           stCamera:ImageXCenter="0.5013"
+           stCamera:ImageYCenter="0.4991"
+           stCamera:RadialDistortParam1="-0.001019"
+           stCamera:RadialDistortParam2="0.0007"
+           stCamera:RadialDistortParam3="-0.0002"
+           stCamera:TangentialDistortParam1="-0.00001"
+           stCamera:TangentialDistortParam2="0.00002"/></stCamera:ChromaticBlueGreenModel>
+         <stCamera:VignetteModel><rdf:Description stCamera:FocalLengthX="3.235"
+           stCamera:FocalLengthY="3.235"
+           stCamera:ImageXCenter="0.5008"
+           stCamera:ImageYCenter="0.4995"
+           stCamera:VignetteModelParam1="-1.258781"
+           stCamera:VignetteModelParam2="0.510118"
+           stCamera:VignetteModelParam3="-0.110727"/></stCamera:VignetteModel>
+        </rdf:Description>
+       </stCamera:PerspectiveModel>
+      </rdf:Description>
+     </rdf:li>
+     <rdf:li>
+      <rdf:Description stCamera:Make="Fujifilm"
+        stCamera:Model="X-T3"
+        stCamera:Lens="Viltrox 75mm F1.2 XF"
+        stCamera:LensPrettyName="Viltrox 75mm F1.2 XF (synthetic)"
+        stCamera:CameraPrettyName="Fujifilm X-T3"
+        stCamera:ImageWidth="6240"
+        stCamera:ImageLength="4160"
+        stCamera:FocalLength="75"
+        stCamera:ApertureValue="2"
+        stCamera:CameraRawProfile="True"
+        stCamera:FocusDistance="1.5"
+        stCamera:SensorFormatFactor="1.5">
+       <stCamera:PerspectiveModel>
+        <rdf:Description stCamera:Version="2" stCamera:FocalLengthX="3.235"
+          stCamera:FocalLengthY="3.235"
+          stCamera:ImageXCenter="0.5013"
+          stCamera:ImageYCenter="0.4991"
+          stCamera:RadialDistortParam1="0.019"
+          stCamera:RadialDistortParam2="-0.041"
+          stCamera:RadialDistortParam3="0.019"
+          stCamera:TangentialDistortParam1="0.00012"
+          stCamera:TangentialDistortParam2="-0.00008">
+         <stCamera:ChromaticGreenModel><rdf:Description stCamera:FocalLengthX="3.235"
+           stCamera:FocalLengthY="3.235"
+           stCamera:ImageXCenter="0.5013"
+           stCamera:ImageYCenter="0.4991"
+           stCamera:RadialDistortParam1="0.019"
+           stCamera:RadialDistortParam2="-0.041"
+           stCamera:RadialDistortParam3="0.019"
+           stCamera:TangentialDistortParam1="0.00012"
+           stCamera:TangentialDistortParam2="-0.00008"/></stCamera:ChromaticGreenModel>
+         <stCamera:ChromaticRedGreenModel><rdf:Description stCamera:ScaleFactor="1.0003"
+           stCamera:FocalLengthX="3.235"
+           stCamera:FocalLengthY="3.235"
+           stCamera:ImageXCenter="0.5013"
+           stCamera:ImageYCenter="0.4991"
+           stCamera:RadialDistortParam1="0.00124"
+           stCamera:RadialDistortParam2="-0.0009"
+           stCamera:RadialDistortParam3="0.0003"
+           stCamera:TangentialDistortParam1="0.00002"
+           stCamera:TangentialDistortParam2="-0.00001"/></stCamera:ChromaticRedGreenModel>
+         <stCamera:ChromaticBlueGreenModel><rdf:Description stCamera:ScaleFactor="0.9997"
+           stCamera:FocalLengthX="3.235"
+           stCamera:FocalLengthY="3.235"
+           stCamera:ImageXCenter="0.5013"
+           stCamera:ImageYCenter="0.4991"
+           stCamera:RadialDistortParam1="-0.00104"
+           stCamera:RadialDistortParam2="0.0007"
+           stCamera:RadialDistortParam3="-0.0002"
+           stCamera:TangentialDistortParam1="-0.00001"
+           stCamera:TangentialDistortParam2="0.00002"/></stCamera:ChromaticBlueGreenModel>
+         <stCamera:VignetteModel><rdf:Description stCamera:FocalLengthX="3.235"
+           stCamera:FocalLengthY="3.235"
+           stCamera:ImageXCenter="0.5008"
+           stCamera:ImageYCenter="0.4995"
+           stCamera:VignetteModelParam1="-1.0476"
+           stCamera:VignetteModelParam2="0.4212"
+           stCamera:VignetteModelParam3="-0.09072"/></stCamera:VignetteModel>
+        </rdf:Description>
+       </stCamera:PerspectiveModel>
+      </rdf:Description>
+     </rdf:li>
+     <rdf:li>
+      <rdf:Description stCamera:Make="Fujifilm"
+        stCamera:Model="X-T3"
+        stCamera:Lens="Viltrox 75mm F1.2 XF"
+        stCamera:LensPrettyName="Viltrox 75mm F1.2 XF (synthetic)"
+        stCamera:CameraPrettyName="Fujifilm X-T3"
+        stCamera:ImageWidth="6240"
+        stCamera:ImageLength="4160"
+        stCamera:FocalLength="75"
+        stCamera:ApertureValue="2.970854"
+        stCamera:CameraRawProfile="True"
+        stCamera:FocusDistance="1.5"
+        stCamera:SensorFormatFactor="1.5">
+       <stCamera:PerspectiveModel>
+        <rdf:Description stCamera:Version="2" stCamera:FocalLengthX="3.235"
+          stCamera:FocalLengthY="3.235"
+          stCamera:ImageXCenter="0.5013"
+          stCamera:ImageYCenter="0.4991"
+          stCamera:RadialDistortParam1="0.019485"
+          stCamera:RadialDistortParam2="-0.041"
+          stCamera:RadialDistortParam3="0.019"
+          stCamera:TangentialDistortParam1="0.00012"
+          stCamera:TangentialDistortParam2="-0.00008">
+         <stCamera:ChromaticGreenModel><rdf:Description stCamera:FocalLengthX="3.235"
+           stCamera:FocalLengthY="3.235"
+           stCamera:ImageXCenter="0.5013"
+           stCamera:ImageYCenter="0.4991"
+           stCamera:RadialDistortParam1="0.019485"
+           stCamera:RadialDistortParam2="-0.041"
+           stCamera:RadialDistortParam3="0.019"
+           stCamera:TangentialDistortParam1="0.00012"
+           stCamera:TangentialDistortParam2="-0.00008"/></stCamera:ChromaticGreenModel>
+         <stCamera:ChromaticRedGreenModel><rdf:Description stCamera:ScaleFactor="1.0003"
+           stCamera:FocalLengthX="3.235"
+           stCamera:FocalLengthY="3.235"
+           stCamera:ImageXCenter="0.5013"
+           stCamera:ImageYCenter="0.4991"
+           stCamera:RadialDistortParam1="0.001259"
+           stCamera:RadialDistortParam2="-0.0009"
+           stCamera:RadialDistortParam3="0.0003"
+           stCamera:TangentialDistortParam1="0.00002"
+           stCamera:TangentialDistortParam2="-0.00001"/></stCamera:ChromaticRedGreenModel>
+         <stCamera:ChromaticBlueGreenModel><rdf:Description stCamera:ScaleFactor="0.9997"
+           stCamera:FocalLengthX="3.235"
+           stCamera:FocalLengthY="3.235"
+           stCamera:ImageXCenter="0.5013"
+           stCamera:ImageYCenter="0.4991"
+           stCamera:RadialDistortParam1="-0.001059"
+           stCamera:RadialDistortParam2="0.0007"
+           stCamera:RadialDistortParam3="-0.0002"
+           stCamera:TangentialDistortParam1="-0.00001"
+           stCamera:TangentialDistortParam2="0.00002"/></stCamera:ChromaticBlueGreenModel>
+         <stCamera:VignetteModel><rdf:Description stCamera:FocalLengthX="3.235"
+           stCamera:FocalLengthY="3.235"
+           stCamera:ImageXCenter="0.5008"
+           stCamera:ImageYCenter="0.4995"
+           stCamera:VignetteModelParam1="-0.848381"
+           stCamera:VignetteModelParam2="0.337318"
+           stCamera:VignetteModelParam3="-0.071847"/></stCamera:VignetteModel>
+        </rdf:Description>
+       </stCamera:PerspectiveModel>
+      </rdf:Description>
+     </rdf:li>
+     <rdf:li>
+      <rdf:Description stCamera:Make="Fujifilm"
+        stCamera:Model="X-T3"
+        stCamera:Lens="Viltrox 75mm F1.2 XF"
+        stCamera:LensPrettyName="Viltrox 75mm F1.2 XF (synthetic)"
+        stCamera:CameraPrettyName="Fujifilm X-T3"
+        stCamera:ImageWidth="6240"
+        stCamera:ImageLength="4160"
+        stCamera:FocalLength="75"
+        stCamera:ApertureValue="4"
+        stCamera:CameraRawProfile="True"
+        stCamera:FocusDistance="1.5"
+        stCamera:SensorFormatFactor="1.5">
+       <stCamera:PerspectiveModel>
+        <rdf:Description stCamera:Version="2" stCamera:FocalLengthX="3.235"
+          stCamera:FocalLengthY="3.235"
+          stCamera:ImageXCenter="0.5013"
+          stCamera:ImageYCenter="0.4991"
+          stCamera:RadialDistortParam1="0.02"
+          stCamera:RadialDistortParam2="-0.041"
+          stCamera:RadialDistortParam3="0.019"
+          stCamera:TangentialDistortParam1="0.00012"
+          stCamera:TangentialDistortParam2="-0.00008">
+         <stCamera:ChromaticGreenModel><rdf:Description stCamera:FocalLengthX="3.235"
+           stCamera:FocalLengthY="3.235"
+           stCamera:ImageXCenter="0.5013"
+           stCamera:ImageYCenter="0.4991"
+           stCamera:RadialDistortParam1="0.02"
+           stCamera:RadialDistortParam2="-0.041"
+           stCamera:RadialDistortParam3="0.019"
+           stCamera:TangentialDistortParam1="0.00012"
+           stCamera:TangentialDistortParam2="-0.00008"/></stCamera:ChromaticGreenModel>
+         <stCamera:ChromaticRedGreenModel><rdf:Description stCamera:ScaleFactor="1.0003"
+           stCamera:FocalLengthX="3.235"
+           stCamera:FocalLengthY="3.235"
+           stCamera:ImageXCenter="0.5013"
+           stCamera:ImageYCenter="0.4991"
+           stCamera:RadialDistortParam1="0.00128"
+           stCamera:RadialDistortParam2="-0.0009"
+           stCamera:RadialDistortParam3="0.0003"
+           stCamera:TangentialDistortParam1="0.00002"
+           stCamera:TangentialDistortParam2="-0.00001"/></stCamera:ChromaticRedGreenModel>
+         <stCamera:ChromaticBlueGreenModel><rdf:Description stCamera:ScaleFactor="0.9997"
+           stCamera:FocalLengthX="3.235"
+           stCamera:FocalLengthY="3.235"
+           stCamera:ImageXCenter="0.5013"
+           stCamera:ImageYCenter="0.4991"
+           stCamera:RadialDistortParam1="-0.00108"
+           stCamera:RadialDistortParam2="0.0007"
+           stCamera:RadialDistortParam3="-0.0002"
+           stCamera:TangentialDistortParam1="-0.00001"
+           stCamera:TangentialDistortParam2="0.00002"/></stCamera:ChromaticBlueGreenModel>
+         <stCamera:VignetteModel><rdf:Description stCamera:FocalLengthX="3.235"
+           stCamera:FocalLengthY="3.235"
+           stCamera:ImageXCenter="0.5008"
+           stCamera:ImageYCenter="0.4995"
+           stCamera:VignetteModelParam1="-0.6372"
+           stCamera:VignetteModelParam2="0.2484"
+           stCamera:VignetteModelParam3="-0.05184"/></stCamera:VignetteModel>
+        </rdf:Description>
+       </stCamera:PerspectiveModel>
+      </rdf:Description>
+     </rdf:li>
+     <rdf:li>
+      <rdf:Description stCamera:Make="Fujifilm"
+        stCamera:Model="X-T3"
+        stCamera:Lens="Viltrox 75mm F1.2 XF"
+        stCamera:LensPrettyName="Viltrox 75mm F1.2 XF (synthetic)"
+        stCamera:CameraPrettyName="Fujifilm X-T3"
+        stCamera:ImageWidth="6240"
+        stCamera:ImageLength="4160"
+        stCamera:FocalLength="75"
+        stCamera:ApertureValue="4.970854"
+        stCamera:CameraRawProfile="True"
+        stCamera:FocusDistance="1.5"
+        stCamera:SensorFormatFactor="1.5">
+       <stCamera:PerspectiveModel>
+        <rdf:Description stCamera:Version="2" stCamera:FocalLengthX="3.235"
+          stCamera:FocalLengthY="3.235"
+          stCamera:ImageXCenter="0.5013"
+          stCamera:ImageYCenter="0.4991"
+          stCamera:RadialDistortParam1="0.020485"
+          stCamera:RadialDistortParam2="-0.041"
+          stCamera:RadialDistortParam3="0.019"
+          stCamera:TangentialDistortParam1="0.00012"
+          stCamera:TangentialDistortParam2="-0.00008">
+         <stCamera:ChromaticGreenModel><rdf:Description stCamera:FocalLengthX="3.235"
+           stCamera:FocalLengthY="3.235"
+           stCamera:ImageXCenter="0.5013"
+           stCamera:ImageYCenter="0.4991"
+           stCamera:RadialDistortParam1="0.020485"
+           stCamera:RadialDistortParam2="-0.041"
+           stCamera:RadialDistortParam3="0.019"
+           stCamera:TangentialDistortParam1="0.00012"
+           stCamera:TangentialDistortParam2="-0.00008"/></stCamera:ChromaticGreenModel>
+         <stCamera:ChromaticRedGreenModel><rdf:Description stCamera:ScaleFactor="1.0003"
+           stCamera:FocalLengthX="3.235"
+           stCamera:FocalLengthY="3.235"
+           stCamera:ImageXCenter="0.5013"
+           stCamera:ImageYCenter="0.4991"
+           stCamera:RadialDistortParam1="0.001299"
+           stCamera:RadialDistortParam2="-0.0009"
+           stCamera:RadialDistortParam3="0.0003"
+           stCamera:TangentialDistortParam1="0.00002"
+           stCamera:TangentialDistortParam2="-0.00001"/></stCamera:ChromaticRedGreenModel>
+         <stCamera:ChromaticBlueGreenModel><rdf:Description stCamera:ScaleFactor="0.9997"
+           stCamera:FocalLengthX="3.235"
+           stCamera:FocalLengthY="3.235"
+           stCamera:ImageXCenter="0.5013"
+           stCamera:ImageYCenter="0.4991"
+           stCamera:RadialDistortParam1="-0.001099"
+           stCamera:RadialDistortParam2="0.0007"
+           stCamera:RadialDistortParam3="-0.0002"
+           stCamera:TangentialDistortParam1="-0.00001"
+           stCamera:TangentialDistortParam2="0.00002"/></stCamera:ChromaticBlueGreenModel>
+         <stCamera:VignetteModel><rdf:Description stCamera:FocalLengthX="3.235"
+           stCamera:FocalLengthY="3.235"
+           stCamera:ImageXCenter="0.5008"
+           stCamera:ImageYCenter="0.4995"
+           stCamera:VignetteModelParam1="-0.437981"
+           stCamera:VignetteModelParam2="0.164518"
+           stCamera:VignetteModelParam3="-0.032967"/></stCamera:VignetteModel>
+        </rdf:Description>
+       </stCamera:PerspectiveModel>
+      </rdf:Description>
+     </rdf:li>
+     <rdf:li>
+      <rdf:Description stCamera:Make="Fujifilm"
+        stCamera:Model="X-T3"
+        stCamera:Lens="Viltrox 75mm F1.2 XF"
+        stCamera:LensPrettyName="Viltrox 75mm F1.2 XF (synthetic)"
+        stCamera:CameraPrettyName="Fujifilm X-T3"
+        stCamera:ImageWidth="6240"
+        stCamera:ImageLength="4160"
+        stCamera:FocalLength="75"
+        stCamera:ApertureValue="6"
+        stCamera:CameraRawProfile="True"
+        stCamera:FocusDistance="1.5"
+        stCamera:SensorFormatFactor="1.5">
+       <stCamera:PerspectiveModel>
+        <rdf:Description stCamera:Version="2" stCamera:FocalLengthX="3.235"
+          stCamera:FocalLengthY="3.235"
+          stCamera:ImageXCenter="0.5013"
+          stCamera:ImageYCenter="0.4991"
+          stCamera:RadialDistortParam1="0.021"
+          stCamera:RadialDistortParam2="-0.041"
+          stCamera:RadialDistortParam3="0.019"
+          stCamera:TangentialDistortParam1="0.00012"
+          stCamera:TangentialDistortParam2="-0.00008">
+         <stCamera:ChromaticGreenModel><rdf:Description stCamera:FocalLengthX="3.235"
+           stCamera:FocalLengthY="3.235"
+           stCamera:ImageXCenter="0.5013"
+           stCamera:ImageYCenter="0.4991"
+           stCamera:RadialDistortParam1="0.021"
+           stCamera:RadialDistortParam2="-0.041"
+           stCamera:RadialDistortParam3="0.019"
+           stCamera:TangentialDistortParam1="0.00012"
+           stCamera:TangentialDistortParam2="-0.00008"/></stCamera:ChromaticGreenModel>
+         <stCamera:ChromaticRedGreenModel><rdf:Description stCamera:ScaleFactor="1.0003"
+           stCamera:FocalLengthX="3.235"
+           stCamera:FocalLengthY="3.235"
+           stCamera:ImageXCenter="0.5013"
+           stCamera:ImageYCenter="0.4991"
+           stCamera:RadialDistortParam1="0.00132"
+           stCamera:RadialDistortParam2="-0.0009"
+           stCamera:RadialDistortParam3="0.0003"
+           stCamera:TangentialDistortParam1="0.00002"
+           stCamera:TangentialDistortParam2="-0.00001"/></stCamera:ChromaticRedGreenModel>
+         <stCamera:ChromaticBlueGreenModel><rdf:Description stCamera:ScaleFactor="0.9997"
+           stCamera:FocalLengthX="3.235"
+           stCamera:FocalLengthY="3.235"
+           stCamera:ImageXCenter="0.5013"
+           stCamera:ImageYCenter="0.4991"
+           stCamera:RadialDistortParam1="-0.00112"
+           stCamera:RadialDistortParam2="0.0007"
+           stCamera:RadialDistortParam3="-0.0002"
+           stCamera:TangentialDistortParam1="-0.00001"
+           stCamera:TangentialDistortParam2="0.00002"/></stCamera:ChromaticBlueGreenModel>
+         <stCamera:VignetteModel><rdf:Description stCamera:FocalLengthX="3.235"
+           stCamera:FocalLengthY="3.235"
+           stCamera:ImageXCenter="0.5008"
+           stCamera:ImageYCenter="0.4995"
+           stCamera:VignetteModelParam1="-0.2268"
+           stCamera:VignetteModelParam2="0.0756"
+           stCamera:VignetteModelParam3="-0.01296"/></stCamera:VignetteModel>
+        </rdf:Description>
+       </stCamera:PerspectiveModel>
+      </rdf:Description>
+     </rdf:li>
+    </rdf:Seq>
+   </photoshop:CameraProfiles>
+  </rdf:Description>
+ </rdf:RDF>
+</x:xmpmeta>

@@ -1,0 +1,10 @@
+// Project-level Release configuration. Real-use verification and any performance
+// measurement use this optimized configuration (documents 14/25).
+#include "Shared.xcconfig"
+
+ONLY_ACTIVE_ARCH = NO
+DEBUG_INFORMATION_FORMAT = dwarf-with-dsym
+ENABLE_NS_ASSERTIONS = NO
+SWIFT_COMPILATION_MODE = wholemodule
+SWIFT_OPTIMIZATION_LEVEL = -O
+MTL_ENABLE_DEBUG_INFO = NO
