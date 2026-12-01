@@ -79,6 +79,8 @@ jobs:
           persist-credentials: false
       - name: Verify Xcode and SDK
         run: xcodebuild -version
+      - name: JPEG XL encoder (pinned sources)
+        run: Scripts/build-codecs.sh --no-tools
       - name: Release build, ad-hoc signature check, DMG and checksums
         run: Scripts/package-dmg.sh --marketing-version "0.1.${GITHUB_RUN_NUMBER}" --build-number "${GITHUB_RUN_NUMBER}"
       - name: Release version
