@@ -61,3 +61,22 @@ __pycache__/
 .venv/
 venv/
 .pytest_cache/
+
+# --- OS & Editor ---
+Thumbs.db
+Desktop.ini
+
+# --- Local Agent Artifacts, Temp Work & Non-CI Scratch ---
+CLAUDE.md
+.kiro/
+.gemini/
+.cursor/
+.codex/
+prototypes/
+*.local.ps1
+*.local.mjs
+
+# --- Secrets & Signing Keys ---
+*client_secret*.json
+*oauth_token*.json
+rclone.conf
