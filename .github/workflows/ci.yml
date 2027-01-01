@@ -81,6 +81,9 @@ jobs:
         run: xcodebuild -version
       - name: JPEG XL encoder (pinned sources)
         run: Scripts/build-codecs.sh --no-tools
+      - name: Mac installer window
+        # Sets MAKE_DMG for Scripts/package-dmg.sh.
+        uses: iant4093/TruongTemplate/.github/actions/mac-dmg@22b3e57903af12bf95220ca626a59cd6793047b1 # 2026-12-31
       - name: Release build, ad-hoc signature check, DMG and checksums
         run: Scripts/package-dmg.sh --marketing-version "0.1.${GITHUB_RUN_NUMBER}" --build-number "${GITHUB_RUN_NUMBER}"
       - name: Release version

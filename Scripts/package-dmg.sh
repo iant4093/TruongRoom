@@ -27,7 +27,12 @@ rm -f -- "$dist/TruongRoom-macOS.dmg" "$dist/SHA256SUMS"
 ln -s /Applications "$stage/Applications"
 
 tr_log "Creating the DMG"
-/usr/bin/hdiutil create -volname "TruongRoom" -srcfolder "$stage" -fs HFS+ -format UDZO -ov "$dist/TruongRoom-macOS.dmg" >/dev/null
+# CI sets MAKE_DMG (TruongTemplate's designed window); a local build gets a plain disk image.
+if [[ -n "${MAKE_DMG:-}" ]]; then
+  "$MAKE_DMG" "$stage/TruongRoom.app" "$dist/TruongRoom-macOS.dmg"
+else
+  /usr/bin/hdiutil create -volname "TruongRoom" -srcfolder "$stage" -fs HFS+ -format UDZO -ov "$dist/TruongRoom-macOS.dmg" >/dev/null
+fi
 /usr/bin/hdiutil verify "$dist/TruongRoom-macOS.dmg" >/dev/null
 
 ( cd "$dist" && /usr/bin/shasum -a 256 TruongRoom-macOS.dmg > SHA256SUMS && /usr/bin/shasum -a 256 -c SHA256SUMS )
